@@ -20,7 +20,7 @@ for im, col in ((top, BLUE), (bot, INK)):
     for t, y in (("IT'S ONLY", 70), ("A MYTH", 70 + 152)):
         ctext(d, 0, y, t, f, col, W, "c")
 top.paste(bot.crop((0, 300, W, H)), (0, 300)); d = ImageDraw.Draw(top)
-ctext(d, 0, 470, "Unicorn Factory Lisboa · public audit + redesign proposal v2.0", F(38, 700, 100), INK, W, "c")
+ctext(d, 0, 470, "Unicorn Factory Lisboa · public audit + redesign proposal v2.1", F(38, 700, 100), INK, W, "c")
 ctext(d, 0, 528, "47 findings · 4-model consensus 43.3/100 · 9 pages × EN + PT-PT · factory.paulfleury.com", F(26, 500, 100), INK, W, "c")
 top.save(OUT + "banner.png", optimize=True)
 # 2 scorecard: pillars x models, stepped tiles

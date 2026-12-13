@@ -1,12 +1,14 @@
 <div align="center">
 
-<img src=".github/img/banner.png" alt="It's only a myth: Unicorn Factory Lisboa public audit and redesign proposal v2.0" width="100%">
+<img src=".github/img/banner.png" alt="It's only a myth: Unicorn Factory Lisboa public audit and redesign proposal v2.1" width="100%">
 
 **An independent, passive audit of [unicornfactorylisboa.com](https://unicornfactorylisboa.com/) across five pillars plus content integrity, cross-checked by four frontier models, and a complete bilingual redesign that fixes what we found.**
 
 [Live proposal](https://factory.paulfleury.com/) · [Proposta em português](https://factory.paulfleury.com/pt/) · [The audit, as a page](https://factory.paulfleury.com/audit/) · [Findings data](tools/findings.json)
 
-[![version 2.0](https://img.shields.io/badge/version-2.0-000000?style=flat-square)](#changelog)
+[![version 2.1](https://img.shields.io/badge/version-2.1-000000?style=flat-square)](#changelog)
+[![axe 0 violations](https://img.shields.io/badge/axe--core-0%20violations-3eeeaa?style=flat-square&labelColor=000000)](#accessibility-widget)
+[![a11y options 30](https://img.shields.io/badge/accessibility%20options-30-2e71ff?style=flat-square&labelColor=000000)](#accessibility-widget)
 [![live site 43.3/100](https://img.shields.io/badge/live%20site-43.3%2F100-f92d64?style=flat-square&labelColor=000000)](#the-verdict)
 [![findings {{N}}](https://img.shields.io/badge/findings-{{N}}-2e71ff?style=flat-square&labelColor=000000)](#all-{{N}}-findings)
 [![languages EN + PT-PT](https://img.shields.io/badge/languages-EN%20%2B%20PT--PT-3eeeaa?style=flat-square&labelColor=000000)](#portuguese-edition)
@@ -22,7 +24,7 @@
 
 - [The verdict](#the-verdict)
 - [The five critical findings](#the-five-critical-findings)
-- [The proposal, v2.0](#the-proposal-v20)
+- [The proposal, v2.1](#the-proposal-v21)
 - [Accessibility widget](#accessibility-widget)
 - [Privacy and security](#privacy-and-security)
 - [Performance](#performance)
@@ -58,9 +60,23 @@ The site has strong raw brand material (the cream, pink, mint and blue palette, 
 
 No publicly reported data breach of unicornfactorylisboa.com was found in open sources as of December 2026. The security score reflects missing hardening, not a known compromise.
 
-## The proposal, v2.0
+## The proposal, v2.1
 
-A nine-page static site in English and European Portuguese, built from the official program, startup and event data, at [factory.paulfleury.com](https://factory.paulfleury.com/). The direction is "loud and flat": the brand's own four colours as full-bleed panels, black ink on every colour, square corners, one self-hosted typeface (Archivo) in five sizes, and real photographs of Beato, Rossio, Alfama and the river. The idea running through it: the old military bakery in Beato still works, it just makes companies now.
+A nine-page static site at [factory.paulfleury.com](https://factory.paulfleury.com/), built from the official program, startup and event data. Version 2.1 rebuilds the English edition as a global startup hub, benchmarked against [Station F](https://stationf.co/), [Hub71](https://www.hub71.com/), [Plug and Play](https://www.plugandplaytechcenter.com/), [Factory Berlin](https://factoryberlin.com/), [MaRS](https://www.marsdd.com/) and [Founders Factory](https://foundersfactory.com/):
+
+| Pattern from the benchmark | How 2.1 applies it |
+|---|---|
+| Full-bleed photo hero with one clear promise (Station F, Factory Berlin) | The Beato silos with the pink "unicorn" banner, a dark scrim, the brand line and a live "next deadline" card |
+| Key-figures bar under the hero (Station F) | +1,000 startups, +€1B raised, +6,000 jobs, +40 nationalities, 0% equity |
+| "I am a…" audience doors (Hub71) | Founder, scaleup, corporate or investor, student or school, each with a real photo |
+| Partner logo wall (Plug and Play) | 42 corporate, fund, university and ecosystem logos in a pausable marquee (a static grid when motion is reduced) |
+| Visible top navigation and a single Apply button | Seven links always visible on desktop, a drawer on mobile, a pink Apply pill everywhere |
+| Recognition row | European Capital of Innovation 2023, FT Top 10 start-up hubs 2024, Startup Ecosystem Rising Star, EEPA 2025 |
+| Structured footer | Brand, two link columns, contacts, legal, credits |
+
+Program deadlines are logo cards with live countdowns instead of a table, every hub has its own logo, photo, address and partners, featured startups show their logos, events show their Luma posters, and the history section puts a 1917 photo of the army bread factory next to the same halls today. Headings are sentence case, body text is 18 px, cards have 18 px corners and buttons are pills. Text on pink and mint is always ink; text on photos always sits on a solid scrim.
+
+The Portuguese pages at `/pt/` are kept as the v2.0 snapshot for now, served with their own frozen stylesheet, while the English edition leads.
 
 | Page | English | Português | What it fixes |
 |---|---|---|---|
@@ -78,17 +94,35 @@ Every page ships with a canonical URL, `hreflang` pairs, Open Graph cards per la
 
 ## Accessibility widget
 
-A round button fixed to the bottom left opens a panel (shortcut **Alt + A**). Everything is stored on the device only, applied before first paint by a 490-byte boot script so there is no flash, and works in both languages.
+A blue round button fixed to the bottom left (shortcut **Alt + A**) opens a panel with **30 options**: 10 one-tap profiles, 26 switches, a text-size stepper, a colour-blind filter, a theme picker and a full audio page reader. Settings are stored on the device only and applied before first paint by a 0.6 KB boot script, so there is no flash. A badge on the button shows how many adjustments are active, a search box filters the options, and every change is announced to screen readers through a live region.
 
-| Group | Controls |
+<details open>
+<summary><b>Everything in the panel</b></summary>
+
+| Group | Options |
 |---|---|
-| Text size | Five steps for body and interface text: 100, 112, 125, 140 and 160% (display headlines are already set large and refit to the screen) |
-| One-tap profiles | Low vision, Dyslexia, Motion sensitive, Keyboard only |
-| Adjust | Easy-read font, wider letter and line spacing, left-align all text, high contrast, reduced colour, highlight links, stronger focus outline, stop animations and video, hide images, large cursor, reading guide |
-| Read and navigate | Read the page aloud (browser speech, adjustable speed), a page outline that jumps to any section |
-| Reset | One button back to defaults |
+| One-tap profiles | Blind or audio only · Low vision · Dyslexia · ADHD and focus · Cognitive and learning · Seizure safe · Colour blind · Motor impaired · Older readers · Keyboard only |
+| Audio, for blind and low-vision visitors | **Page reader** with play/pause, previous, next and stop, highlighting and scrolling to each paragraph as it is read · **Read aloud what I hover or focus** (links, buttons and headings are spoken with their role, for example "Heading level 2" or "Link") · **Read a paragraph when I click it** · **Announce changes and page title** · **Describe this page** (title, number of sections, their names and links) · **Read selected text** · voice picker (every installed voice for the page language) · five speeds · volume |
+| Text | Size from 100 to 160% in five steps · easy-to-read font · dyslexia-friendly text · wider letter and word spacing · taller lines · left-align all text · magnifier that follows the pointer and keyboard focus |
+| Colour and contrast | High contrast · invert colours · greyscale · low saturation · high saturation · colour-blind filters for protanopia, deuteranopia, tritanopia and achromatopsia · light, dark or device theme |
+| Reading and focus | Highlight links · highlight headings · reading ruler · reading mask · simple reading mode (one column, no decorative photos or moving logos) · show image descriptions on the images · hide images |
+| Motor and navigation | Stronger focus outline · bigger click targets · large cursor · stop animations · on-screen keyboard-shortcut strip |
+| Navigation | "Jump to a section" outline of the page · reset everything |
 
-The site itself respects `prefers-reduced-motion`, `prefers-color-scheme` and `forced-colors`, uses real landmarks, a skip link, visible focus, 44 px targets and native `<dialog>` for menus.
+</details>
+
+| Shortcut | Action |
+|---|---|
+| Alt + A | Open or close the panel |
+| Alt + R | Read the page aloud, or pause |
+| Alt + N / Alt + B | Next / previous paragraph |
+| Alt + S or Esc | Stop reading |
+| Alt + H | Jump to the next heading and read it |
+| Alt + D | Describe this page |
+
+The reader uses the browser's built-in speech (Web Speech API), so nothing is sent to a server. The widget is an extra, not a replacement: the site itself works with VoiceOver, NVDA, JAWS and TalkBack through real landmarks, a skip link, one `h1` per page, labelled controls, `aria-pressed` filters, live regions for countdowns and results, native `<dialog>` with focus return, 44 px minimum targets, visible focus, and support for `prefers-reduced-motion`, `prefers-color-scheme` and Windows `forced-colors`. The auto-moving logo marquee has a Pause button (WCAG 2.2.2) and becomes a static grid when motion is reduced.
+
+**Measured:** axe-core 4 (WCAG 2.0, 2.1 and 2.2 A/AA plus best practices) reports **0 violations on all nine English pages at 1440 px and 390 px**, and also 0 colour-contrast violations with dark theme, high contrast, dark plus high contrast, and reading mode with link and heading highlights switched on.
 
 ## Privacy and security
 
@@ -107,11 +141,11 @@ The site itself respects `prefers-reduced-motion`, `prefers-color-scheme` and `f
 
 | Asset (proposal) | Size | Gzipped |
 |---|---:|---:|
-| Homepage HTML | 61.8 KB | 16.3 KB |
-| Startups HTML, all 500 companies inline | 450.8 KB | 75.5 KB |
-| `styles.css` | 50.3 KB | 11.7 KB |
-| `app.js` | 15.5 KB | 5.7 KB |
-| `boot.js` | 0.5 KB | 0.4 KB |
+| Homepage HTML | 97.2 KB | 22.4 KB |
+| Startups HTML, all 500 companies inline | 434.6 KB | 74.8 KB |
+| `v3/styles.css` | 57.9 KB | 12.5 KB |
+| `v3/app.js` (including the accessibility widget and reader) | 24.8 KB | 8.6 KB |
+| `v3/boot.js` | 0.6 KB | 0.4 KB |
 | Archivo, Latin subset (woff2) | 90.1 KB | n/a |
 
 No framework, no build step at runtime, no third-party script. Photos are served as WebP at 960 and 1920 px with `srcset`, lazy-loaded below the fold; the one video loads only when it scrolls into view and never plays when motion is reduced.
@@ -163,12 +197,12 @@ Considered and not changed: the directory keeps all 500 companies in one page so
 
 ```
 site/        built website, deployed as-is (EN at /, PT-PT at /pt/)
-src/         styles.css, app.js, boot.js
-tools/       build.py (generator), content_en.py, content_pt.json, findings.json,
+src/         styles3.css, app3.js, boot3.js (v2.1 English); styles.css, app.js, boot.js (v2.0, Portuguese snapshot)
+tools/       build3.py (v2.1 generator), build.py (v2.0 generator), content_en.py, content_pt.json, findings.json,
              translate_pt.py, review_pt.py, apply_pt.py, make_og.py, make_readme_graphics.py
 static/      .htaccess, robots.txt, llms.txt, security.txt, manifest, icons
 data/        startups.json (500 companies) and pages.json, from the official APIs, 13 Dec 2026
-media/       WebP photo variants and Open Graph cards
+media/       WebP photo variants, ufl/ (Unicorn Factory Lisboa photos), logos/ (partner, program, hub and award logos), Open Graph cards
 assets/      logo, image credits, video loop
 fonts/       Archivo (OFL), self-hosted
 i18n/        Portuguese drafts, reviews and manual corrections
@@ -179,7 +213,7 @@ evidence/    screenshots of the live site
 ## Build and deploy
 
 ```bash
-python3 tools/build.py site        # regenerates all 18 pages, sitemap and assets
+python3 tools/build3.py site       # v2.1: English pages + frozen v2.0 Portuguese snapshot, sitemap and assets
 python3 tools/make_og.py           # Open Graph cards (EN + PT)
 python3 tools/make_readme_graphics.py
 ```
@@ -191,7 +225,9 @@ The build needs Python 3.10+ and Pillow for the graphics; the site itself has no
 
 ## Image credits
 
-All photographs and footage come from Wikimedia Commons under the licences below. They are credited on every page footer as well.
+The v2.1 English pages use photographs of Unicorn Factory Lisboa and the Beato Innovation District, © Unicorn Factory Lisboa and Beato Innovation District (photographers Carla Pires, Laís Pereira, André Vieira and Andreia Mayer), and archive photographs of the Manutenção Militar published by the Beato Innovation District. Partner, program, hub and award logos are © their owners. All are reproduced only to illustrate this unsolicited proposal and will be removed on request.
+
+The v2.0 Portuguese pages use photographs and footage from Wikimedia Commons under the licences below:
 
 | File | Source | Author | Licence |
 |---|---|---|---|
@@ -201,6 +237,7 @@ Unicorn Factory Lisboa logo © Câmara Municipal de Lisboa, used to illustrate t
 
 ## Changelog
 
+- **2.1** (13 Dec 2026) English edition redesigned as a global startup hub after benchmarking Station F, Hub71, Plug and Play, Factory Berlin, MaRS and Founders Factory: photo heroes with scrims, key-figures bars, audience doors, deadline cards with program logos and live countdowns, a 42-logo partner marquee, recognition row, hub cards with hub logos, featured startups with logos, event cards with posters, founder photos, history then-and-now, structured footer, visible navigation. Accessibility widget expanded to 30 options with a full audio page reader, read-on-hover and focus, page description, voice choice, keyboard shortcuts, 10 profiles, colour-blind filters, magnifier, reading mask, simple reading mode and more. The proposal notice is now a small dismissible strip that never covers content. axe-core: 0 violations on every English page, desktop and mobile.
 - **2.0** (13 Dec 2026) Round-3 review by Claude Opus 4.8 and GPT-5.6 Terra implemented (focus management, honest structured data, calendar escaping, content-hash caching, stricter CSP). Full rebuild: new "loud and flat" design system, nine pages, complete European Portuguese edition, accessibility widget, real photography, live program board, cost builder, stage finder, event countdowns and calendar files, a 500-company directory, {{N}} findings (up from 23), content-integrity pillar, regenerated graphics with measured numbers only.
 - **1.1** Round 2 fixes from Claude Opus 4.8 and GPT-5.4: CSP, clean URLs, breadcrumbs, reduced motion.
 - **1.0** First audit and seven-page proposal.

@@ -1,4 +1,4 @@
-# Unicorn Factory Lisboa — independent redesign proposal (v2.0)
+# Unicorn Factory Lisboa — independent redesign proposal (v2.1)
 
 > An unsolicited, open-source redesign proposal and public audit of https://unicornfactorylisboa.com/, the City of Lisbon's startup platform. Not the official site. Facts, prices and dates were read from the official site on 13 December 2026; confirm there before applying.
 
