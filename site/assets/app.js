@@ -2,24 +2,22 @@
    Zero cookies · Zero trackers · WCAG 2.2 AA interactive controls · Escape/Focus management */
 (() => {
   const root = document.documentElement;
-  const safeGet = (k) => { try { return localStorage.getItem(k); } catch { return null; } };
-  const safeSet = (k, v) => { try { localStorage.setItem(k, v); } catch {} };
+  const urlLang = new URLSearchParams(window.location.search).get('lang');
 
-  // 1. Theme toggle (prefers-color-scheme default + optional localStorage persistence)
+  // 1. Theme toggle (prefers-color-scheme default + in-memory state, zero cookies/storage)
   const themeBtn = document.querySelector('[data-theme-toggle]');
-  let theme = safeGet('ufl_theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-  const applyTheme = (t, persist = false) => {
+  let theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  const applyTheme = (t) => {
     theme = t;
     root.setAttribute('data-theme', t);
-    if (persist) safeSet('ufl_theme', t);
     if (themeBtn) {
       themeBtn.textContent = t === 'dark' ? 'LIGHT' : 'DARK';
       themeBtn.setAttribute('aria-pressed', String(t === 'dark'));
       themeBtn.setAttribute('aria-label', `Switch to ${t === 'dark' ? 'light' : 'dark'} color theme`);
     }
   };
-  applyTheme(theme, false);
-  themeBtn?.addEventListener('click', () => applyTheme(theme === 'dark' ? 'light' : 'dark', true));
+  applyTheme(theme);
+  themeBtn?.addEventListener('click', () => applyTheme(theme === 'dark' ? 'light' : 'dark'));
 
   // 2. Mobile navigation drawer with Escape key, outside-click & focus return
   const menuBtn = document.querySelector('[data-menu-toggle]');
@@ -46,9 +44,9 @@
     }
   });
 
-  // 3. Working EN / PT Language Switcher with persistence & dynamic content translation
+  // 3. Working EN / PT Language Switcher with URL ?lang=pt support & dynamic content translation
   const langBtn = document.querySelector('[data-lang-toggle]');
-  let lang = safeGet('ufl_lang') === 'pt' ? 'pt' : 'en';
+  let lang = urlLang === 'pt' ? 'pt' : 'en';
   let activeStage = 'idea';
 
   const i18n = {
@@ -155,10 +153,9 @@
   searchInput?.addEventListener('input', filterStartups);
   sectorSelect?.addEventListener('change', filterStartups);
 
-  const applyLang = (l, persist = false) => {
+  const applyLang = (l) => {
     lang = l;
     document.documentElement.lang = l;
-    if (persist) safeSet('ufl_lang', l);
     if (langBtn) {
       langBtn.textContent = l === 'en' ? 'PT' : 'EN';
       langBtn.setAttribute('aria-pressed', String(l === 'pt'));
@@ -174,8 +171,8 @@
     renderPath();
     filterStartups();
   };
-  applyLang(lang, false);
-  langBtn?.addEventListener('click', () => applyLang(lang === 'en' ? 'pt' : 'en', true));
+  applyLang(lang);
+  langBtn?.addEventListener('click', () => applyLang(lang === 'en' ? 'pt' : 'en'));
 
   // 5. Audit Findings Table filter on /audit/
   const auditBtns = document.querySelectorAll('[data-audit-filter]');
