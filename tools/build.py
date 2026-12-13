@@ -7,7 +7,7 @@ sys.path.insert(0, HERE)
 from content_en import EN
 OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "site")
 BASE = "https://factory.paulfleury.com"
-REPO = "https://github.com/paulfxyz/unicorn-factory-lisboa-redesign"
+REPO = "https://github.com/paulfxyz/unicorn-factory-lisboa-audit"
 BUILD_DATE = "2026-12-13"
 VERSION = "2.0"
 DATA = os.environ.get("UFL_DATA", os.path.join(ROOT, "data"))

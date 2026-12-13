@@ -34,4 +34,4 @@
 - [Auditoria](https://factory.paulfleury.com/pt/auditoria/)
 
 ## Source
-- https://github.com/paulfxyz/unicorn-factory-lisboa-redesign (MIT)
+- https://github.com/paulfxyz/unicorn-factory-lisboa-audit (MIT)
