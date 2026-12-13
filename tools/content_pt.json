@@ -1,0 +1,1198 @@
+{
+ "meta": {
+  "site": "Unicorn Factory Lisboa — proposta de reformulação",
+  "skip": "Saltar para o conteúdo",
+  "menu": "Menu",
+  "close": "Fechar",
+  "settings": "Definições de visualização",
+  "apply": "Aplicar",
+  "lang_switch": "PT",
+  "lang_switch_label": "Ler em português",
+  "pill_prefix": "Próximo prazo",
+  "proposal_bar": "Proposta independente de reformulação. Não é o site oficial.",
+  "proposal_cta": "Ler a auditoria",
+  "proposal_close": "Ocultar este aviso",
+  "official": "Site oficial"
+ },
+ "nav": {
+  "home": "Início",
+  "programs": "Programas",
+  "incubation": "Incubação",
+  "hubs": "Hubs",
+  "startups": "Startups",
+  "events": "Eventos",
+  "education": "Formação",
+  "about": "Sobre",
+  "audit": "A auditoria"
+ },
+ "settings": {
+  "title": "Visualização",
+  "theme": "Tema",
+  "light": "Claro",
+  "dark": "Escuro",
+  "system": "Sistema",
+  "size": "Tamanho do texto",
+  "s_m": "Predefinido",
+  "s_l": "Grande",
+  "s_xl": "Maior",
+  "motion": "Movimento",
+  "m_auto": "Conforme o dispositivo",
+  "m_full": "Total",
+  "m_reduce": "Reduzido",
+  "contrast": "Contraste",
+  "c_normal": "Padrão",
+  "c_high": "Alto",
+  "language": "Idioma",
+  "reset": "Repor as predefinições",
+  "note": "Guardado apenas neste dispositivo. Sem cookies, sem rastreio."
+ },
+ "js": {
+  "closed": "Encerrado",
+  "daysLeft": "Faltam {d} dias",
+  "dayHLeft": "Falta 1 dia {h}h",
+  "hmLeft": "Faltam {h}h {m}m",
+  "now": "A decorrer",
+  "dh": "{d}d {h}h",
+  "hm": "{h}h {m}m",
+  "matches": "{n} opções disponíveis",
+  "companies": "{n} empresas",
+  "saved": "Guardado",
+  "from": "desde",
+  "inclVat": "IVA de 23% incl.",
+  "exVat": "sem IVA"
+ },
+ "footer": {
+  "photo_cap": "Hub Criativo do Beato, a antiga padaria militar, numa noite de Web Summit.",
+  "contact": "Contacto",
+  "follow": "Noutros sítios",
+  "email": "hello@unicornfactorylisboa.com",
+  "address": "Av. Infante Dom Henrique 143, 1950-406 Lisboa",
+  "disclaimer": "Proposta de reformulação independente e não solicitada, da autoria de Paul Fleury. Sem afiliação ou aprovação da Unicorn Factory Lisboa ou da Câmara Municipal de Lisboa. Os dados dos programas, os preços e as datas foram retirados de unicornfactorylisboa.com a 13 de dezembro de 2026; confirme sempre no site oficial antes de se candidatar.",
+  "trademark": "O nome e o logótipo da Unicorn Factory Lisboa são marcas dos respetivos titulares, aqui apresentados apenas para efeitos de avaliação.",
+  "credits_lead": "Fotografias e vídeo:",
+  "source": "Código-fonte e auditoria completa no GitHub"
+ },
+ "board": {
+  "h_name": "Programa",
+  "h_format": "Formato",
+  "h_where": "Onde",
+  "h_closes": "Termina",
+  "h_event": "Evento",
+  "h_when": "Quando",
+  "g_deadline": "Candidaturas a terminar",
+  "g_batch": "Turmas de incubação",
+  "g_rolling": "Abertas todo o ano",
+  "g_young": "Escolas e estudantes",
+  "b_gsu_f": "Scaleup · seis meses, uma turma",
+  "b_gsu_w": "Europa, MENA, EUA, Brasil",
+  "b_mc_f": "Pilotos · CleanTech, mobilidade",
+  "b_mc_w": "Lisboa, em instalações de parceiros",
+  "b_fstt_f": "Aceleradora · Agritech, Food Tech",
+  "b_fstt_w": "Lisboa e no estrangeiro",
+  "b_inc_spring": "Incubação, turma de primavera",
+  "b_inc_winter": "Incubação, turma de inverno",
+  "b_inc_f": "Incubação · 90 € por mês",
+  "b_inc_w": "Online ou no centro da cidade",
+  "b_inc_spring_s": "Candidaturas até fevereiro",
+  "b_hub_f": "Adesão a hub · desde 50 €",
+  "b_rolling": "Contínua",
+  "b_net": "Rede de parceiros",
+  "b_net_f": "Empresas, mentores, investidores",
+  "b_net_w": "Todos os hubs",
+  "b_mfs_f": "Workshop · 8–12 anos",
+  "b_mfs_s": "21–22 de dez.",
+  "b_iss_f": "Escola de verão · 14–18 anos",
+  "b_iss_w": "Lisboa, Porto e mais",
+  "b_iss_s": "Pré-inscrição",
+  "b_fi_f": "Programa gratuito · 18+",
+  "b_online": "Online"
+ },
+ "sev": {
+  "Critical": "Crítica",
+  "High": "Alta",
+  "Medium": "Média",
+  "Low": "Baixa",
+  "label": "Gravidade"
+ },
+ "a11y": {
+  "open": "Acessibilidade",
+  "title": "Acessibilidade",
+  "close": "Fechar definições de acessibilidade",
+  "size": "Tamanho do texto",
+  "smaller": "Texto mais pequeno",
+  "bigger": "Texto maior",
+  "profiles": "Perfis num só toque",
+  "p_low": "Baixa visão",
+  "p_dys": "Dislexia",
+  "p_motion": "Sensível ao movimento",
+  "p_kbd": "Só com teclado",
+  "adjust": "Ajustar",
+  "t_font": "Tipo de letra de fácil leitura",
+  "t_spacing": "Mais espaço entre letras e linhas",
+  "t_align": "Alinhar todo o texto à esquerda",
+  "t_contrast": "Contraste elevado",
+  "t_saturate": "Reduzir a cor",
+  "t_links": "Destacar ligações",
+  "t_focus": "Contorno de foco mais forte",
+  "t_motion": "Parar animações e vídeo",
+  "t_images": "Ocultar imagens",
+  "t_cursor": "Cursor grande",
+  "t_guide": "Guia de leitura",
+  "listen": "Ouvir",
+  "read": "Ler esta página em voz alta",
+  "stop": "Parar a leitura",
+  "speed": "Velocidade de leitura",
+  "slow": "Lenta",
+  "normal": "Normal",
+  "fast": "Rápida",
+  "no_speech": "O seu navegador não permite a leitura em voz alta.",
+  "outline": "Ir para uma secção",
+  "reset": "Repor todas as definições",
+  "note": "Guardado apenas neste dispositivo. Atalho: Alt + A."
+ },
+ "nf": {
+  "title": "Página não encontrada — proposta Unicorn Factory Lisboa",
+  "h1": [
+   "Não está",
+   "aqui"
+  ],
+  "p": "Esta página não existe, ao contrário dos erros 404 no menu oficial.",
+  "cta": "Voltar ao início"
+ },
+ "alts": {
+  "beato_night": "Um tubista de chapéu de palha num evento noturno no Hub Criativo do Beato",
+  "tram_loop": "Vídeo acelerado do elétrico 28 de Lisboa a subir pela cidade à noite",
+  "bridge": "A Ponte 25 de Abril, uma ponte suspensa vermelha sobre o Tejo, vista de cima",
+  "tram": "Um elétrico amarelo de Lisboa a passar por uma fachada antiga no Calvário",
+  "alfama": "Telhados de Alfama a descer até ao estuário do Tejo"
+ },
+ "ev_loc": {
+  "Online": "Online"
+ },
+ "incubation_extra": {
+  "active": "startups atualmente no programa"
+ },
+ "hub_addr": {
+  "health": "Praça Dom Pedro IV 74, 3.º andar, 1100-203 Lisboa",
+  "green": "Praça Dom Pedro IV 74, 3.º andar, 1100-203 Lisboa",
+  "eng": "Av. Fontes Pereira de Melo 17, 1.º andar, 1050-115 Lisboa"
+ },
+ "hub_partners": {
+  "ai": "Google, Portugal AI Innovation Factory (Microsoft com a Accenture e a Avanade), sitio, MEO",
+  "gaming": "APVP (Associação de Produtores de Videojogos Portugueses), IDEA Spaces"
+ },
+ "hub_alt": {
+  "fontes": "Fachada branca de lamelas de uma torre de escritórios na Avenida Fontes Pereira de Melo",
+  "beato-crowd": "Fundadores em mesas compridas numa antiga nave fabril, Hub Criativo do Beato",
+  "rossio": "Praça do Rossio, em Lisboa, com o Teatro Nacional e uma fonte de bronze",
+  "alfama": "Telhados de Alfama a descer até ao estuário do Tejo"
+ },
+ "home": {
+  "title": "Unicorn Factory Lisboa — É só um mito até acontecer",
+  "desc": "A plataforma de startups da Câmara Municipal de Lisboa: incubação desde 90 € por mês sem ficar com capital, um programa global de scaleup, seis hubs setoriais e 500 startups. Proposta de reformulação.",
+  "h1_hidden": "Unicorn Factory Lisboa:",
+  "h1": [
+   "É só",
+   "um mito"
+  ],
+  "sub": "A Unicorn Factory Lisboa é a plataforma de startups da Câmara Municipal de Lisboa: incubação desde 90 € por mês, um programa global de scaleup e seis hubs setoriais. Sem ficar com capital.",
+  "sub_link": "Veja o que está aberto",
+  "t_slogan": [
+   "A fábrica",
+   "ainda produz"
+  ],
+  "t_word": "1897",
+  "t_word_cap": "Construída para fazer pão para o exército",
+  "t_photo_alt": "Multidão em mesas compridas dentro de um pavilhão de fábrica reconvertido no Hub Criativo do Beato",
+  "t_text": "A sede fica no Beato, na ala sul da Manutenção Militar, o complexo que cozeu pão, massas e bolachas para o exército português de 1897 até o último forno se apagar, em 2011. A Câmara Municipal de Lisboa assumiu-o em 2016 e encheu-o de fundadores. Hoje, a Unicorn Factory Lisboa tem incubação para equipas em fase inicial, um programa de scaleup para empresas que cruzam fronteiras, programas temáticos criados com a indústria e seis hubs setoriais, do Rossio a Alvalade. Desde 2012, apoiou mais de 1000 startups, que levantaram mais de mil milhões de euros e criaram 6000 postos de trabalho. Não fica com capital, e a adesão faz-se online, antes mesmo de registar uma empresa.",
+  "board_h": "Abertas agora",
+  "board_fit": "Mostrar o que serve",
+  "fit": {
+   "all": "Tudo",
+   "idea": "Só uma ideia",
+   "preseed": "Pre-seed",
+   "seed": "Ronda de investimento captada",
+   "scale": "Series A ou mais",
+   "corp": "Empresa ou investidor",
+   "young": "Estudante ou escola"
+  },
+  "board_more": "Todos os programas e prazos",
+  "sheets_h": [
+   "Quatro formas",
+   "de entrar"
+  ],
+  "cmp_h": "Tudo em dois números",
+  "cmp_p": "A incubação custa 90 € por mês mais IVA, com 120 € de inscrição e um mínimo de 12 meses. A adesão é online, de qualquer lugar, e não é preciso ter empresa registada. Um lugar em coworking acrescenta 100 €; um gabinete privado começa a partir de 260 €.",
+  "cmp_a_cap": "Capital que levamos",
+  "cmp_a": "0%",
+  "cmp_b_cap": "Por mês, mais IVA",
+  "cmp_b": "90 €",
+  "cmp_cta": "Calcule o seu custo mensal",
+  "stats_h": [
+   "Desde 2012,",
+   "até hoje"
+  ],
+  "stats": [
+   [
+    "+1 mil milhões €",
+    "levantados por startups apoiadas pela plataforma"
+   ],
+   [
+    "+1000",
+    "startups apoiadas"
+   ],
+   [
+    "+6000",
+    "postos de trabalho criados, com +40 nacionalidades"
+   ]
+  ],
+  "made_h": [
+   "Feito na",
+   "fábrica"
+  ],
+  "made_p": "Algumas das 260 empresas que estão agora no programa. O diretório tem as 500, com pesquisa por setor, país e estado.",
+  "made_cta": "Ver as 500",
+  "verbs": [
+   [
+    "Arrancar",
+    "A incubação entra no pre-seed: dez semanas de onboarding, 200 mentores e quatro admissões por ano.",
+    "Incubação"
+   ],
+   [
+    "Crescer",
+    "O Global ScalingUp acompanha uma turma em quatro ecossistemas — Europa, MENA, EUA e Brasil — durante seis meses.",
+    "Programas"
+   ],
+   [
+    "Ir global",
+    "Lisboa é a ponte nos dois sentidos: apoio à instalação para equipas que chegam, hubs parceiros e cimeiras para as que partem.",
+    "Sobre"
+   ]
+  ],
+  "quote": "A dada altura, 33% dos nossos contactos vieram da UFL.",
+  "quote_who": "Gonçalo Gil",
+  "quote_role": "CEO e cofundador, ROOTKey",
+  "close_h": [
+   "Até alguém",
+   "o tornar real"
+  ],
+  "close_p": "Quatro admissões de incubação por ano, candidaturas setoriais ao longo do ano e seis hubs que aceitam membros em qualquer dia.",
+  "close_cta": "Encontre o seu programa"
+ },
+ "sheets": {
+  "sh_inc": [
+   "Incubação",
+   "Do pre-seed ao seed",
+   "Uma adesão paga, sem participação no capital: mentores, investidores, pilotos com empresas e uma comunidade de 250 startups ativas, desde 90 € por mês.",
+   "Ver incubação",
+   "Multidão à noite e um tubista dentro do Hub Criativo do Beato"
+  ],
+  "sh_gsu": [
+   "Global ScalingUp",
+   "Series A ou mais",
+   "Uma turma, quatro ecossistemas, seis meses: Europa, MENA, EUA e Brasil. As candidaturas encerram a 13 de dezembro.",
+   "Ver todos os programas",
+   "A Ponte 25 de Abril sobre o Tejo, vista de cima"
+  ],
+  "sh_hubs": [
+   "Seis hubs setoriais",
+   "IA, saúde, ambiente, engenharia, jogos",
+   "Quem entra num hub tem acesso às iniciativas dos seis, do Rossio a Alvalade. Desde 50 € por mês.",
+   "Ver os hubs",
+   "Praça do Rossio com o Teatro Nacional e uma fonte de bronze"
+  ],
+  "sh_edu": [
+   "Educação",
+   "A partir dos 8 anos",
+   "My First Startup para crianças, escola de verão para adolescentes, Future Innovators para estudantes e um programa para professores.",
+   "Ver educação",
+   "Telhados de Alfama a descer até ao Tejo"
+  ]
+ },
+ "programs": {
+  "title": "Programas e prazos — Unicorn Factory Lisboa",
+  "desc": "Todas as candidaturas abertas na Unicorn Factory Lisboa, com prazos em tempo real: Global ScalingUp, Mission Carbon 0, From Start to Table, turmas de incubação, adesão aos hubs e formação.",
+  "h1": [
+   "Todas as fases,",
+   "uma cidade"
+  ],
+  "lead": "Da primeira ideia à Series A. Filtre pela sua fase e cada linha mostra quanto tempo falta.",
+  "cta": "Ir para a lista",
+  "board_h": "Em cartaz",
+  "active_h": [
+   "A fechar",
+   "em breve"
+  ],
+  "thematic_h": "Programas temáticos",
+  "thematic_p": "Programas setoriais criados com parceiros da indústria em torno de desafios reais, cada um com calendário e seleção próprios.",
+  "thematic_stats": [
+   [
+    "295",
+    "startups apoiadas"
+   ],
+   [
+    "+55 M€",
+    "captados"
+   ],
+   [
+    "555 mil €",
+    "em prémios"
+   ],
+   [
+    "24",
+    "parceiros corporativos"
+   ]
+  ],
+  "how_h": "Como funciona um programa temático",
+  "how": [
+   [
+    "Candidatura",
+    "Envie o deck e conte à equipa o que está a construir."
+   ],
+   [
+    "Seleção",
+    "A equipa e os parceiros da indústria escolhem as candidaturas mais adequadas."
+   ],
+   [
+    "Construção",
+    "Trabalhe lado a lado com mentores corporativos e do setor no seu produto."
+   ],
+   [
+    "Pitch",
+    "Demo Day perante parceiros e investidores. As melhores equipas ganham prémios."
+   ]
+  ],
+  "past_h": [
+   "Edições",
+   "anteriores"
+  ],
+  "fstt_quote": "Dos nossos atuais investidores aos melhores mentores, conhecemo-los através do programa. Foi um ponto de viragem.",
+  "fstt_who": "Diogo Valente",
+  "fstt_role": "Fundador, SWEE · From Start to Table",
+  "close_h": [
+   "Perdeu uma?",
+   "Vem aí outra"
+  ],
+  "close_p": "As candidaturas reabrem. A adesão aos hubs está aberta todos os dias do ano.",
+  "close_cta": "Ver os hubs",
+  "status_open": "Aberto",
+  "status_closed": "Fechado",
+  "status_progress": "Em curso",
+  "partners": "Parceiros",
+  "closes": "Fecha",
+  "format": "Formato",
+  "where": "Onde",
+  "more": "Página oficial",
+  "active_alt": {
+   "gsu": "Cobertura de aço da Gare do Oriente sobre a praça da estação",
+   "mc": "Um elétrico amarelo de Lisboa a passar por uma fachada antiga no Calvário",
+   "fstt": "Bancas de comida e mesas compridas sob o teto de ferro do Mercado da Ribeira"
+  }
+ },
+ "active": {
+  "gsu": [
+   "Global ScalingUp",
+   "Scaleup",
+   "Quatro ecossistemas na Europa, MENA, EUA e Brasil. Uma só turma. Seis meses para internacionalizar.",
+   "Hubs parceiros internacionais",
+   "Candidate-se na F6S",
+   "https://www.f6s.com/scalingupbyunicornfactorylisboa/apply",
+   "Ir"
+  ],
+  "mc": [
+   "Mission Carbon 0",
+   "Temático",
+   "Para soluções comprovadas (TRL 6+) que reduzam emissões na mobilidade, nos resíduos e materiais e na reabilitação urbana. Sete desafios reais, um piloto nas instalações dos parceiros em Lisboa e impacto medido em relação a uma linha de base.",
+   "Via Verde, Grupo Terris e Ponto Urbano, com a Câmara Municipal de Lisboa",
+   "Candidate-se em mission-carbonzero.com",
+   "https://mission-carbonzero.com/",
+   "CO₂"
+  ],
+  "fstt": [
+   "From Start to Table",
+   "Temático",
+   "Aceleração para agritech, tecnologia para restauração e hotelaria, e novos produtos alimentares e bebidas. Valide e escale com líderes do setor, mentores, investidores e mercados internacionais.",
+   "Turismo de Portugal, Delta Cafés, Jerónimo Martins e AHRESP",
+   "Candidate-se em fromstart-to-table.com",
+   "https://www.fromstart-to-table.com/",
+   "Alimentação"
+  ]
+ },
+ "thematic": {
+  "th_mc": "Climate tech · mobilidade · resíduos e materiais · reabilitação urbana",
+  "th_fstt": "FoodTech · hotelaria e restauração",
+  "th_hoi": "HealthTech · prevenção em oncologia, cardiologia e cuidados respiratórios",
+  "th_hosp": "Hotelaria · pilotos de TravelTech com grupos hoteleiros",
+  "th_lil": "Soft landing · três dias de workshops para fundadores internacionais",
+  "th_cf": "Mobilidade · construção · retalho, oito semanas com cidades parceiras europeias",
+  "th_lifa": "Inovação social · pilotos de GovTech com a Câmara Municipal de Lisboa",
+  "th_lxc": "Economia circular · impacto",
+  "th_dba": "ConstruTech · novos materiais",
+  "th_htc": "Descarbonização dos cuidados de saúde",
+  "th_pay": "Pagamentos e mobilidade para viajantes",
+  "th_htc_n": "HealthTech · Clima",
+  "th_pay_n": "PayTech · Turismo"
+ },
+ "incubation": {
+  "title": "Incubação a 90 € por mês, sem ficar com capital — Unicorn Factory Lisboa",
+  "desc": "Programa de incubação da Unicorn Factory Lisboa: 90 € + IVA por mês, 120 € de inscrição, 0% do capital, online a partir de qualquer lugar. Quatro ciclos por ano, critérios de seleção, simulador de custos.",
+  "h1": [
+   "90 € por mês.",
+   "0% do capital."
+  ],
+  "lead": "Um programa orientado para fundadores, que se adapta ao crescimento da startup, no centro do ecossistema de Lisboa. Participe online, de qualquer lugar. Sem empresa constituída.",
+  "cta": "Candidate-se no portal oficial",
+  "stage_h": "É a sua fase?",
+  "stage_p": "Escolha onde está. Dizemos-lhe sem rodeios se a incubação é a porta certa.",
+  "stages": {
+   "idea": [
+    "Ideia",
+    "Tem um problema que vale a pena resolver e quer testá-lo com clientes reais.",
+    "Cedo demais, e não há mal",
+    "Teste primeiro a ideia. A Startup Academia, parte do Future Innovators, é gratuita, ao seu ritmo, com mentoria e procura de cofundador.",
+    "Abrir a Startup Academia"
+   ],
+   "preseed": [
+    "Pre-seed",
+    "Um MVP, primeiros utilizadores ou a primeira ronda em preparação.",
+    "O ponto ideal",
+    "A maioria das startups incubadas está aqui. Foco: receita inicial, preparação para captar investimento e desenvolvimento dos fundadores.",
+    "Candidate-se à incubação"
+   ],
+   "seed": [
+    "Post-seed",
+    "Ronda fechada ou receita a entrar, e é preciso crescer equipa e métricas.",
+    "Sim, com foco em escala",
+    "Foco: equipa sénior, crescimento da receita e preparação para a Series A. Veja também o Global ScalingUp.",
+    "Candidate-se à incubação"
+   ],
+   "series": [
+    "Series A",
+    "A aumentar a equipa e pronta para internacionalizar.",
+    "Siga para o Scaling Up",
+    "Nesta fase, o programa de scaleup é mais indicado: liderança, expansão internacional e ligação a investidores e empresas.",
+    "Ver Global ScalingUp"
+   ]
+  },
+  "get_h": [
+   "O que",
+   "recebe"
+  ],
+  "cadence": [
+   [
+    "Primeiras 10 semanas",
+    "Integração",
+    "Sessões semanais com especialistas e um Demo Day remoto."
+   ],
+   [
+    "Uma vez por trimestre",
+    "Ponto de situação",
+    "Chamada de 30 minutos sobre progresso e bloqueios."
+   ],
+   [
+    "Todo o ano",
+    "Rede",
+    "Eventos, formação e acompanhamento individual."
+   ]
+  ],
+  "gets": [
+   [
+    "Mentoria",
+    "Com fundadores experientes e especialistas do setor: 200 mentores à escolha."
+   ],
+   [
+    "Captação de investimento",
+    "Estratégia e ligações a 150 investidores."
+   ],
+   [
+    "Ligação a empresas",
+    "Defina pilotos e conheça 20 parceiros corporativos."
+   ],
+   [
+    "Desenvolvimento dos fundadores",
+    "Workshops e sessões práticas."
+   ],
+   [
+    "Vantagens",
+    "Apoio jurídico, de cloud e contabilístico."
+   ],
+   [
+    "Global",
+    "Redes internacionais e hubs parceiros."
+   ],
+   [
+    "Comunidade",
+    "Entreajuda de 250 startups ativas."
+   ],
+   [
+    "Espaço",
+    "Coworking e escritórios em Lisboa, se quiser."
+   ]
+  ],
+  "cost_h": "Calcule o custo mensal",
+  "cost_p": "Preços reais da página oficial. Ative o IVA para ver o que sai da conta.",
+  "ws": "Espaço de trabalho",
+  "ws_none": "Sem espaço",
+  "ws_none_d": "Online ou no seu próprio espaço",
+  "ws_desk": "Lugar em coworking",
+  "ws_desk_d": "Secretária flexível no centro",
+  "ws_office": "Escritório privado",
+  "ws_office_d": "Uma sala só para a equipa",
+  "seats": "Lugares",
+  "seat_less": "Menos um lugar",
+  "seat_more": "Mais um lugar",
+  "vat": "Mostrar com IVA a 23%",
+  "per_month": "por mês",
+  "membership": "Mensalidade",
+  "workspace": "Espaço de trabalho",
+  "enrolment": "Inscrição, uma só vez",
+  "first_year": "Primeiros 12 meses",
+  "batches_h": [
+   "Quatro ciclos",
+   "por ano"
+  ],
+  "batch_next": "Próximo ciclo",
+  "batches": [
+   [
+    "Inverno",
+    "Candidatura até novembro",
+    "Arranque por volta de janeiro",
+    11
+   ],
+   [
+    "Primavera",
+    "Candidatura até fevereiro",
+    "Arranque por volta de abril",
+    2
+   ],
+   [
+    "Verão",
+    "Candidatura até maio",
+    "Arranque por volta de julho",
+    5
+   ],
+   [
+    "Outono",
+    "Candidatura até agosto",
+    "Arranque por volta de outubro",
+    8
+   ]
+  ],
+  "criteria_h": "O que o júri procura",
+  "criteria": [
+   [
+    "Problema e solução",
+    "Um problema real e bem definido, e uma abordagem diferenciadora."
+   ],
+   [
+    "Equipa",
+    "Fundadores a construir o negócio, com tempo, competências e empenho para executar."
+   ],
+   [
+    "Tração inicial",
+    "Sinais de interesse dos clientes: pilotos, utilizadores ativos ou primeira receita."
+   ],
+   [
+    "Mercado",
+    "Grande ou em rápido crescimento, com espaço para internacionalizar."
+   ],
+   [
+    "Modelo",
+    "Assente em tecnologia e escalável."
+   ]
+  ],
+  "criteria_note": "Sem restrições de sede, nacionalidade ou setor.",
+  "steps_h": "Da candidatura ao contrato",
+  "steps": [
+   [
+    "Triagem",
+    "Depois do prazo, a equipa analisa todas as candidaturas quanto a adequação e maturidade."
+   ],
+   [
+    "Dia do júri",
+    "Os fundadores pré-selecionados fazem um pitch de três minutos, seguido de uma sessão de perguntas e respostas com a equipa e os parceiros."
+   ],
+   [
+    "Contrato",
+    "120 € uma só vez, depois 90 € + IVA por mês, durante pelo menos 12 meses."
+   ]
+  ],
+  "prep_h": "Leve isto",
+  "prep": [
+   "Pitch deck em PDF",
+   "Equipa fundadora e funções",
+   "As métricas-chave da sua fase"
+  ],
+  "tips_h": "Torne-a forte",
+  "tips": [
+   "Seja específico sobre a tração. Números valem mais do que adjetivos.",
+   "Diga por que razão é agora e por que razão a sua equipa.",
+   "Diga o que espera do programa."
+  ],
+  "quotes": [
+   [
+    "Quando comecei a Lampsy, não tínhamos equipa, dinheiro nem tração. Pouco mais de um ano depois, ganhávamos concursos internacionais.",
+    "Vicente Garção",
+    "Cofundador e CEO, Lampsy Health"
+   ],
+   [
+    "O apoio e as oportunidades valeram muito mais do que investimos na incubação.",
+    "Rodolfo José Santos",
+    "Cofundador, VeriCasa"
+   ]
+  ],
+  "faq_h": "Respostas diretas",
+  "faq": [
+   [
+    "Ficam com capital?",
+    "Não. A incubação é uma adesão paga: 90 € + IVA por mês e uma taxa de inscrição de 120 €."
+   ],
+   [
+    "Preciso de viver em Lisboa?",
+    "Não. Pode participar integralmente online, onde quer que esteja. O coworking e os escritórios são opcionais."
+   ],
+   [
+    "Preciso de ter empresa constituída?",
+    "Não. Pode candidatar-se antes de constituir."
+   ],
+   [
+    "Quanto tempo dura o compromisso?",
+    "Doze meses, no mínimo."
+   ],
+   [
+    "Quando me posso candidatar?",
+    "Quatro ciclos por ano. O de inverno fecha em novembro, o de primavera em fevereiro, o de verão em maio e o de outono em agosto."
+   ]
+  ],
+  "close_h": [
+   "Traga o deck.",
+   "Trazemos Lisboa."
+  ],
+  "close_p": "As candidaturas são analisadas após o fecho de cada ciclo. As equipas pré-selecionadas fazem pitch no Dia do Júri.",
+  "close_cta": "Candidate-se no portal oficial"
+ },
+ "hubs": {
+  "title": "Seis hubs de inovação em Lisboa — Unicorn Factory Lisboa",
+  "desc": "Beato Innovation District, AIhub, healthhub, greenhub, Engineers Hub e gaminghub: moradas, parceiros e adesão desde 50 € por mês.",
+  "h1": [
+   "Seis hubs.",
+   "Um só passe."
+  ],
+  "lead": "Comunidades setoriais que põem fundadores ao lado das empresas, investidores e especialistas da sua indústria. Quem entra num hub tem acesso às iniciativas de todos os outros.",
+  "cta": "Torne-se membro",
+  "sheets_h": [
+   "Escolha o seu",
+   "piso"
+  ],
+  "address": "Morada",
+  "partners": "Parceiros",
+  "visit": "Site do hub",
+  "map": "Abrir no mapa",
+  "list": {
+   "beato": [
+    "Beato Innovation District",
+    "Sede",
+    "O principal distrito: um campus de inovação aberta na antiga Padaria Militar, partilhado todos os dias por fundadores, freelancers, startups, scaleups, grandes empresas e pela vizinhança."
+   ],
+   "ai": [
+    "AIhub",
+    "Inteligência artificial",
+    "Para startups, empresas e investigadores de IA, machine learning e ciência de dados, com escritórios em Alvalade, workshops e eventos com empresas e universidades."
+   ],
+   "health": [
+    "healthhub",
+    "Saúde e ciências da vida",
+    "Clínicos, investigadores e indústria lado a lado no Rossio: saúde digital, medtech, biotech, saúde mental, bem-estar e longevidade."
+   ],
+   "green": [
+    "greenhub",
+    "Clima e circularidade",
+    "Climate tech, energia limpa, mobilidade, resíduos e economia circular, também no Rossio, com demo days junto de empresas parceiras."
+   ],
+   "eng": [
+    "Engineers Hub",
+    "Engenharia deep tech",
+    "Infraestruturas, construção, aeroespacial e robótica, criado com a Ordem dos Engenheiros Região Sul na Avenida Fontes Pereira de Melo."
+   ],
+   "gaming": [
+    "gaminghub",
+    "Jogos",
+    "O primeiro hub de jogos de Lisboa, dos estúdios indie à realidade virtual: editoras, programadores, investidores e jogadores em plataformas móveis, PC, consola e XR."
+   ]
+  },
+  "no_address": "Morada não publicada no site oficial",
+  "inside_h": "O que há em todos os hubs",
+  "inside": [
+   [
+    "Comunidade e eventos",
+    "Eventos exclusivos para membros, workshops, showcases e um canal da comunidade."
+   ],
+   [
+    "Especialistas e formação",
+    "Workshops técnicos, recursos de aprendizagem e o Expert Circle do hub."
+   ],
+   [
+    "Indústria",
+    "Empresas parceiras, demo days e office hours."
+   ],
+   [
+    "Espaço de trabalho",
+    "Coworking, gabinetes, salas de reunião e espaço para eventos."
+   ]
+  ],
+  "tiers_h": "Duas formas de aderir",
+  "tiers_p": "Ambas com um mínimo de 12 meses e taxa de inscrição de 120 €. Quem está em Incubação e Scaling Up tem o Immersion grátis enquanto o programa durar.",
+  "tier_a_cap": "Immersion, por mês + IVA",
+  "tier_a": "50 €",
+  "tier_b_cap": "Catalyst, por mês + IVA",
+  "tier_b": "100 €",
+  "tier_a_d": "Eventos para membros, workshops técnicos, Expert Circle, demo days, office hours com parceiros, benefícios e a newsletter do hub.",
+  "tier_b_d": "Tudo o que inclui o Immersion, mais cinco passes diários de coworking por mês e acesso ao espaço de eventos, caso a caso.",
+  "close_h": [
+   "Uma adesão,",
+   "seis portas"
+  ],
+  "close_p": "A adesão está aberta todo o ano, onde quer que esteja.",
+  "close_cta": "Torne-se membro de um hub"
+ },
+ "startups": {
+  "title": "500 startups da Unicorn Factory Lisboa — diretório pesquisável",
+  "desc": "Pesquise 500 startups incubadas ou aceleradas pela Unicorn Factory Lisboa por setor, país e estado: 260 ativas, 240 alumni, 30 países.",
+  "h1": [
+   "500",
+   "empresas"
+  ],
+  "lead": "Todas as startups do diretório oficial, numa lista rápida. Pesquise por nome ou atividade, filtre por setor, país e estado e partilhe a ligação.",
+  "cta": "Começar a pesquisar",
+  "search": "Pesquisar",
+  "search_ph": "Nome, produto, setor…",
+  "industry": "Setor",
+  "country": "País",
+  "status": "Estado",
+  "any_industry": "Todos os setores",
+  "any_country": "Todos os países",
+  "any_status": "Ativas e alumni",
+  "active": "Ativa",
+  "alumni": "Alumni",
+  "reset": "Limpar filtros",
+  "more": "Mostrar mais 60",
+  "no_country": "País não indicado",
+  "website": "Site",
+  "sectors_h": "Maiores setores",
+  "countries_h": "De onde vêm",
+  "data_note": "Fonte: a API do diretório oficial, consultada em 13 de dezembro de 2026. Unificámos etiquetas duplicadas (USA e United States, Retail Tech e RetailTech, Mobility Tech e MobilityTech, Media Tech e MediaTech). 78 registos não indicam país no site oficial.",
+  "empty": "Sem resultados. Experimente uma palavra mais ampla ou limpe um filtro."
+ },
+ "bands": {
+  "inc_crowd": [
+   "beato-crowd",
+   "Fundadores em mesas compridas numa antiga nave fabril",
+   "As antigas naves da padaria, outra vez cheias: uma noite da comunidade no Hub Criativo do Beato."
+  ],
+  "inc_comercio": [
+   "comercio",
+   "Estátua equestre de D. José I na Praça do Comércio sob um céu tempestuoso",
+   "Praça do Comércio. A cidade é o laboratório: as startups incubadas fazem pilotos com os serviços da própria Lisboa."
+  ],
+  "about_comercio": [
+   "comercio",
+   "Estátua equestre de D. José I na Praça do Comércio sob um céu tempestuoso",
+   "Uma iniciativa da Câmara Municipal de Lisboa, gerida junto ao rio, a quatro quilómetros a leste da Praça do Comércio."
+  ],
+  "edu_xabregas": [
+   "xabregas",
+   "Mural do macaco gigante de Bordalo II, feito de sucata, numa parede em Xabregas",
+   "O macaco de sucata de Bordalo II em Xabregas, a pouca distância do bairro do Beato."
+  ],
+  "edu_comercio": [
+   "comercio",
+   "Estátua equestre de D. José I na Praça do Comércio sob um céu tempestuoso",
+   "Lisboa como sala de aula: os desafios vêm das empresas e da cidade, não dos manuais."
+  ],
+  "ev_night": [
+   "beato-night",
+   "Um tubista de chapéu de palha num evento noturno no Hub Criativo do Beato",
+   "A maioria dos eventos é no Beato. Alguns acabam com uma fanfarra."
+  ],
+  "audit_desktop": [
+   "ev-desktop",
+   "Captura de ecrã da página inicial oficial a 1440 por 810 píxeis: formas abstratas coloridas, um logótipo ao centro e um banner de cookies",
+   "A página inicial oficial a 1440 × 810, captada a 13 de dezembro de 2026: formas e um logótipo, sem título, sem ação e com um banner de consentimento."
+  ],
+  "audit_mobile": [
+   "ev-mobile",
+   "Captura de ecrã do site oficial num telemóvel de 375 píxeis, com o banner de consentimento a tapar a parte inferior do ecrã",
+   "Num telemóvel de 375 px, o banner de consentimento tapa os 40% inferiores do ecrã. (Esta captura mostra também que '?m=1' na página inicial devolve um 404: o WordPress lê 'm' como data de arquivo.)"
+  ],
+  "audit_challenge": [
+   "ev-challenge",
+   "Captura de ecrã de uma página 'Please wait while your request is being verified'",
+   "O que um navegador headless, muitos crawlers de IA e pré-visualizações de ligações recebem em vez da página inicial."
+  ]
+ },
+ "events": {
+  "title": "Eventos em dezembro de 2026 — Unicorn Factory Lisboa",
+  "desc": "Demo days, almoços da comunidade e workshops na Unicorn Factory Lisboa este mês, com contagens decrescentes em tempo real e ficheiros de calendário.",
+  "h1": [
+   "Em palco",
+   "este mês"
+  ],
+  "lead": "Demo days, almoços da comunidade e workshops nos hubs. As inscrições são feitas na Luma; acrescentamos uma contagem decrescente e um ficheiro de calendário.",
+  "cta": "Ver programa",
+  "next": "A seguir",
+  "starts_in": "Começa daqui a",
+  "register": "Registe-se na Luma",
+  "ics": "Adicionar ao calendário",
+  "board_h": "Programa de dezembro",
+  "upcoming": "Em breve",
+  "past": "Já aconteceu",
+  "online": "Online",
+  "members": "Só para membros",
+  "all": "Todos os eventos na Luma",
+  "ev": {
+   "bloom": [
+    "Bloom Your Biz Demo Day",
+    "Demo day · impacto social",
+    "Uma tarde com a próxima geração de fundadores de impacto social, depois de um percurso intensivo de aprendizagem."
+   ],
+   "health": [
+    "health break",
+    "Só para membros · healthhub",
+    "Um dia inteiro no healthhub para fechar o ano com a comunidade."
+   ],
+   "circular": [
+    "LX Circular Demo Day",
+    "Demo day online · economia circular",
+    "A segunda edição do LX Circular e as startups que estão a moldar uma cidade mais circular. (Indicado oficialmente como \"LX Circular I\", embora seja a segunda edição.)"
+   ],
+   "atelier": [
+    "Christmas Atelier: My First Startup",
+    "Crianças 8–12 · workshop",
+    "Uma manhã nas férias de Natal em que as crianças criam a sua primeira startup."
+   ],
+   "intl": [
+    "International Demo Day",
+    "Online · PropTech",
+    "Portugal encontra Miami: seis startups PropTech, três de cada ecossistema, fazem pitch a um júri internacional."
+   ],
+   "expats": [
+    "Expats in Tech Lunch",
+    "Comunidade · edição de Natal",
+    "Um almoço festivo para fundadores e profissionais internacionais recém-chegados a Lisboa."
+   ]
+  },
+  "close_h": [
+   "Vemo-nos",
+   "no Beato"
+  ],
+  "close_p": "A maioria dos eventos é gratuita. Os lugares esgotam depressa.",
+  "close_cta": "Todos os eventos na Luma",
+  "poster_alt": "Cartaz do evento na Luma"
+ },
+ "education": {
+  "title": "Programas de educação para todas as idades — Unicorn Factory Lisboa",
+  "desc": "My First Startup (8–12), Innovation Summer School (14–18), Future Innovators (18+) e o Educator Innovation Program da Unicorn Factory Lisboa.",
+  "h1": [
+   "Comece",
+   "cedo"
+  ],
+  "lead": "Programas práticos em que crianças, jovens, estudantes e professores constroem ideias reais com fundadores e empresas.",
+  "cta": "Encontre um programa por idade",
+  "pick_h": "Escolha uma idade",
+  "progs": [
+   [
+    "8–12",
+    "My First Startup",
+    "As crianças identificam um problema, inventam uma solução, montam uma banca e fazem pitch a um júri real.",
+    "21–22 de dezembro, Beato Innovation District",
+    "Inscreva o seu filho",
+    "aberto"
+   ],
+   [
+    "14–18",
+    "Innovation Summer School",
+    "Alunos do secundário resolvem desafios reais de grandes empresas, criam protótipos e fazem pitch a fundadores.",
+    "junho–julho de 2027 · Lisboa, Porto, Caldas da Rainha e outras cidades",
+    "Pré-inscreva-se para 2027",
+    "aberto"
+   ],
+   [
+    "18+",
+    "Future Innovators",
+    "Transforme uma ideia numa startup com universidades, fundadores e investidores, grátis e ao seu ritmo.",
+    "Sempre aberto · próximo prémio a anunciar",
+    "Comece já",
+    "aberto"
+   ],
+   [
+    "Professores",
+    "Educator Innovation Program",
+    "Formação e um ano de mentoria para professores que levam empreendedorismo, inovação e IA para a sala de aula.",
+    "Candidaturas encerradas",
+    "Encerrado",
+    "encerrado"
+   ]
+  ],
+  "stats_h": [
+   "No último ano",
+   "em números"
+  ],
+  "stats": [
+   [
+    "10",
+    "programas"
+   ],
+   [
+    "+2000",
+    "estudantes"
+   ],
+   [
+    "+100",
+    "escolas e universidades"
+   ],
+   [
+    "+140",
+    "novas startups e ideias"
+   ],
+   [
+    "+75",
+    "mentores"
+   ],
+   [
+    "+15",
+    "nacionalidades"
+   ]
+  ],
+  "how_h": "Aprender na prática",
+  "how": [
+   [
+    "Mãos na massa",
+    "Ideação, prototipagem e pitch desde o primeiro dia."
+   ],
+   [
+    "Desafios reais",
+    "Problemas lançados por empresas e parceiros, não exercícios de manual."
+   ],
+   [
+    "Fundadores como mentores",
+    "Contacto direto com fundadores, investidores e o ecossistema."
+   ]
+  ],
+  "close_h": [
+   "Traga a sua",
+   "escola"
+  ],
+  "close_p": "Escolas e universidades podem ser parceiras nos programas e nas visitas.",
+  "close_cta": "Escreva à equipa de educação"
+ },
+ "about": {
+  "title": "Sobre a Unicorn Factory Lisboa — a plataforma de startups da Câmara Municipal de Lisboa",
+  "desc": "A Unicorn Factory Lisboa é uma iniciativa da Câmara Municipal de Lisboa para fazer de Lisboa o lugar onde os fundadores começam, crescem e ganham dimensão global. História, missão, áreas de atuação e contactos.",
+  "h1": [
+   "Do local",
+   "ao mundo"
+  ],
+  "lead": "Uma iniciativa emblemática da Câmara Municipal de Lisboa, criada para fazer de Lisboa o lugar onde os fundadores começam, crescem e ganham dimensão global.",
+  "cta": "Contacte-nos",
+  "story_h": [
+   "Uma fábrica,",
+   "de novo"
+  ],
+  "story": [
+   [
+    "1897",
+    "O rei D. Carlos funda a Manutenção Militar por decreto para alimentar o exército: farinha, pão, massa e bolachas."
+   ],
+   [
+    "2011",
+    "O último forno, na fábrica de pão, é desligado."
+   ],
+   [
+    "2016",
+    "O Estado cede à Câmara a ala sul por 50 anos. Startup Lisboa abre o Hub Criativo do Beato."
+   ],
+   [
+    "2021",
+    "A Câmara compra a ala sul na íntegra."
+   ],
+   [
+    "2023",
+    "Lisboa é designada Capital Europeia da Inovação e a Unicorn Factory abre portas no complexo."
+   ],
+   [
+    "2024",
+    "O Hub Criativo passa a Beato Innovation District."
+   ]
+  ],
+  "story_src": "Fonte: Beato Innovation District, \"Sobre\".",
+  "areas_h": "Seis áreas de trabalho",
+  "areas": [
+   [
+    "Educação",
+    "Programas de empreendedorismo para estudantes e professores, com escolas e universidades."
+   ],
+   [
+    "Startup",
+    "Incubação e aceleração da ideia à tração e aos primeiros investidores."
+   ],
+   [
+    "Scaleup",
+    "Aceleração para empresas de elevado crescimento e acesso à ronda seguinte."
+   ],
+   [
+    "Especialização",
+    "O Beato e os hubs setoriais em toda Lisboa."
+   ],
+   [
+    "Inovação aberta",
+    "Lisboa como campo de testes: startups fazem pilotos com empresas e com a Câmara."
+   ],
+   [
+    "Internacional",
+    "Apoio à instalação de equipas que chegam, hubs parceiros e summits para as que partem."
+   ]
+  ],
+  "contact_h": "A quem escrever",
+  "contacts": [
+   [
+    "Programas e questões gerais",
+    "hello@unicornfactorylisboa.com"
+   ],
+   [
+    "Educação",
+    "education@unicornfactorylisboa.com"
+   ]
+  ],
+  "contact_note": "O formulário de contacto oficial apresenta atualmente este endereço como \"hello@unicronfactorylisboa.com\", com \"unicorn\" mal escrito. O correio enviado para lá não chega à equipa.",
+  "routes_h": "Outras portas",
+  "routes": [
+   [
+    "Visitas e expedições de aprendizagem",
+    "Visitas orientadas ao ecossistema para estudantes, instituições, empresas e delegações internacionais."
+   ],
+   [
+    "Organizar um evento",
+    "Reserve espaço para eventos num dos hubs."
+   ],
+   [
+    "Espaço de trabalho",
+    "Coworking, escritórios privados e salas de reunião."
+   ],
+   [
+    "Entrar na rede",
+    "Empresas, mentores, investidores, especialistas, meio académico e parceiros internacionais."
+   ]
+  ],
+  "close_h": [
+   "A sua história",
+   "começa aqui"
+  ],
+  "close_p": "Há um lugar para si no ecossistema.",
+  "close_cta": "Contacte a equipa"
+ },
+ "audit": {
+  "title": "A auditoria: unicornfactorylisboa.com teve 43/100 — proposta de reformulação",
+  "desc": "Auditoria rigorosa de cinco pilares ao unicornfactorylisboa.com (design, compatibilidade, acessibilidade, segurança, SEO/GEO), validada por quatro modelos de ponta, com cada problema e cada correção.",
+  "h1": [
+   "43 em",
+   "100 pontos"
+  ],
+  "lead": "Auditoria rigorosa ao unicornfactorylisboa.com em cinco pilares, validada por quatro modelos de ponta, mais os erros de conteúdo que encontrámos ao reconstruí-lo.",
+  "cta": "Ver todas as conclusões",
+  "score_cap": "Pontuação de consenso, quatro modelos",
+  "pillars_h": "Cinco pilares",
+  "pillar_names": {
+   "1_design_branding": "Design e marca",
+   "2_compatibility": "Compatibilidade e velocidade",
+   "3_accessibility": "Acessibilidade",
+   "4_security_passive": "Segurança (passiva)",
+   "5_seo_geo": "SEO e pesquisa por IA",
+   "6_content": "Integridade dos conteúdos"
+  },
+  "models_h": "Quatro modelos, um veredicto",
+  "models_p": "Enviámos as nossas provas a quatro modelos de ponta através do OpenRouter. Cada um voltou a pontuar de forma independente.",
+  "content_h": [
+   "Ao reconstruir",
+   "encontrámos"
+  ],
+  "content_p": "Ao copiar o conteúdo real para esta proposta, surgiram erros que qualquer visitante pode ver hoje.",
+  "content": [
+   [
+    "Critical",
+    "O formulário de contacto manda escrever para hello@unicronfactorylisboa.com. \"Unicorn\" está mal escrito, por isso esse e-mail nunca chega à equipa."
+   ],
+   [
+    "High",
+    "Um marcador interno, \"Falta colocar partners nesta categoria.\", está publicado nas páginas inicial, de programas, de educação e sobre nós."
+   ],
+   [
+    "High",
+    "A incubação surge como \"Candidaturas abertas até 1 de dezembro de 2026\" na página de Programas Ativos, a 13 de dezembro."
+   ],
+   [
+    "High",
+    "A Mission Carbon 0 fecha a 15 de dezembro na página inicial e a 6 de dezembro na página temática."
+   ],
+   [
+    "Medium",
+    "As ligações \"Visitar site\" dos hubs trazem uma sessão fixa do Google Analytics (_gl, _ga), por isso todos os visitantes herdam o mesmo identificador de rastreio. A ligação do healthhub usa HTTP simples."
+   ],
+   [
+    "Medium",
+    "Em 78 das 500 entradas do diretório aparecem setores no campo do país; \"USA\" e \"United States\" são contabilizados separadamente, tal como \"Retail Tech\" e \"RetailTech\"."
+   ],
+   [
+    "Medium",
+    "A segunda edição do LX Circular é anunciada como \"LX Circular I Demo Day\"."
+   ],
+   [
+    "Low",
+    "O cartão da escola de verão de 2027 ainda indica \"… and more 2026\". A secção \"Our Awards\" mostra um título vazio."
+   ]
+  ],
+  "findings_h": "Todos os problemas",
+  "f_id": "ID",
+  "f_pillar": "Pilar",
+  "f_finding": "Problema",
+  "f_fix": "Como esta proposta o resolve",
+  "fixes_h": [
+   "O que muda",
+   "nesta proposta"
+  ],
+  "fixes": [
+   [
+    "Um site, duas línguas",
+    "Nove páginas em inglês, com espelho completo em português europeu em /pt/, pares hreflang e o atributo lang correto em cada página."
+   ],
+   [
+    "URLs legíveis e funcionais",
+    "Caminhos limpos, como /incubation/ e /pt/incubacao/. Sem ligações ?page_id nem erros 404 no menu."
+   ],
+   [
+    "Acessível de origem",
+    "Marcos de navegação, ligação para saltar para o conteúdo, controlos identificados, foco visível, texto preto em todas as cores da marca (AA ou melhor) e um painel de definições para tema, tamanho do texto, movimento e contraste."
+   ],
+   [
+    "Blindado",
+    "Uma Content Security Policy rigorosa, sem scripts nem fontes de terceiros, além dos cabeçalhos HSTS, frame, referrer e permissions, e um ficheiro security.txt."
+   ],
+   [
+    "Legível por máquinas",
+    "JSON-LD para a organização, eventos, FAQ e navegação estrutural, mapa do site completo, um llms.txt e sem desafios para bots."
+   ],
+   [
+    "Leve",
+    "Fontes alojadas no próprio site, sem framework, sem rastreio. Os pesos medidos estão no GitHub."
+   ]
+  ],
+  "method_h": "Como auditámos",
+  "method": "Apenas inspeção passiva e não intrusiva: um navegador Chromium real em computador (1694×766) e telemóvel (375×812), DNS da Cloudflare sobre HTTPS, cabeçalhos HTTP públicos, análise do DOM e registos públicos de violações de dados. Sem início de sessão, sem varrimentos, sem exploração de falhas. Quatro modelos reavaliaram os dados através do OpenRouter: Gemini 4 Neon 42, Claude Opus 4.8 45, GPT-5.4 41 e Grok 4.7 45.",
+  "no_breach": "Não foi encontrado nenhum registo público de violação de dados do unicornfactorylisboa.com até dezembro de 2026.",
+  "close_h": [
+   "Corrija,",
+   "depois lance"
+  ],
+  "close_p": "Cada problema, as provas e o código-fonte são públicos.",
+  "close_cta": "Abrir o repositório"
+ }
+}

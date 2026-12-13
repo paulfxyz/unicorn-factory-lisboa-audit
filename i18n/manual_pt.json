@@ -1,0 +1,16 @@
+{
+ "hub_addr": {
+  "health": "Praça Dom Pedro IV 74, 3.º andar, 1100-203 Lisboa",
+  "green": "Praça Dom Pedro IV 74, 3.º andar, 1100-203 Lisboa",
+  "eng": "Av. Fontes Pereira de Melo 17, 1.º andar, 1050-115 Lisboa"
+ },
+ "hub_partners": {
+  "ai": "Google, Portugal AI Innovation Factory (Microsoft com a Accenture e a Avanade), sitio, MEO",
+  "gaming": "APVP (Associação de Produtores de Videojogos Portugueses), IDEA Spaces"
+ },
+ "hub_alt": {
+  "beato-crowd": "Fundadores em mesas compridas numa antiga nave fabril, Hub Criativo do Beato",
+  "rossio": "Praça do Rossio, em Lisboa, com o Teatro Nacional e uma fonte de bronze",
+  "alfama": "Telhados de Alfama a descer até ao estuário do Tejo"
+ }
+}

@@ -1,0 +1,192 @@
+{
+ "items": [
+  {
+   "finding": "O primeiro ecrã em desktop mostra formas abstratas e um logótipo pequeno: sem título, sem proposta de valor, sem ação principal.",
+   "fix": "Um título, uma frase a explicar o que é a UFL e uma ligação ao que está aberto, tudo no primeiro ecrã."
+  },
+  {
+   "finding": "Não é declarada nenhuma fonte para o texto, por isso o corpo de texto recorre à Times New Roman ao lado da fonte de títulos TT Firs Neue.",
+   "fix": "Uma só família alojada no próprio servidor (Archivo) para títulos e texto, com fontes alternativas declaradas."
+  },
+  {
+   "finding": "O cabeçalho fixo sobrepõe-se aos títulos grandes ao fazer scroll, com pouco fundo, e as ligações do menu tornam-se difíceis de ler.",
+   "fix": "Um cabeçalho sólido, na cor da página; os elementos fixos são deslocados pela altura do cabeçalho."
+  },
+  {
+   "finding": "O banner de cookies cobre cerca de 45% do ecrã de um telemóvel de 375 px no primeiro carregamento.",
+   "fix": "Sem cookies e sem rastreio, logo sem banner. Um pequeno aviso dispensável indica que isto é uma proposta."
+  },
+  {
+   "finding": "O menu expõe URLs em bruto do WordPress (?page_id=438, ?page_id=442) e lista 'Scaling Up' duas vezes.",
+   "fix": "Endereços legíveis em dois idiomas e uma única entrada por destino."
+  },
+  {
+   "finding": "Os eventos remetem para a Luma, 'Why Lisbon?' descarrega um PDF e os seis hubs vivem em subdomínios separados, cada um com o seu menu.",
+   "fix": "Eventos, hubs e diretório ficam no site principal; as ligações externas estão assinaladas e levam à página certa."
+  },
+  {
+   "finding": "Os ingredientes da marca são fortes (creme, rosa, menta, azul, uma fonte de display geométrica), mas são usados sem disciplina de contraste nem hierarquia.",
+   "fix": "A paleta mantém-se em força total, em painéis planos, com texto preto em todas as cores, para que todos os pares cumpram o AA."
+  },
+  {
+   "finding": "Carregamento lento em desktop: 479 ms até ao primeiro byte, 4,4 s até ser interativo, 6,6 s até carregar.",
+   "fix": "HTML estático, sem framework, uma folha de estilos e um script diferido."
+  },
+  {
+   "finding": "HTML pesado: 195 KB na página inicial e 1,25 MB em /startups/.",
+   "fix": "O diretório completo de 500 empresas é renderizado no servidor e filtrado no browser; o peso das páginas é publicado no GitHub."
+  },
+  {
+   "finding": "28 de 74 imagens da página inicial nunca carregaram (naturalWidth 0) após um scroll completo.",
+   "fix": "Todas as imagens têm dimensões, srcset responsivo e carregamento diferido abaixo da dobra."
+  },
+  {
+   "finding": "Duas ligações do menu principal devolvem 404: 'Scaling Up' e 'Soft Landing Program'.",
+   "fix": "Todas as ligações do menu são verificadas na compilação."
+  },
+  {
+   "finding": "/pt/ redireciona em silêncio para a página inicial em inglês.",
+   "fix": "Um espelho completo em português europeu em /pt/, com caminhos traduzidos."
+  },
+  {
+   "finding": "Os shims para IE8 e IE9 (html5shiv, respond.js) continuam a ser carregados, com uma etiqueta X-UA-Compatible mal escrita.",
+   "fix": "Sem shims antigos; HTML moderno com melhoria progressiva."
+  },
+  {
+   "finding": "Sem registo IPv6 (AAAA).",
+   "fix": "Fora do âmbito de uma proposta estática; recomendado para o alojamento de produção."
+  },
+  {
+   "finding": "Stack pesada: WordPress, WPBakery e LiteSpeed, com 15 scripts, 6 folhas de estilo e jQuery.",
+   "fix": "Dois pequenos scripts próprios e uma folha de estilos."
+  },
+  {
+   "finding": "Sem landmark de navegação em toda a página.",
+   "fix": "Landmarks de cabeçalho, conteúdo principal, navegação e rodapé em todas as páginas."
+  },
+  {
+   "finding": "Sem ligação para saltar para o conteúdo.",
+   "fix": "Uma ligação de salto é o primeiro elemento focável de cada página."
+  },
+  {
+   "finding": "Seis títulos h2/h3 vazios quebram a estrutura para leitores de ecrã.",
+   "fix": "Cada secção tem um título a sério; a estrutura é verificada na compilação."
+  },
+  {
+   "finding": "Cinco ligações vazias, incluindo o logótipo, e seis botões sem nome acessível.",
+   "fix": "Todas as ligações e botões têm um nome visível ou programático."
+  },
+  {
+   "finding": "Três dos cinco campos de formulário visíveis não têm etiqueta.",
+   "fix": "Todos os campos têm uma etiqueta visível associada ao respetivo input."
+  },
+  {
+   "finding": "Falhas de contraste: menta sobre branco 1,50:1, datas cinzentas 1,84:1, rosa sobre creme 3,46:1, branco sobre rosa 3,55:1, branco sobre azul 4,27:1.",
+   "fix": "Texto preto sobre rosa (5,6:1), azul (4,9:1) e menta (14:1), e um modo de alto contraste nas definições."
+  },
+  {
+   "finding": "Um separador de linha Unicode oculto (U+2028) e espaços não separáveis estão dentro do H1.",
+   "fix": "Texto de título limpo, com quebras de linha definidas no markup."
+  },
+  {
+   "finding": "Aparece texto em português dentro de páginas lang='en', sem atributo lang.",
+   "fix": "Cada idioma tem as suas páginas com o lang correto, e o seletor de idioma tem o seu próprio lang."
+  },
+  {
+   "finding": "Não foi encontrado nenhum registo público de violação de dados em dezembro de 2026.",
+   "fix": "Sem alterações necessárias; continuar a monitorizar."
+  },
+  {
+   "finding": "A origem WordPress não envia quaisquer cabeçalhos de segurança: sem HSTS, CSP, X-Frame-Options, X-Content-Type-Options, Referrer-Policy nem Permissions-Policy.",
+   "fix": "CSP estrita com scripts, estilos e fontes só do próprio domínio, mais HSTS, frame-ancestors, nosniff e políticas de referrer e de permissões."
+  },
+  {
+   "finding": "Risco de falsificação de email: o DMARC está em p=none sem endereço de relatórios, e o SPF falha de forma suave (~all).",
+   "fix": "Recomendado: DMARC em quarantine e depois reject, com relatórios rua, e SPF -all."
+  },
+  {
+   "finding": "Nenhum registo CAA limita as autoridades que podem emitir certificados.",
+   "fix": "Recomendado: um registo CAA para a autoridade de certificação escolhida."
+  },
+  {
+   "finding": "Sem /.well-known/security.txt; o URL devolve um 404 em HTML de 109 KB.",
+   "fix": "Um security.txt com contacto e validade."
+  },
+  {
+   "finding": "O índice público da API REST (/wp-json/, 348 KB) lista os plugins instalados, incluindo o plugin de cópias de segurança duplicator.",
+   "fix": "Sem qualquer superfície de CMS; recomendado em produção: restringir o índice REST e remover plugins de cópias de segurança não usados."
+  },
+  {
+   "finding": "A enumeração de autores está aberta em /wp-json/wp/v2/users e expõe nomes de utilizador da equipa.",
+   "fix": "Sem endpoints de utilizadores; recomendado em produção: bloquear a rota de utilizadores para pedidos anónimos."
+  },
+  {
+   "finding": "O xmlrpc.php está anunciado e uma etiqueta generator revela o page builder.",
+   "fix": "Sem etiquetas generator e sem XML-RPC."
+  },
+  {
+   "finding": "Nenhum dos 15 scripts usa Subresource Integrity, e 18 ligações target=_blank não têm rel=noopener.",
+   "fix": "Sem scripts de terceiros; as ligações externas abrem no mesmo separador."
+  },
+  {
+   "finding": "Sem JSON-LD na página inicial, apesar de haver um plugin de SEO instalado.",
+   "fix": "Dados Organization, WebSite, Event, FAQPage, Service, Place, ItemList e BreadcrumbList onde se aplicam."
+  },
+  {
+   "finding": "Sem /llms.txt para agentes de IA.",
+   "fix": "Um llms.txt que resume programas, preços, hubs e prazos."
+  },
+  {
+   "finding": "Um desafio anti-bot responde a clientes sem JavaScript com uma página 'One moment, please' de 12 KB, até para robots.txt e sitemap.xml, escondendo o site da pesquisa por IA e das pré-visualizações de ligações.",
+   "fix": "Páginas estáticas simples para todos os clientes. Nota: a proteção anti-bot da própria SiteGround também tem de ser desligada para o domínio desta proposta."
+  },
+  {
+   "finding": "lang='en' aparece com og:locale pt_PT, não há etiquetas hreflang e /pt/ redireciona para inglês.",
+   "fix": "lang, og:locale e hreflang coerentes, incluindo x-default."
+  },
+  {
+   "finding": "O índice de sitemaps lista um só sitemap filho; startups e eventos não têm páginas indexáveis.",
+   "fix": "Um só sitemap com todas as páginas nos dois idiomas e respetivas alternativas."
+  },
+  {
+   "finding": "Dois URLs do menu dão 404 e 'Why Lisbon?' é um PDF em vez de uma página indexável.",
+   "fix": "Todos os destinos são páginas HTML no sitemap."
+  },
+  {
+   "finding": "O alt da imagem social é 'Homepage' e a imagem existe só em WebP.",
+   "fix": "Um cartão PNG de 1200×630 por idioma, com alt descritivo."
+  },
+  {
+   "finding": "O formulário de contacto pede para escrever para hello@unicronfactorylisboa.com ('unicorn' mal escrito), um endereço que não recebe correio.",
+   "fix": "O endereço correto em todo o lado; o erro é assinalado na página Sobre."
+  },
+  {
+   "finding": "Um texto provisório interno, 'Falta colocar partners nesta categoria.', está publicado em quatro páginas.",
+   "fix": "Sem texto provisório; os grupos de parceiros vazios simplesmente não são apresentados."
+  },
+  {
+   "finding": "A Incubação mostra 'Applications open until 1 December 2026' a 13 de dezembro.",
+   "fix": "Os prazos são datas nos dados, por isso as candidaturas expiradas aparecem riscadas e são movidas automaticamente."
+  },
+  {
+   "finding": "A Mission Carbon 0 fecha a 15 de dezembro numa página e a 6 de dezembro noutra.",
+   "fix": "Uma única fonte de verdade por programa, apresentada em todo o lado a partir do mesmo registo."
+  },
+  {
+   "finding": "As ligações dos hubs trazem fixa uma sessão de Google Analytics (_gl, _ga), por isso todos os visitantes partilham o mesmo ID de rastreio; a ligação do healthhub é http simples.",
+   "fix": "Ligações https limpas, sem parâmetros de rastreio."
+  },
+  {
+   "finding": "78 de 500 entradas do diretório mostram setores no campo do país, e etiquetas duplicadas dividem as contagens (USA / United States, Retail Tech / RetailTech).",
+   "fix": "Etiquetas normalizadas, 'País não indicado' onde falta, e uma nota sobre os dados no diretório."
+  },
+  {
+   "finding": "A segunda edição da LX Circular é anunciada como 'LX Circular I Demo Day'.",
+   "fix": "O evento tem o nome do que realmente é, com a discrepância assinalada."
+  },
+  {
+   "finding": "O cartão da Summer School 2027 diz '… and more 2026', e a secção 'Our Awards' é um título vazio.",
+   "fix": "Datas geradas a partir dos dados; sem secções vazias."
+  }
+ ]
+}

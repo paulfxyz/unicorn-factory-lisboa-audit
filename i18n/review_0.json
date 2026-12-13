@@ -1,0 +1,128 @@
+{
+ "fixes": [
+  {
+   "path": "meta.site",
+   "pt": "Unicorn Factory Lisboa — proposta de reformulação",
+   "why": "Evita o anglicismo desnecessário \"redesign\"."
+  },
+  {
+   "path": "meta.proposal_bar",
+   "pt": "Proposta independente de reformulação. Não é o site oficial.",
+   "why": "Formulação mais natural e pontuação mais clara."
+  },
+  {
+   "path": "footer.disclaimer",
+   "pt": "Proposta de reformulação independente e não solicitada, da autoria de Paul Fleury. Sem afiliação ou aprovação da Unicorn Factory Lisboa ou da Câmara Municipal de Lisboa. Os dados dos programas, os preços e as datas foram retirados de unicornfactorylisboa.com a 13 de dezembro de 2026; confirme sempre no site oficial antes de se candidatar.",
+   "why": "Evita o anglicismo desnecessário \"redesign\"."
+  },
+  {
+   "path": "home.desc",
+   "pt": "A plataforma de startups da Câmara Municipal de Lisboa: incubação desde 90 € por mês sem ficar com capital, um programa global de scaleup, seis hubs setoriais e 500 startups. Proposta de reformulação.",
+   "why": "Evita o anglicismo desnecessário \"redesign\"."
+  },
+  {
+   "path": "settings.m_auto",
+   "pt": "Conforme o dispositivo",
+   "why": "Opção de interface mais idiomática em português."
+  },
+  {
+   "path": "settings.reset",
+   "pt": "Repor as predefinições",
+   "why": "Falta o artigo definido na formulação mais natural."
+  },
+  {
+   "path": "js.matches",
+   "pt": "{n} opções disponíveis",
+   "why": "\"Linhas abertas para si\" é um decalque pouco natural."
+  },
+  {
+   "path": "home.h1[0]",
+   "pt": "É só",
+   "why": "Tom mais curto, direto e idiomático para o título."
+  },
+  {
+   "path": "home.t_word_cap",
+   "pt": "Construída para fazer pão para o exército",
+   "why": "\"Cozer para o exército\" é ambíguo e pouco natural."
+  },
+  {
+   "path": "home.t_text",
+   "pt": "A sede fica no Beato, na ala sul da Manutenção Militar, o complexo que cozeu pão, massas e bolachas para o exército português de 1897 até o último forno se apagar, em 2011. A Câmara Municipal de Lisboa assumiu-o em 2016 e encheu-o de fundadores. Hoje, a Unicorn Factory Lisboa tem incubação para equipas em fase inicial, um programa de scaleup para empresas que cruzam fronteiras, programas temáticos criados com a indústria e seis hubs setoriais, do Rossio a Alvalade. Desde 2012, apoiou mais de 1000 startups, que levantaram mais de mil milhões de euros e criaram 6000 postos de trabalho. Não fica com capital, e a adesão faz-se online, antes mesmo de registar uma empresa.",
+   "why": "Corrige os plurais de \"massas\" e \"bolachas\" e torna o valor monetário mais natural em texto corrido."
+  },
+  {
+   "path": "home.fit.seed",
+   "pt": "Ronda de investimento captada",
+   "why": "\"Ronda levantada\" é um decalque pouco idiomático."
+  },
+  {
+   "path": "home.cmp_h",
+   "pt": "Tudo em dois números",
+   "why": "Evita o decalque pouco natural \"O acordo todo\"."
+  },
+  {
+   "path": "home.cmp_a_cap",
+   "pt": "Capital que pedimos",
+   "why": "Transmite melhor \"Equity we take\" do que \"capital que retemos\"."
+  },
+  {
+   "path": "home.cmp_p",
+   "pt": "A incubação custa 90 € por mês mais IVA, com 120 € de inscrição e um mínimo de 12 meses. A adesão é online, de qualquer lugar, e não é preciso ter empresa registada. Um lugar em coworking acrescenta 100 €; um gabinete privado começa a partir de 260 €.",
+   "why": "\"Começa a partir de\" é mais claro para indicar o preço inicial."
+  },
+  {
+   "path": "home.verbs[1][1]",
+   "pt": "O Global ScalingUp acompanha uma turma em quatro ecossistemas — Europa, MENA, EUA e Brasil — durante seis meses.",
+   "why": "Formulação mais natural e legível para a operação da turma nos quatro ecossistemas."
+  },
+  {
+   "path": "home.verbs[2][1]",
+   "pt": "Lisboa é a ponte nos dois sentidos: apoio à instalação para equipas que chegam, hubs parceiros e cimeiras para as que partem.",
+   "why": "Traduz o anglicismo dispensável \"soft landing\" de forma natural."
+  },
+  {
+   "path": "home.quote",
+   "pt": "A dada altura, 33% dos nossos contactos vieram da UFL.",
+   "why": "Evita o anglicismo \"leads\"."
+  },
+  {
+   "path": "home.close_h[0]",
+   "pt": "Até o",
+   "why": "Repõe a agência presente no original e mantém o título em duas linhas curtas."
+  },
+  {
+   "path": "home.close_h[1]",
+   "pt": "tornar real",
+   "why": "Completa corretamente a construção \"Até o tornar real\"."
+  },
+  {
+   "path": "programs.cta",
+   "pt": "Ir para a lista",
+   "why": "\"Quadro\" é um decalque pouco natural neste contexto de interface."
+  }
+ ],
+ "verdict": "A tradução está globalmente sólida e consistente, mas beneficia de alguns ajustes de naturalidade, anglicismos e decalques.",
+ "usage": {
+  "prompt_tokens": 5620,
+  "completion_tokens": 3128,
+  "total_tokens": 8748,
+  "cost": 0.0515845,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 5617,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0515845,
+   "upstream_inference_prompt_cost": 0.0140485,
+   "upstream_inference_completions_cost": 0.037536
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2026,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ }
+}

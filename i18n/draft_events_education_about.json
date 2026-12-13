@@ -1,0 +1,262 @@
+{
+ "events": {
+  "title": "Eventos em dezembro de 2026 — Unicorn Factory Lisboa",
+  "desc": "Demo days, almoços da comunidade e workshops na Unicorn Factory Lisboa este mês, com contagens decrescentes em direto e ficheiros de calendário.",
+  "h1": [
+   "Em palco",
+   "este mês"
+  ],
+  "lead": "Demo days, almoços da comunidade e workshops nos hubs. O registo é feito na Luma; nós juntamos uma contagem decrescente e um ficheiro de calendário.",
+  "cta": "Ver programa",
+  "next": "A seguir",
+  "starts_in": "Começa em",
+  "register": "Registar na Luma",
+  "ics": "Adicionar ao calendário",
+  "board_h": "Programa de dezembro",
+  "upcoming": "Em breve",
+  "past": "Já aconteceu",
+  "online": "Online",
+  "members": "Só para membros",
+  "all": "Todos os eventos na Luma",
+  "ev": {
+   "bloom": [
+    "Bloom Your Biz Demo Day",
+    "Demo day · impacto social",
+    "Uma tarde com a próxima geração de fundadores de impacto social, depois de um percurso intensivo de aprendizagem."
+   ],
+   "health": [
+    "health break",
+    "Só para membros · healthhub",
+    "Um dia inteiro no healthhub para fechar o ano com a comunidade."
+   ],
+   "circular": [
+    "LX Circular Demo Day",
+    "Demo day online · economia circular",
+    "A segunda edição do LX Circular e as startups que estão a moldar uma cidade mais circular. (Listado oficialmente como 'LX Circular I', embora seja a segunda edição.)"
+   ],
+   "atelier": [
+    "Christmas Atelier: My First Startup",
+    "Crianças 8–12 · workshop",
+    "Uma manhã nas férias de Natal em que as crianças criam a sua primeira startup."
+   ],
+   "intl": [
+    "International Demo Day",
+    "Online · PropTech",
+    "Portugal encontra Miami: seis startups PropTech, três de cada ecossistema, fazem pitch a um júri internacional."
+   ],
+   "expats": [
+    "Expats in Tech Lunch",
+    "Comunidade · edição de Natal",
+    "Um almoço festivo para fundadores e profissionais internacionais recém-chegados a Lisboa."
+   ]
+  },
+  "close_h": [
+   "Vemo-nos",
+   "no Beato"
+  ],
+  "close_p": "A maioria dos eventos é gratuita. Os lugares esgotam depressa.",
+  "close_cta": "Todos os eventos na Luma",
+  "poster_alt": "Cartaz do evento na Luma"
+ },
+ "education": {
+  "title": "Programas de educação para todas as idades — Unicorn Factory Lisboa",
+  "desc": "My First Startup (8–12), Innovation Summer School (14–18), Future Innovators (18+) e o Educator Innovation Program da Unicorn Factory Lisboa.",
+  "h1": [
+   "Começar",
+   "cedo"
+  ],
+  "lead": "Programas práticos em que crianças, jovens, estudantes e professores constroem ideias reais com fundadores e empresas.",
+  "cta": "Encontrar programa por idade",
+  "pick_h": "Escolha uma idade",
+  "progs": [
+   [
+    "8–12",
+    "My First Startup",
+    "As crianças identificam um problema, inventam uma solução, montam uma banca e fazem pitch a um júri real.",
+    "21–22 de dezembro, Beato Innovation District",
+    "Inscreva o seu filho",
+    "open"
+   ],
+   [
+    "14–18",
+    "Innovation Summer School",
+    "Alunos do secundário resolvem desafios reais de grandes empresas, criam protótipos e fazem pitch a fundadores.",
+    "junho–julho de 2027 · Lisboa, Porto, Caldas da Rainha e mais",
+    "Pré-inscreva-se para 2027",
+    "open"
+   ],
+   [
+    "18+",
+    "Future Innovators",
+    "Transforme uma ideia numa startup com universidades, fundadores e investidores, grátis e ao seu ritmo.",
+    "Sempre aberto · próximo prémio a anunciar",
+    "Comece já",
+    "open"
+   ],
+   [
+    "Professores",
+    "Educator Innovation Program",
+    "Formação e um ano de mentoria para professores que levam empreendedorismo, inovação e IA para a sala de aula.",
+    "Candidaturas encerradas",
+    "Encerrado",
+    "closed"
+   ]
+  ],
+  "stats_h": [
+   "O ano passado",
+   "em números"
+  ],
+  "stats": [
+   [
+    "10",
+    "programas"
+   ],
+   [
+    "+2000",
+    "estudantes"
+   ],
+   [
+    "+100",
+    "escolas e universidades"
+   ],
+   [
+    "+140",
+    "novas startups e ideias"
+   ],
+   [
+    "+75",
+    "mentores"
+   ],
+   [
+    "+15",
+    "nacionalidades"
+   ]
+  ],
+  "how_h": "Aprender fazendo",
+  "how": [
+   [
+    "Mãos na massa",
+    "Ideação, prototipagem e pitch desde o primeiro dia."
+   ],
+   [
+    "Desafios reais",
+    "Problemas lançados por empresas e parceiros, não exercícios de manual."
+   ],
+   [
+    "Fundadores como mentores",
+    "Contacto direto com fundadores, investidores e o ecossistema."
+   ]
+  ],
+  "close_h": [
+   "Traga a sua",
+   "escola"
+  ],
+  "close_p": "Escolas e universidades podem ser parceiras em programas e visitas.",
+  "close_cta": "Escreva à equipa de educação"
+ },
+ "about": {
+  "title": "Sobre a Unicorn Factory Lisboa — a plataforma de startups da Câmara Municipal de Lisboa",
+  "desc": "A Unicorn Factory Lisboa é uma iniciativa da Câmara Municipal de Lisboa para fazer de Lisboa o lugar onde os fundadores começam, crescem e chegam ao mundo. História, missão, áreas de atuação e contactos.",
+  "h1": [
+   "Do local",
+   "ao global"
+  ],
+  "lead": "Uma iniciativa emblemática da Câmara Municipal de Lisboa, criada para fazer de Lisboa o lugar onde os fundadores começam, crescem e chegam ao mundo.",
+  "cta": "Contacte-nos",
+  "story_h": [
+   "Uma fábrica,",
+   "outra vez"
+  ],
+  "story": [
+   [
+    "1897",
+    "O rei D. Carlos funda a Manutenção Militar por decreto para alimentar o exército: farinha, pão, massa e bolachas."
+   ],
+   [
+    "2011",
+    "O último forno, na fábrica de pão, é desligado."
+   ],
+   [
+    "2016",
+    "O Estado cede à Câmara a ala sul por 50 anos. A Startup Lisboa abre o Hub Criativo do Beato."
+   ],
+   [
+    "2021",
+    "A Câmara compra a ala sul na íntegra."
+   ],
+   [
+    "2023",
+    "Lisboa é nomeada Capital Europeia da Inovação e a Unicorn Factory abre portas dentro do complexo."
+   ],
+   [
+    "2024",
+    "O Hub Criativo passa a Beato Innovation District."
+   ]
+  ],
+  "story_src": "Fonte: Beato Innovation District, 'Sobre'.",
+  "areas_h": "Seis áreas de trabalho",
+  "areas": [
+   [
+    "Educação",
+    "Programas de empreendedorismo para estudantes e professores, com escolas e universidades."
+   ],
+   [
+    "Startup",
+    "Incubação e aceleração da ideia à tração e aos primeiros investidores."
+   ],
+   [
+    "Scaleup",
+    "Aceleração para empresas de elevado crescimento e acesso à ronda seguinte."
+   ],
+   [
+    "Especialização",
+    "O Beato e os hubs setoriais por toda a Lisboa."
+   ],
+   [
+    "Inovação aberta",
+    "Lisboa como campo de testes: startups fazem pilotos com empresas e com a Câmara."
+   ],
+   [
+    "Internacional",
+    "Soft landing para equipas que chegam, hubs parceiros e summits para as que partem."
+   ]
+  ],
+  "contact_h": "A quem escrever",
+  "contacts": [
+   [
+    "Programas e questões gerais",
+    "hello@unicornfactorylisboa.com"
+   ],
+   [
+    "Educação",
+    "education@unicornfactorylisboa.com"
+   ]
+  ],
+  "contact_note": "O formulário de contacto oficial apresenta atualmente este endereço como 'hello@unicronfactorylisboa.com', com 'unicorn' mal escrito. O correio enviado para lá não chega à equipa.",
+  "routes_h": "Outras portas",
+  "routes": [
+   [
+    "Visitas e expedições de aprendizagem",
+    "Visitas orientadas ao ecossistema para estudantes, instituições, empresas e delegações internacionais."
+   ],
+   [
+    "Organizar um evento",
+    "Reserve espaço para eventos num dos hubs."
+   ],
+   [
+    "Espaço de trabalho",
+    "Coworking, escritórios privados e salas de reunião."
+   ],
+   [
+    "Entrar na rede",
+    "Empresas, mentores, investidores, especialistas, academia e parceiros internacionais."
+   ]
+  ],
+  "close_h": [
+   "A sua história",
+   "começa aqui"
+  ],
+  "close_p": "Há um lugar para si no ecossistema.",
+  "close_cta": "Contacte a equipa"
+ }
+}

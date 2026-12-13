@@ -1,0 +1,37 @@
+# Unicorn Factory Lisboa — independent redesign proposal (v2.0)
+
+> An unsolicited, open-source redesign proposal and public audit of https://unicornfactorylisboa.com/, the City of Lisbon's startup platform. Not the official site. Facts, prices and dates were read from the official site on 13 December 2026; confirm there before applying.
+
+## Facts
+- Incubation: €90 + VAT per month, €120 enrolment fee, 12-month minimum, no equity, online from anywhere, no registered company needed. Optional coworking seat +€100/month, private office from +€260/month.
+- Batches: Winter (apply by November), Spring (apply by February), Summer (apply by May), Fall (apply by August).
+- Hubs: Beato Innovation District (HQ, Av. Infante Dom Henrique 143, 1950-406 Lisboa), AIhub (Rua João Saraiva 38), healthhub and greenhub (Praça Dom Pedro IV 74, 3rd floor), Engineers Hub (Av. Fontes Pereira de Melo 17, 1st floor), gaminghub.
+- Hub membership: Immersion €50 + VAT/month, Catalyst €100 + VAT/month, 12-month minimum, €120 enrolment.
+- Track record: 1,000+ startups supported since 2012, €1B+ raised, 6,000+ jobs, 40+ nationalities.
+- Open calls in December 2026: Global ScalingUp (until 13 Dec 2026), Mission Carbon 0 (until 15 Dec 2026), From Start to Table (until 10 Jan 2027).
+- Contact: hello@unicornfactorylisboa.com · education@unicornfactorylisboa.com
+
+## Pages (English)
+- [Home](https://factory.paulfleury.com/)
+- [Programs and live deadlines](https://factory.paulfleury.com/programs/)
+- [Incubation, with cost builder](https://factory.paulfleury.com/incubation/)
+- [Six hubs](https://factory.paulfleury.com/hubs/)
+- [500-startup directory](https://factory.paulfleury.com/startups/)
+- [Events](https://factory.paulfleury.com/events/)
+- [Education](https://factory.paulfleury.com/education/)
+- [About and history](https://factory.paulfleury.com/about/)
+- [The audit: 43/100, 47 findings](https://factory.paulfleury.com/audit/)
+
+## Páginas (português europeu)
+- [Início](https://factory.paulfleury.com/pt/)
+- [Programas](https://factory.paulfleury.com/pt/programas/)
+- [Incubação](https://factory.paulfleury.com/pt/incubacao/)
+- [Hubs](https://factory.paulfleury.com/pt/hubs/)
+- [Startups](https://factory.paulfleury.com/pt/startups/)
+- [Eventos](https://factory.paulfleury.com/pt/eventos/)
+- [Educação](https://factory.paulfleury.com/pt/educacao/)
+- [Sobre](https://factory.paulfleury.com/pt/sobre/)
+- [Auditoria](https://factory.paulfleury.com/pt/auditoria/)
+
+## Source
+- https://github.com/paulfxyz/unicorn-factory-lisboa-redesign (MIT)

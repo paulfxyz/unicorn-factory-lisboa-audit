@@ -1,0 +1,138 @@
+{
+ "fixes": [
+  {
+   "path": "audit.content[5][1]",
+   "pt": "Em 78 das 500 entradas do diretório aparecem setores no campo do país; \"USA\" e \"United States\" são contabilizados separadamente, tal como \"Retail Tech\" e \"RetailTech\".",
+   "why": "Pontuação de citações e formulação mais natural."
+  },
+  {
+   "path": "audit.content[6][1]",
+   "pt": "A segunda edição do LX Circular é anunciada como \"LX Circular I Demo Day\".",
+   "why": "Aspas consistentes."
+  },
+  {
+   "path": "audit.content[7][1]",
+   "pt": "O cartão da escola de verão de 2027 ainda indica \"… and more 2026\". A secção \"Our Awards\" mostra um título vazio.",
+   "why": "Traduz o termo genérico e uniformiza as aspas."
+  },
+  {
+   "path": "audit.findings_h",
+   "pt": "Todos os problemas",
+   "why": "Título mais natural no plural."
+  },
+  {
+   "path": "audit.fixes[2][1]",
+   "pt": "Marcos de navegação, ligação para saltar para o conteúdo, controlos identificados, foco visível, texto preto em todas as cores da marca (AA ou melhor) e um painel de definições para tema, tamanho do texto, movimento e contraste.",
+   "why": "Elimina o anglicismo desnecessário e melhora a fluidez."
+  },
+  {
+   "path": "audit.fixes[3][1]",
+   "pt": "Uma Content Security Policy rigorosa, sem scripts nem fontes de terceiros, além dos cabeçalhos HSTS, frame, referrer e permissions, e um ficheiro security.txt.",
+   "why": "Completa a construção e clarifica security.txt."
+  },
+  {
+   "path": "audit.fixes[4][1]",
+   "pt": "JSON-LD para a organização, eventos, FAQ e navegação estrutural, mapa do site completo, um llms.txt e sem desafios para bots.",
+   "why": "Traduz termos de interface e melhora a construção."
+  },
+  {
+   "path": "audit.method",
+   "pt": "Apenas inspeção passiva e não intrusiva: um navegador Chromium real em computador (1694×766) e telemóvel (375×812), DNS da Cloudflare sobre HTTPS, cabeçalhos HTTP públicos, análise do DOM e registos públicos de violações de dados. Sem início de sessão, sem varrimentos, sem exploração de falhas. Quatro modelos reavaliaram os dados através do OpenRouter: Gemini 4 Neon 42, Claude Opus 4.8 45, GPT-5.4 41 e Grok 4.7 45.",
+   "why": "Substitui anglicismos desnecessários e torna a redação mais natural."
+  },
+  {
+   "path": "audit.no_breach",
+   "pt": "Não foi encontrado nenhum registo público de violação de dados do unicornfactorylisboa.com até dezembro de 2026.",
+   "why": "\"Até\" transmite corretamente o sentido temporal de \"as of\"."
+  },
+  {
+   "path": "nf.p",
+   "pt": "Esta página não existe, ao contrário dos erros 404 no menu oficial.",
+   "why": "Formulação mais idiomática."
+  },
+  {
+   "path": "board.b_fstt_w",
+   "pt": "Lisboa e no estrangeiro",
+   "why": "Preposição necessária em português."
+  },
+  {
+   "path": "board.b_mfs_s",
+   "pt": "21–22 de dez.",
+   "why": "Formato de data português."
+  },
+  {
+   "path": "sheets.sh_inc[2]",
+   "pt": "Uma adesão paga, sem participação no capital: mentores, investidores, pilotos com empresas e uma comunidade de 250 startups ativas, desde 90 € por mês.",
+   "why": "Traduz \"not an equity deal\" de forma mais idiomática."
+  },
+  {
+   "path": "sheets.sh_gsu[2]",
+   "pt": "Uma turma, quatro ecossistemas, seis meses: Europa, MENA, EUA e Brasil. As candidaturas encerram a 13 de dezembro.",
+   "why": "Formulação mais natural para o fecho de candidaturas."
+  },
+  {
+   "path": "alts.tram_loop",
+   "pt": "Vídeo acelerado do elétrico 28 de Lisboa a subir pela cidade à noite",
+   "why": "Traduz o anglicismo desnecessário."
+  },
+  {
+   "path": "alts.bridge",
+   "pt": "A Ponte 25 de Abril, uma ponte suspensa vermelha sobre o Tejo, vista de cima",
+   "why": "Usa a designação própria da ponte e melhora a sintaxe."
+  },
+  {
+   "path": "active.gsu[6]",
+   "pt": "Ir",
+   "why": "Traduz o texto de ação."
+  },
+  {
+   "path": "active.mc[2]",
+   "pt": "Para soluções comprovadas (TRL 6+) que reduzam emissões na mobilidade, nos resíduos e materiais e na reabilitação urbana. Sete desafios reais, um piloto nas instalações dos parceiros em Lisboa e impacto medido em relação a uma linha de base.",
+   "why": "Corrige calques e melhora a terminologia técnica."
+  },
+  {
+   "path": "active.fstt[6]",
+   "pt": "Alimentação",
+   "why": "Traduz a etiqueta de categoria."
+  },
+  {
+   "path": "thematic.th_lifa",
+   "pt": "Inovação social · pilotos de GovTech com a Câmara Municipal de Lisboa",
+   "why": "Completa o nome da entidade."
+  },
+  {
+   "path": "thematic.th_htc",
+   "pt": "Descarbonização dos cuidados de saúde",
+   "why": "Formulação nominal mais natural para um tema."
+  },
+  {
+   "path": "incubation_extra.active",
+   "pt": "startups atualmente no programa",
+   "why": "Ordem de palavras mais natural em português."
+  }
+ ],
+ "verdict": "A tradução é globalmente boa e consistente, mas beneficia de alguns ajustes de terminologia, anglicismos e formulações mais idiomáticas em pt-PT.",
+ "usage": {
+  "prompt_tokens": 6153,
+  "completion_tokens": 3156,
+  "total_tokens": 9309,
+  "cost": 0.053253,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 6150,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.053253,
+   "upstream_inference_prompt_cost": 0.015381,
+   "upstream_inference_completions_cost": 0.037872
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1997,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ }
+}

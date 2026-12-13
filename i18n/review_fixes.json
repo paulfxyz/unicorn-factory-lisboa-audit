@@ -1,0 +1,817 @@
+[
+ {
+  "path": "meta.site",
+  "pt": "Unicorn Factory Lisboa — proposta de reformulação",
+  "why": "Evita o anglicismo desnecessário \"redesign\"."
+ },
+ {
+  "path": "meta.proposal_bar",
+  "pt": "Proposta independente de reformulação. Não é o site oficial.",
+  "why": "Formulação mais natural e pontuação mais clara."
+ },
+ {
+  "path": "footer.disclaimer",
+  "pt": "Proposta de reformulação independente e não solicitada, da autoria de Paul Fleury. Sem afiliação ou aprovação da Unicorn Factory Lisboa ou da Câmara Municipal de Lisboa. Os dados dos programas, os preços e as datas foram retirados de unicornfactorylisboa.com a 13 de dezembro de 2026; confirme sempre no site oficial antes de se candidatar.",
+  "why": "Evita o anglicismo desnecessário \"redesign\"."
+ },
+ {
+  "path": "home.desc",
+  "pt": "A plataforma de startups da Câmara Municipal de Lisboa: incubação desde 90 € por mês sem ficar com capital, um programa global de scaleup, seis hubs setoriais e 500 startups. Proposta de reformulação.",
+  "why": "Evita o anglicismo desnecessário \"redesign\"."
+ },
+ {
+  "path": "settings.m_auto",
+  "pt": "Conforme o dispositivo",
+  "why": "Opção de interface mais idiomática em português."
+ },
+ {
+  "path": "settings.reset",
+  "pt": "Repor as predefinições",
+  "why": "Falta o artigo definido na formulação mais natural."
+ },
+ {
+  "path": "js.matches",
+  "pt": "{n} opções disponíveis",
+  "why": "\"Linhas abertas para si\" é um decalque pouco natural."
+ },
+ {
+  "path": "home.h1[0]",
+  "pt": "É só",
+  "why": "Tom mais curto, direto e idiomático para o título."
+ },
+ {
+  "path": "home.t_word_cap",
+  "pt": "Construída para fazer pão para o exército",
+  "why": "\"Cozer para o exército\" é ambíguo e pouco natural."
+ },
+ {
+  "path": "home.t_text",
+  "pt": "A sede fica no Beato, na ala sul da Manutenção Militar, o complexo que cozeu pão, massas e bolachas para o exército português de 1897 até o último forno se apagar, em 2011. A Câmara Municipal de Lisboa assumiu-o em 2016 e encheu-o de fundadores. Hoje, a Unicorn Factory Lisboa tem incubação para equipas em fase inicial, um programa de scaleup para empresas que cruzam fronteiras, programas temáticos criados com a indústria e seis hubs setoriais, do Rossio a Alvalade. Desde 2012, apoiou mais de 1000 startups, que levantaram mais de mil milhões de euros e criaram 6000 postos de trabalho. Não fica com capital, e a adesão faz-se online, antes mesmo de registar uma empresa.",
+  "why": "Corrige os plurais de \"massas\" e \"bolachas\" e torna o valor monetário mais natural em texto corrido."
+ },
+ {
+  "path": "home.fit.seed",
+  "pt": "Ronda de investimento captada",
+  "why": "\"Ronda levantada\" é um decalque pouco idiomático."
+ },
+ {
+  "path": "home.cmp_h",
+  "pt": "Tudo em dois números",
+  "why": "Evita o decalque pouco natural \"O acordo todo\"."
+ },
+ {
+  "path": "home.cmp_a_cap",
+  "pt": "Capital que pedimos",
+  "why": "Transmite melhor \"Equity we take\" do que \"capital que retemos\"."
+ },
+ {
+  "path": "home.cmp_p",
+  "pt": "A incubação custa 90 € por mês mais IVA, com 120 € de inscrição e um mínimo de 12 meses. A adesão é online, de qualquer lugar, e não é preciso ter empresa registada. Um lugar em coworking acrescenta 100 €; um gabinete privado começa a partir de 260 €.",
+  "why": "\"Começa a partir de\" é mais claro para indicar o preço inicial."
+ },
+ {
+  "path": "home.verbs[1][1]",
+  "pt": "O Global ScalingUp acompanha uma turma em quatro ecossistemas — Europa, MENA, EUA e Brasil — durante seis meses.",
+  "why": "Formulação mais natural e legível para a operação da turma nos quatro ecossistemas."
+ },
+ {
+  "path": "home.verbs[2][1]",
+  "pt": "Lisboa é a ponte nos dois sentidos: apoio à instalação para equipas que chegam, hubs parceiros e cimeiras para as que partem.",
+  "why": "Traduz o anglicismo dispensável \"soft landing\" de forma natural."
+ },
+ {
+  "path": "home.quote",
+  "pt": "A dada altura, 33% dos nossos contactos vieram da UFL.",
+  "why": "Evita o anglicismo \"leads\"."
+ },
+ {
+  "path": "home.close_h[0]",
+  "pt": "Até o",
+  "why": "Repõe a agência presente no original e mantém o título em duas linhas curtas."
+ },
+ {
+  "path": "home.close_h[1]",
+  "pt": "tornar real",
+  "why": "Completa corretamente a construção \"Até o tornar real\"."
+ },
+ {
+  "path": "programs.cta",
+  "pt": "Ir para a lista",
+  "why": "\"Quadro\" é um decalque pouco natural neste contexto de interface."
+ },
+ {
+  "path": "programs.how[1][1]",
+  "pt": "A equipa e os parceiros da indústria escolhem as candidaturas mais adequadas.",
+  "why": "\"Best fit\" refere-se às candidaturas mais adequadas, não às mais fortes."
+ },
+ {
+  "path": "programs.close_p",
+  "pt": "As candidaturas reabrem. A adesão aos hubs está aberta todos os dias do ano.",
+  "why": "Formulação mais natural para chamadas que voltam a abrir."
+ },
+ {
+  "path": "incubation.stages.idea[1]",
+  "pt": "Tem um problema que vale a pena resolver e quer testá-lo com clientes reais.",
+  "why": "Completa a frase e evita uma construção fragmentada."
+ },
+ {
+  "path": "incubation.stages.preseed[3]",
+  "pt": "A maioria das startups incubadas está aqui. Foco: receita inicial, preparação para captar investimento e desenvolvimento dos fundadores.",
+  "why": "Traduz \"fundraising\" e melhora a naturalidade de \"desenvolvimento de fundadores\"."
+ },
+ {
+  "path": "incubation.stages.series[1]",
+  "pt": "A aumentar a equipa e pronta para internacionalizar.",
+  "why": "\"A escalar a equipa\" é um anglicismo evitável."
+ },
+ {
+  "path": "incubation.stages.series[3]",
+  "pt": "Nesta fase, o programa de scaleup é mais indicado: liderança, expansão internacional e ligação a investidores e empresas.",
+  "why": "Traduz \"matching\" e torna a enumeração mais fluida."
+ },
+ {
+  "path": "incubation.cadence[0][1]",
+  "pt": "Integração",
+  "why": "\"Onboarding\" deve ser traduzido."
+ },
+ {
+  "path": "incubation.cadence[1][1]",
+  "pt": "Ponto de situação",
+  "why": "Alternativa portuguesa natural a \"Check-in\"."
+ },
+ {
+  "path": "incubation.cadence[2][2]",
+  "pt": "Eventos, formação e acompanhamento individual.",
+  "why": "Traduz \"one-to-one coaching\" de forma natural."
+ },
+ {
+  "path": "incubation.gets[1][0]",
+  "pt": "Captação de investimento",
+  "why": "Traduz \"Fundraising\" e mantém a terminologia consistente."
+ },
+ {
+  "path": "incubation.gets[1][1]",
+  "pt": "Estratégia e ligações a 150 investidores.",
+  "why": "\"Ligações a investidores\" transmite melhor o sentido de \"introductions\"."
+ },
+ {
+  "path": "incubation.gets[2][0]",
+  "pt": "Ligação a empresas",
+  "why": "Traduz o título inglês \"Corporate matching\"."
+ },
+ {
+  "path": "incubation.gets[3][0]",
+  "pt": "Desenvolvimento dos fundadores",
+  "why": "Construção mais natural em português."
+ },
+ {
+  "path": "incubation.gets[4][1]",
+  "pt": "Apoio jurídico, de cloud e contabilístico.",
+  "why": "Melhora o paralelismo e a correção da enumeração."
+ },
+ {
+  "path": "incubation.ws_none_d",
+  "pt": "Online ou no seu próprio espaço",
+  "why": "Elimina a vírgula indevida e usa a preposição mais natural."
+ },
+ {
+  "path": "incubation.batch_next",
+  "pt": "Próximo ciclo",
+  "why": "Rótulo mais natural para a próxima entrada no programa."
+ },
+ {
+  "path": "incubation.criteria[2][1]",
+  "pt": "Sinais de interesse dos clientes: pilotos, utilizadores ativos ou primeira receita.",
+  "why": "Evita o calque pouco natural \"os clientes se importam\"."
+ },
+ {
+  "path": "incubation.steps[1][1]",
+  "pt": "Os fundadores pré-selecionados fazem um pitch de três minutos, seguido de uma sessão de perguntas e respostas com a equipa e os parceiros.",
+  "why": "Traduz integralmente \"Q&A\"."
+ },
+ {
+  "path": "incubation.tips[1]",
+  "pt": "Diga por que razão é agora e por que razão a sua equipa.",
+  "why": "Corrige o uso pouco natural de \"porquê\" nesta construção."
+ },
+ {
+  "path": "incubation.faq[0][1]",
+  "pt": "Não. A incubação é uma adesão paga: 90 € + IVA por mês e uma taxa de inscrição de 120 €.",
+  "why": "Repõe explicitamente a taxa de inscrição."
+ },
+ {
+  "path": "incubation.faq[1][1]",
+  "pt": "Não. Pode participar integralmente online, onde quer que esteja. O coworking e os escritórios são opcionais.",
+  "why": "Formulação mais natural em pt-PT; evita \"a partir de qualquer lugar\"."
+ },
+ {
+  "path": "incubation.faq[3][0]",
+  "pt": "Quanto tempo dura o compromisso?",
+  "why": "Traduz com precisão a pergunta sobre a duração do compromisso."
+ },
+ {
+  "path": "incubation.close_h[1]",
+  "pt": "Trazemos Lisboa.",
+  "why": "Mantém o sentido da frase original e respeita o limite de 16 caracteres."
+ },
+ {
+  "path": "incubation.close_p",
+  "pt": "As candidaturas são analisadas após o fecho de cada ciclo. As equipas pré-selecionadas fazem pitch no Dia do Júri.",
+  "why": "Construção mais idiomática do que \"depois de cada ciclo fechar\"."
+ },
+ {
+  "path": "hubs.list.beato[2]",
+  "pt": "O principal distrito: um campus de inovação aberta na antiga Padaria Militar, partilhado todos os dias por fundadores, freelancers, startups, scaleups, grandes empresas e pela vizinhança.",
+  "why": "\"Distrito\" corresponde ao original; \"hub principal\" altera o significado."
+ },
+ {
+  "path": "hubs.list.gaming[2]",
+  "pt": "O primeiro hub de jogos de Lisboa, dos estúdios indie à realidade virtual: editoras, programadores, investidores e jogadores em plataformas móveis, PC, consola e XR.",
+  "why": "\"Em mobile\" é um anglicismo pouco natural neste contexto."
+ },
+ {
+  "path": "hubs.close_p",
+  "pt": "A adesão está aberta todo o ano, onde quer que esteja.",
+  "why": "Formulação mais natural em pt-PT."
+ },
+ {
+  "path": "startups.website",
+  "pt": "Site",
+  "why": "Traduz o termo genérico em inglês."
+ },
+ {
+  "path": "startups.data_note",
+  "pt": "Fonte: a API do diretório oficial, consultada em 13 de dezembro de 2026. Unificámos etiquetas duplicadas (USA e United States, Retail Tech e RetailTech, Mobility Tech e MobilityTech, Media Tech e MediaTech). 78 registos não indicam país no site oficial.",
+  "why": "\"Consultada em\" é mais natural do que \"lida a\" para uma API."
+ },
+ {
+  "path": "events.desc",
+  "pt": "Demo days, almoços da comunidade e workshops na Unicorn Factory Lisboa este mês, com contagens decrescentes em tempo real e ficheiros de calendário.",
+  "why": "\"Em tempo real\" é mais idiomático neste contexto."
+ },
+ {
+  "path": "events.lead",
+  "pt": "Demo days, almoços da comunidade e workshops nos hubs. As inscrições são feitas na Luma; acrescentamos uma contagem decrescente e um ficheiro de calendário.",
+  "why": "Melhora a naturalidade de \"O registo é feito\" e \"nós juntamos\"."
+ },
+ {
+  "path": "events.starts_in",
+  "pt": "Começa daqui a",
+  "why": "É a formulação natural para uma contagem decrescente."
+ },
+ {
+  "path": "events.register",
+  "pt": "Registe-se na Luma",
+  "why": "Corrige a construção verbal do CTA."
+ },
+ {
+  "path": "events.ev.circular[2]",
+  "pt": "A segunda edição do LX Circular e as startups que estão a moldar uma cidade mais circular. (Indicado oficialmente como \"LX Circular I\", embora seja a segunda edição.)",
+  "why": "Corrige o brasileirismo/estrangeirismo \"Listado\" e uniformiza as aspas."
+ },
+ {
+  "path": "education.h1[0]",
+  "pt": "Comece",
+  "why": "Formulação mais natural em headline."
+ },
+ {
+  "path": "education.h1[1]",
+  "pt": "cedo",
+  "why": "Mantém o sentido e a headline curta."
+ },
+ {
+  "path": "education.cta",
+  "pt": "Encontre um programa por idade",
+  "why": "CTA mais natural em português."
+ },
+ {
+  "path": "education.progs[0][5]",
+  "pt": "aberto",
+  "why": "Estado não deve ficar em inglês."
+ },
+ {
+  "path": "education.progs[1][3]",
+  "pt": "junho–julho de 2027 · Lisboa, Porto, Caldas da Rainha e outras cidades",
+  "why": "\"E mais\" é um calque pouco natural."
+ },
+ {
+  "path": "education.progs[1][5]",
+  "pt": "aberto",
+  "why": "Estado não deve ficar em inglês."
+ },
+ {
+  "path": "education.progs[2][5]",
+  "pt": "aberto",
+  "why": "Estado não deve ficar em inglês."
+ },
+ {
+  "path": "education.progs[3][5]",
+  "pt": "encerrado",
+  "why": "Estado não deve ficar em inglês."
+ },
+ {
+  "path": "education.stats_h[0]",
+  "pt": "No último ano",
+  "why": "Formulação mais idiomática para \"Last year\"."
+ },
+ {
+  "path": "education.how_h",
+  "pt": "Aprender na prática",
+  "why": "\"Aprender fazendo\" é uma construção de influência brasileira."
+ },
+ {
+  "path": "education.close_p",
+  "pt": "Escolas e universidades podem ser parceiras nos programas e nas visitas.",
+  "why": "Preposição mais natural."
+ },
+ {
+  "path": "about.desc",
+  "pt": "A Unicorn Factory Lisboa é uma iniciativa da Câmara Municipal de Lisboa para fazer de Lisboa o lugar onde os fundadores começam, crescem e ganham dimensão global. História, missão, áreas de atuação e contactos.",
+  "why": "\"Chegam ao mundo\" é uma tradução literal pouco natural de \"go global\"."
+ },
+ {
+  "path": "about.h1[1]",
+  "pt": "ao mundo",
+  "why": "\"Ao global\" é pouco idiomático; mantém a headline curta."
+ },
+ {
+  "path": "about.lead",
+  "pt": "Uma iniciativa emblemática da Câmara Municipal de Lisboa, criada para fazer de Lisboa o lugar onde os fundadores começam, crescem e ganham dimensão global.",
+  "why": "Formulação natural para \"go global\"."
+ },
+ {
+  "path": "about.story_h[1]",
+  "pt": "de novo",
+  "why": "Mais idiomático no contexto de uma fábrica que volta a ganhar vida."
+ },
+ {
+  "path": "about.story[2][1]",
+  "pt": "O Estado cede à Câmara a ala sul por 50 anos. Startup Lisboa abre o Hub Criativo do Beato.",
+  "why": "Não é necessário artigo antes do nome da organização."
+ },
+ {
+  "path": "about.story[4][1]",
+  "pt": "Lisboa é designada Capital Europeia da Inovação e a Unicorn Factory abre portas no complexo.",
+  "why": "\"Designada\" é mais adequado neste contexto institucional."
+ },
+ {
+  "path": "about.story_src",
+  "pt": "Fonte: Beato Innovation District, \"Sobre\".",
+  "why": "Aspas devem seguir a convenção definida."
+ },
+ {
+  "path": "about.areas[3][1]",
+  "pt": "O Beato e os hubs setoriais em toda Lisboa.",
+  "why": "\"Por toda a Lisboa\" usa artigo indevido."
+ },
+ {
+  "path": "about.areas[5][1]",
+  "pt": "Apoio à instalação de equipas que chegam, hubs parceiros e summits para as que partem.",
+  "why": "Traduz \"soft landing\" de forma clara e natural."
+ },
+ {
+  "path": "about.contact_note",
+  "pt": "O formulário de contacto oficial apresenta atualmente este endereço como \"hello@unicronfactorylisboa.com\", com \"unicorn\" mal escrito. O correio enviado para lá não chega à equipa.",
+  "why": "Aspas devem ser consistentes."
+ },
+ {
+  "path": "about.routes[3][1]",
+  "pt": "Empresas, mentores, investidores, especialistas, meio académico e parceiros internacionais.",
+  "why": "\"Academia\" é um anglicismo pouco natural neste contexto."
+ },
+ {
+  "path": "audit.title",
+  "pt": "A auditoria: unicornfactorylisboa.com teve 43/100 — proposta de reformulação",
+  "why": "\"Reformulação\" é mais natural do que \"redesenho\" para um website."
+ },
+ {
+  "path": "audit.cta",
+  "pt": "Ver todas as conclusões",
+  "why": "\"Findings\" corresponde melhor a \"conclusões\" do que a \"problemas\"."
+ },
+ {
+  "path": "audit.pillar_names.6_content",
+  "pt": "Integridade dos conteúdos",
+  "why": "Formulação mais natural e precisa."
+ },
+ {
+  "path": "audit.content_h[0]",
+  "pt": "Ao reconstruir",
+  "why": "Headline mais natural e dentro do limite de caracteres."
+ },
+ {
+  "path": "audit.content_h[1]",
+  "pt": "encontrámos",
+  "why": "Completa corretamente a headline \"Found while rebuilding\"."
+ },
+ {
+  "path": "audit.content[0][0]",
+  "pt": "Crítico",
+  "why": "Concordância mais adequada para o nível de gravidade."
+ },
+ {
+  "path": "audit.content[0][1]",
+  "pt": "O formulário de contacto manda escrever para hello@unicronfactorylisboa.com. \"Unicorn\" está mal escrito, por isso esse e-mail nunca chega à equipa.",
+  "why": "Aspas consistentes e grafia recomendada em pt-PT."
+ },
+ {
+  "path": "audit.content[1][1]",
+  "pt": "Um marcador interno, \"Falta colocar partners nesta categoria.\", está publicado nas páginas inicial, de programas, de educação e sobre nós.",
+  "why": "Aspas devem seguir a convenção definida."
+ },
+ {
+  "path": "audit.content[2][1]",
+  "pt": "A incubação surge como \"Candidaturas abertas até 1 de dezembro de 2026\" na página de Programas Ativos, a 13 de dezembro.",
+  "why": "Aspas devem seguir a convenção definida."
+ },
+ {
+  "path": "audit.content[4][1]",
+  "pt": "As ligações \"Visitar site\" dos hubs trazem uma sessão fixa do Google Analytics (_gl, _ga), por isso todos os visitantes herdam o mesmo identificador de rastreio. A ligação do healthhub usa HTTP simples.",
+  "why": "Traduz o texto da ligação, uniformiza as aspas e corrige a capitalização de HTTP."
+ },
+ {
+  "path": "audit.content[5][1]",
+  "pt": "Em 78 das 500 entradas do diretório aparecem setores no campo do país; \"USA\" e \"United States\" são contabilizados separadamente, tal como \"Retail Tech\" e \"RetailTech\".",
+  "why": "Pontuação de citações e formulação mais natural."
+ },
+ {
+  "path": "audit.content[6][1]",
+  "pt": "A segunda edição do LX Circular é anunciada como \"LX Circular I Demo Day\".",
+  "why": "Aspas consistentes."
+ },
+ {
+  "path": "audit.content[7][1]",
+  "pt": "O cartão da escola de verão de 2027 ainda indica \"… and more 2026\". A secção \"Our Awards\" mostra um título vazio.",
+  "why": "Traduz o termo genérico e uniformiza as aspas."
+ },
+ {
+  "path": "audit.findings_h",
+  "pt": "Todos os problemas",
+  "why": "Título mais natural no plural."
+ },
+ {
+  "path": "audit.fixes[2][1]",
+  "pt": "Marcos de navegação, ligação para saltar para o conteúdo, controlos identificados, foco visível, texto preto em todas as cores da marca (AA ou melhor) e um painel de definições para tema, tamanho do texto, movimento e contraste.",
+  "why": "Elimina o anglicismo desnecessário e melhora a fluidez."
+ },
+ {
+  "path": "audit.fixes[3][1]",
+  "pt": "Uma Content Security Policy rigorosa, sem scripts nem fontes de terceiros, além dos cabeçalhos HSTS, frame, referrer e permissions, e um ficheiro security.txt.",
+  "why": "Completa a construção e clarifica security.txt."
+ },
+ {
+  "path": "audit.fixes[4][1]",
+  "pt": "JSON-LD para a organização, eventos, FAQ e navegação estrutural, mapa do site completo, um llms.txt e sem desafios para bots.",
+  "why": "Traduz termos de interface e melhora a construção."
+ },
+ {
+  "path": "audit.method",
+  "pt": "Apenas inspeção passiva e não intrusiva: um navegador Chromium real em computador (1694×766) e telemóvel (375×812), DNS da Cloudflare sobre HTTPS, cabeçalhos HTTP públicos, análise do DOM e registos públicos de violações de dados. Sem início de sessão, sem varrimentos, sem exploração de falhas. Quatro modelos reavaliaram os dados através do OpenRouter: Gemini 4 Neon 42, Claude Opus 4.8 45, GPT-5.4 41 e Grok 4.7 45.",
+  "why": "Substitui anglicismos desnecessários e torna a redação mais natural."
+ },
+ {
+  "path": "audit.no_breach",
+  "pt": "Não foi encontrado nenhum registo público de violação de dados do unicornfactorylisboa.com até dezembro de 2026.",
+  "why": "\"Até\" transmite corretamente o sentido temporal de \"as of\"."
+ },
+ {
+  "path": "nf.p",
+  "pt": "Esta página não existe, ao contrário dos erros 404 no menu oficial.",
+  "why": "Formulação mais idiomática."
+ },
+ {
+  "path": "board.b_fstt_w",
+  "pt": "Lisboa e no estrangeiro",
+  "why": "Preposição necessária em português."
+ },
+ {
+  "path": "board.b_mfs_s",
+  "pt": "21–22 de dez.",
+  "why": "Formato de data português."
+ },
+ {
+  "path": "sheets.sh_inc[2]",
+  "pt": "Uma adesão paga, sem participação no capital: mentores, investidores, pilotos com empresas e uma comunidade de 250 startups ativas, desde 90 € por mês.",
+  "why": "Traduz \"not an equity deal\" de forma mais idiomática."
+ },
+ {
+  "path": "sheets.sh_gsu[2]",
+  "pt": "Uma turma, quatro ecossistemas, seis meses: Europa, MENA, EUA e Brasil. As candidaturas encerram a 13 de dezembro.",
+  "why": "Formulação mais natural para o fecho de candidaturas."
+ },
+ {
+  "path": "alts.tram_loop",
+  "pt": "Vídeo acelerado do elétrico 28 de Lisboa a subir pela cidade à noite",
+  "why": "Traduz o anglicismo desnecessário."
+ },
+ {
+  "path": "alts.bridge",
+  "pt": "A Ponte 25 de Abril, uma ponte suspensa vermelha sobre o Tejo, vista de cima",
+  "why": "Usa a designação própria da ponte e melhora a sintaxe."
+ },
+ {
+  "path": "active.gsu[6]",
+  "pt": "Ir",
+  "why": "Traduz o texto de ação."
+ },
+ {
+  "path": "active.mc[2]",
+  "pt": "Para soluções comprovadas (TRL 6+) que reduzam emissões na mobilidade, nos resíduos e materiais e na reabilitação urbana. Sete desafios reais, um piloto nas instalações dos parceiros em Lisboa e impacto medido em relação a uma linha de base.",
+  "why": "Corrige calques e melhora a terminologia técnica."
+ },
+ {
+  "path": "active.fstt[6]",
+  "pt": "Alimentação",
+  "why": "Traduz a etiqueta de categoria."
+ },
+ {
+  "path": "thematic.th_lifa",
+  "pt": "Inovação social · pilotos de GovTech com a Câmara Municipal de Lisboa",
+  "why": "Completa o nome da entidade."
+ },
+ {
+  "path": "thematic.th_htc",
+  "pt": "Descarbonização dos cuidados de saúde",
+  "why": "Formulação nominal mais natural para um tema."
+ },
+ {
+  "path": "incubation_extra.active",
+  "pt": "startups atualmente no programa",
+  "why": "Ordem de palavras mais natural em português."
+ },
+ {
+  "path": "a11y.p_motion",
+  "pt": "Sensível ao movimento",
+  "why": "Perfil descrito por um adjetivo, não por um substantivo abstrato."
+ },
+ {
+  "path": "a11y.p_kbd",
+  "pt": "Só com teclado",
+  "why": "Formulação mais natural para indicar utilização exclusiva do teclado."
+ },
+ {
+  "path": "a11y.t_font",
+  "pt": "Tipo de letra de fácil leitura",
+  "why": "Construção mais idiomática em português europeu."
+ },
+ {
+  "path": "a11y.no_speech",
+  "pt": "O seu navegador não permite a leitura em voz alta.",
+  "why": "Formulação mais natural para uma limitação do navegador."
+ },
+ {
+  "path": "bands.about_comercio[2]",
+  "pt": "Uma iniciativa da Câmara Municipal de Lisboa, gerida junto ao rio, a quatro quilómetros a leste da Praça do Comércio.",
+  "why": "Evita a expressão literal e pouco natural \"à beira-rio\"."
+ },
+ {
+  "path": "findings[0].finding",
+  "pt": "O primeiro ecrã no computador mostra formas abstratas e um logótipo pequeno: sem título, sem proposta de valor, sem ação principal.",
+  "why": "\"Em desktop\" é um anglicismo pouco natural neste contexto."
+ },
+ {
+  "path": "findings[2].finding",
+  "pt": "O cabeçalho fixo sobrepõe-se aos títulos grandes ao percorrer a página, com pouco fundo, e as ligações do menu tornam-se difíceis de ler.",
+  "why": "Evita o anglicismo desnecessário \"scroll\"."
+ },
+ {
+  "path": "findings[3].fix",
+  "pt": "Sem cookies e sem rastreio, logo sem banner. Um pequeno aviso que pode ser fechado indica que isto é uma proposta.",
+  "why": "\"Dispensável\" não significa \"dismissible\"."
+ },
+ {
+  "path": "findings[6].fix",
+  "pt": "A paleta é usada em toda a sua intensidade, em painéis planos, com texto preto em todas as cores, para que todos os pares cumpram o nível AA.",
+  "why": "Formulação mais idiomática e referência correta ao nível de conformidade AA."
+ },
+ {
+  "path": "findings[7].finding",
+  "pt": "Carregamento lento em desktop: 479 ms até ao primeiro byte, 4,4 s até ficar interativo, 6,6 s até ao carregamento.",
+  "why": "\"Até carregar\" é ambíguo e menos natural em métricas de desempenho."
+ },
+ {
+  "path": "findings[8].fix",
+  "pt": "O diretório completo de 500 empresas é renderizado no servidor e filtrado no navegador; o peso das páginas é publicado no GitHub.",
+  "why": "\"Navegador\" é o termo português adequado para \"browser\"."
+ },
+ {
+  "path": "findings[12].finding",
+  "pt": "Os shims para IE8 e IE9 (html5shiv, respond.js) continuam a ser carregados, com uma metaetiqueta X-UA-Compatible mal escrita.",
+  "why": "Especifica corretamente o elemento HTML em causa."
+ },
+ {
+  "path": "findings[13].finding",
+  "pt": "Não existe um registo AAAA para IPv6.",
+  "why": "Formulação mais clara e tecnicamente precisa."
+ },
+ {
+  "path": "findings[15].finding",
+  "pt": "Não existe qualquer marco de navegação na página.",
+  "why": "Evita \"landmark\" sem tradução."
+ },
+ {
+  "path": "findings[15].fix",
+  "pt": "Marcos de cabeçalho, conteúdo principal, navegação e rodapé em todas as páginas.",
+  "why": "Mantém a terminologia em português de forma consistente."
+ },
+ {
+  "path": "findings[16].fix",
+  "pt": "Uma ligação para saltar para o conteúdo é o primeiro elemento focável de cada página.",
+  "why": "\"Ligação de salto\" é uma tradução demasiado literal de \"skip link\"."
+ },
+ {
+  "path": "findings[21].fix",
+  "pt": "Texto de título limpo, com quebras de linha definidas no HTML.",
+  "why": "\"Markup\" deve ser traduzido neste contexto."
+ },
+ {
+  "path": "findings[23].finding",
+  "pt": "Não foi encontrado nenhum registo público de violação de dados até dezembro de 2026.",
+  "why": "\"As of December 2026\" significa \"até dezembro de 2026\", não apenas \"em dezembro\"."
+ },
+ {
+  "path": "findings[28].finding",
+  "pt": "O índice público da API REST (/wp-json/, 348 KB) lista os plugins instalados, incluindo o plugin de cópias de segurança Duplicator.",
+  "why": "Duplicator é o nome do plugin e deve manter a capitalização."
+ },
+ {
+  "path": "findings[34].finding",
+  "pt": "Um desafio anti-bot responde a clientes sem JavaScript com uma página \"One moment, please\" de 12 KB, até para robots.txt e sitemap.xml, escondendo o site dos motores de pesquisa com IA e das pré-visualizações de ligações.",
+  "why": "\"Pesquisa por IA\" é ambíguo; trata-se de pesquisa feita por motores com IA."
+ },
+ {
+  "path": "findings[38].finding",
+  "pt": "O alt da imagem social é \"Homepage\" e a imagem só está disponível em WebP.",
+  "why": "Formulação mais natural do que \"existe só em WebP\"."
+ },
+ {
+  "path": "findings[42].finding",
+  "pt": "A Mission Carbon 0 encerra a 15 de dezembro numa página e a 6 de dezembro noutra.",
+  "why": "\"Encerra\" é mais natural do que \"fecha\" para um programa ou prazo."
+ },
+ {
+  "path": "findings[43].finding",
+  "pt": "As ligações dos hubs incluem parâmetros de sessão do Google Analytics codificados (_gl, _ga), pelo que todos os visitantes partilham o mesmo ID de rastreio; a ligação do healthhub usa apenas http.",
+  "why": "Formulação mais natural e sentido de hard-coded mais preciso."
+ },
+ {
+  "path": "findings[44].fix",
+  "pt": "Etiquetas normalizadas, \"País não indicado\" onde estiver em falta e uma nota sobre os dados no diretório.",
+  "why": "Aspas consistentes e formulação mais idiomática."
+ },
+ {
+  "path": "findings[46].finding",
+  "pt": "O cartão da Summer School 2027 diz \"… and more 2026\" e a secção \"Os nossos prémios\" é um título vazio.",
+  "why": "Traduz o título de secção e uniformiza as aspas."
+ },
+ {
+  "path": "blurbs.gateway-global",
+  "pt": "Infraestrutura avançada de voz cognitiva baseada em agentes para empresas.",
+  "why": "Evita o decalque pouco natural \"agêntica\"."
+ },
+ {
+  "path": "blurbs.horta-34",
+  "pt": "Microverdes cultivados com agricultura de precisão, transformados em superalimentos frescos e funcionais",
+  "why": "Corrige a concordância de género."
+ },
+ {
+  "path": "blurbs.bhout",
+  "pt": "O fitness junta-se ao gaming com o primeiro saco de boxe com cérebro do mundo.",
+  "why": "Evita a construção literal \"Fitness encontra gaming\"."
+ },
+ {
+  "path": "blurbs.apxora",
+  "pt": "Transformar a complexidade em clareza.",
+  "why": "Mantém o tom impessoal do original, sem introduzir primeira pessoa."
+ },
+ {
+  "path": "blurbs.alstudio-ai",
+  "pt": "ALStudio.ai, um sistema operativo criativo com IA para uma produção de conteúdos escalável e consistente.",
+  "why": "Evita o tratamento direto desnecessário."
+ },
+ {
+  "path": "blurbs.batazu-advanced-therapeutics",
+  "pt": "Desenvolvimento de uma imunoterapia CAR-T curativa para uma importante necessidade clínica ainda sem resposta na leucemia infantil e adulta.",
+  "why": "\"Necessidade médica grande\" é pouco natural e não traduz bem unmet need."
+ },
+ {
+  "path": "blurbs.attn",
+  "pt": "Ajudamos redações e criadores a conquistar confiança e a aumentar as receitas.",
+  "why": "\"Crescer em receitas\" é uma construção pouco idiomática."
+ },
+ {
+  "path": "blurbs.arport-navigation",
+  "pt": "Navegação em interiores e gestão de fluxos de trabalho baseadas em realidade aumentada (RA) para qualquer espaço.",
+  "why": "\"Navegação interior\" e \"a sua localização\" soam literais neste contexto."
+ },
+ {
+  "path": "blurbs.pillow",
+  "pt": "Plataforma de bem-estar mental com IA que ajuda a encontrar a terapia ou experiência de cura adequada",
+  "why": "Evita o tratamento direto e torna a frase mais natural."
+ },
+ {
+  "path": "blurbs.pendigo",
+  "pt": "Gestão de veículos na web e conformidade com os requisitos da licença de operador",
+  "why": "\"Gestão de frotas\" não consta do original."
+ },
+ {
+  "path": "blurbs.nutrium",
+  "pt": "Acompanhamento nutricional individual e acessível, através de uma rede de nutricionistas e software",
+  "why": "Formulação mais natural para nutrition care."
+ },
+ {
+  "path": "blurbs.analyzeware",
+  "pt": "O AnalyzeWare automatiza a análise de negócio e fornece insights estratégicos com IA em minutos.",
+  "why": "\"Informações\" é um brasileirismo neste uso; \"fornece\" é mais natural do que \"entrega\"."
+ },
+ {
+  "path": "blurbs.brave-particle",
+  "pt": "A infraestrutura à medida para a moda europeia. +15 000 fatos MTM entregues, zero stock.",
+  "why": "Preserva o sinal დადitivo do número original."
+ },
+ {
+  "path": "blurbs.nooked",
+  "pt": "Estúdio de visualização arquitetónica com IA de raiz",
+  "why": "\"Nativo em IA\" é um decalque pouco natural."
+ },
+ {
+  "path": "blurbs.wetransact",
+  "pt": "Torna a venda no Microsoft Marketplace tão simples como 1-2-3",
+  "why": "Faltava o verbo principal na frase."
+ },
+ {
+  "path": "blurbs.manie",
+  "pt": "Muda de fornecedor de energia para pagar sempre o melhor preço do mercado",
+  "why": "\"Muda o seu fornecedor\" é menos idiomático em português europeu."
+ },
+ {
+  "path": "blurbs.rosent",
+  "pt": "A plataforma de recrutamento baseada em agentes",
+  "why": "Evita o decalque pouco natural \"agêntica\"."
+ },
+ {
+  "path": "blurbs.guidesofia",
+  "pt": "Criamos audioguias com IA, personalizados em tempo real, para museus, câmaras municipais e operadores turísticos.",
+  "why": "Corrige a capitalização da sigla IA."
+ },
+ {
+  "path": "blurbs.flollow",
+  "pt": "Plataforma global de comércio e media de retalho que transforma intenção de compra em tráfego físico mensurável.",
+  "why": "Traduz termos genéricos que ficaram desnecessariamente em inglês."
+ },
+ {
+  "path": "blurbs.suncontract",
+  "pt": "Plataforma blockchain para troca de energia renovável entre pares",
+  "why": "\"Peer-to-peer\" não implica necessariamente transações entre particulares."
+ },
+ {
+  "path": "blurbs.embargo",
+  "pt": "Software de CRM que ajuda empresas de alimentação e bebidas a usar dados de clientes para aumentar as receitas.",
+  "why": "A tradução atual omite a ideia de crescimento de receitas."
+ },
+ {
+  "path": "blurbs.finmap",
+  "pt": "Gestão de tesouraria e financeira para proprietários de pequenas e médias empresas.",
+  "why": "Corrige a coordenação incompleta em \"fluxo de caixa e financeira\"."
+ },
+ {
+  "path": "blurbs.zalvior",
+  "pt": "O sistema operativo de IA para empresas à escala mundial",
+  "why": "\"Do mundo para empresas\" é uma tradução literal pouco clara."
+ },
+ {
+  "path": "blurbs.utripo",
+  "pt": "uTripo é uma app de descoberta e reservas de viagens com feed de vídeo.",
+  "why": "\"Por feed de vídeo\" é pouco natural."
+ },
+ {
+  "path": "blurbs.meetball",
+  "pt": "Conheça as pessoas que espera encontrar em eventos e nas suas comunidades",
+  "why": "\"Queria encontrar\" altera o tempo e a intenção do original."
+ },
+ {
+  "path": "blurbs.clustie",
+  "pt": "Segmentação de públicos e personalização com IA que ajudam as marcas de e-commerce a crescer",
+  "why": "\"Públicos\" é mais idiomático do que \"audiências\" neste contexto."
+ },
+ {
+  "path": "blurbs.inovation-ai",
+  "pt": "CRM e agentes omnicanal concebidos de raiz para IA, para automatizar o apoio, aumentar as vendas e escalar o crescimento com governação",
+  "why": "\"Nativos em IA\" é um decalque pouco natural de AI-first."
+ },
+ {
+  "path": "blurbs.badge",
+  "pt": "Simplifica o trabalho remoto com cafés onde se pode trabalhar com portátil ao alcance de um toque.",
+  "why": "\"Cafés para portátil\" soa pouco natural."
+ },
+ {
+  "path": "blurbs.tizit",
+  "pt": "Mostra aos condutores o melhor lugar de estacionamento disponível, na rua ou num parque.",
+  "why": "Falta o artigo em \"em parque\"."
+ },
+ {
+  "path": "blurbs.wks",
+  "pt": "Análise com IA das interações com clientes que gera insights ao nível individual",
+  "why": "Formulação mais natural e direta."
+ }
+]

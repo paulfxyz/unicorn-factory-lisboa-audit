@@ -1,0 +1,108 @@
+{
+ "fixes": [
+  {
+   "path": "incubation.tips[1]",
+   "pt": "Diga por que razão é agora e por que razão a sua equipa.",
+   "why": "Corrige o uso pouco natural de \"porquê\" nesta construção."
+  },
+  {
+   "path": "incubation.faq[0][1]",
+   "pt": "Não. A incubação é uma adesão paga: 90 € + IVA por mês e uma taxa de inscrição de 120 €.",
+   "why": "Repõe explicitamente a taxa de inscrição."
+  },
+  {
+   "path": "incubation.faq[1][1]",
+   "pt": "Não. Pode participar integralmente online, onde quer que esteja. O coworking e os escritórios são opcionais.",
+   "why": "Formulação mais natural em pt-PT; evita \"a partir de qualquer lugar\"."
+  },
+  {
+   "path": "incubation.faq[3][0]",
+   "pt": "Quanto tempo dura o compromisso?",
+   "why": "Traduz com precisão a pergunta sobre a duração do compromisso."
+  },
+  {
+   "path": "incubation.close_h[1]",
+   "pt": "Trazemos Lisboa.",
+   "why": "Mantém o sentido da frase original e respeita o limite de 16 caracteres."
+  },
+  {
+   "path": "incubation.close_p",
+   "pt": "As candidaturas são analisadas após o fecho de cada ciclo. As equipas pré-selecionadas fazem pitch no Dia do Júri.",
+   "why": "Construção mais idiomática do que \"depois de cada ciclo fechar\"."
+  },
+  {
+   "path": "hubs.list.beato[2]",
+   "pt": "O principal distrito: um campus de inovação aberta na antiga Padaria Militar, partilhado todos os dias por fundadores, freelancers, startups, scaleups, grandes empresas e pela vizinhança.",
+   "why": "\"Distrito\" corresponde ao original; \"hub principal\" altera o significado."
+  },
+  {
+   "path": "hubs.list.gaming[2]",
+   "pt": "O primeiro hub de jogos de Lisboa, dos estúdios indie à realidade virtual: editoras, programadores, investidores e jogadores em plataformas móveis, PC, consola e XR.",
+   "why": "\"Em mobile\" é um anglicismo pouco natural neste contexto."
+  },
+  {
+   "path": "hubs.close_p",
+   "pt": "A adesão está aberta todo o ano, onde quer que esteja.",
+   "why": "Formulação mais natural em pt-PT."
+  },
+  {
+   "path": "startups.website",
+   "pt": "Site",
+   "why": "Traduz o termo genérico em inglês."
+  },
+  {
+   "path": "startups.data_note",
+   "pt": "Fonte: a API do diretório oficial, consultada em 13 de dezembro de 2026. Unificámos etiquetas duplicadas (USA e United States, Retail Tech e RetailTech, Mobility Tech e MobilityTech, Media Tech e MediaTech). 78 registos não indicam país no site oficial.",
+   "why": "\"Consultada em\" é mais natural do que \"lida a\" para uma API."
+  },
+  {
+   "path": "events.desc",
+   "pt": "Demo days, almoços da comunidade e workshops na Unicorn Factory Lisboa este mês, com contagens decrescentes em tempo real e ficheiros de calendário.",
+   "why": "\"Em tempo real\" é mais idiomático neste contexto."
+  },
+  {
+   "path": "events.lead",
+   "pt": "Demo days, almoços da comunidade e workshops nos hubs. As inscrições são feitas na Luma; acrescentamos uma contagem decrescente e um ficheiro de calendário.",
+   "why": "Melhora a naturalidade de \"O registo é feito\" e \"nós juntamos\"."
+  },
+  {
+   "path": "events.starts_in",
+   "pt": "Começa daqui a",
+   "why": "É a formulação natural para uma contagem decrescente."
+  },
+  {
+   "path": "events.register",
+   "pt": "Registe-se na Luma",
+   "why": "Corrige a construção verbal do CTA."
+  },
+  {
+   "path": "events.ev.circular[2]",
+   "pt": "A segunda edição do LX Circular e as startups que estão a moldar uma cidade mais circular. (Indicado oficialmente como \"LX Circular I\", embora seja a segunda edição.)",
+   "why": "Corrige o brasileirismo/estrangeirismo \"Listado\" e uniformiza as aspas."
+  }
+ ],
+ "verdict": "A tradução está globalmente sólida e natural, com alguns calques, anglicismos e pequenas formulações a afinar.",
+ "usage": {
+  "prompt_tokens": 6211,
+  "completion_tokens": 3118,
+  "total_tokens": 9329,
+  "cost": 0.052942,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 6208,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.052942,
+   "upstream_inference_prompt_cost": 0.015526,
+   "upstream_inference_completions_cost": 0.037416
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2242,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ }
+}

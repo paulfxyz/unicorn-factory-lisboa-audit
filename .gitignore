@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+audit/.r3_*.json
+.DS_Store

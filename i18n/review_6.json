@@ -1,0 +1,193 @@
+{
+ "fixes": [
+  {
+   "path": "findings[43].finding",
+   "pt": "As ligações dos hubs incluem parâmetros de sessão do Google Analytics codificados (_gl, _ga), pelo que todos os visitantes partilham o mesmo ID de rastreio; a ligação do healthhub usa apenas http.",
+   "why": "Formulação mais natural e sentido de hard-coded mais preciso."
+  },
+  {
+   "path": "findings[44].fix",
+   "pt": "Etiquetas normalizadas, \"País não indicado\" onde estiver em falta e uma nota sobre os dados no diretório.",
+   "why": "Aspas consistentes e formulação mais idiomática."
+  },
+  {
+   "path": "findings[46].finding",
+   "pt": "O cartão da Summer School 2027 diz \"… and more 2026\" e a secção \"Os nossos prémios\" é um título vazio.",
+   "why": "Traduz o título de secção e uniformiza as aspas."
+  },
+  {
+   "path": "blurbs.gateway-global",
+   "pt": "Infraestrutura avançada de voz cognitiva baseada em agentes para empresas.",
+   "why": "Evita o decalque pouco natural \"agêntica\"."
+  },
+  {
+   "path": "blurbs.horta-34",
+   "pt": "Microverdes cultivados com agricultura de precisão, transformados em superalimentos frescos e funcionais",
+   "why": "Corrige a concordância de género."
+  },
+  {
+   "path": "blurbs.bhout",
+   "pt": "O fitness junta-se ao gaming com o primeiro saco de boxe com cérebro do mundo.",
+   "why": "Evita a construção literal \"Fitness encontra gaming\"."
+  },
+  {
+   "path": "blurbs.apxora",
+   "pt": "Transformar a complexidade em clareza.",
+   "why": "Mantém o tom impessoal do original, sem introduzir primeira pessoa."
+  },
+  {
+   "path": "blurbs.alstudio-ai",
+   "pt": "ALStudio.ai, um sistema operativo criativo com IA para uma produção de conteúdos escalável e consistente.",
+   "why": "Evita o tratamento direto desnecessário."
+  },
+  {
+   "path": "blurbs.batazu-advanced-therapeutics",
+   "pt": "Desenvolvimento de uma imunoterapia CAR-T curativa para uma importante necessidade clínica ainda sem resposta na leucemia infantil e adulta.",
+   "why": "\"Necessidade médica grande\" é pouco natural e não traduz bem unmet need."
+  },
+  {
+   "path": "blurbs.attn",
+   "pt": "Ajudamos redações e criadores a conquistar confiança e a aumentar as receitas.",
+   "why": "\"Crescer em receitas\" é uma construção pouco idiomática."
+  },
+  {
+   "path": "blurbs.arport-navigation",
+   "pt": "Navegação em interiores e gestão de fluxos de trabalho baseadas em realidade aumentada (RA) para qualquer espaço.",
+   "why": "\"Navegação interior\" e \"a sua localização\" soam literais neste contexto."
+  },
+  {
+   "path": "blurbs.pillow",
+   "pt": "Plataforma de bem-estar mental com IA que ajuda a encontrar a terapia ou experiência de cura adequada",
+   "why": "Evita o tratamento direto e torna a frase mais natural."
+  },
+  {
+   "path": "blurbs.pendigo",
+   "pt": "Gestão de veículos na web e conformidade com os requisitos da licença de operador",
+   "why": "\"Gestão de frotas\" não consta do original."
+  },
+  {
+   "path": "blurbs.nutrium",
+   "pt": "Acompanhamento nutricional individual e acessível, através de uma rede de nutricionistas e software",
+   "why": "Formulação mais natural para nutrition care."
+  },
+  {
+   "path": "blurbs.analyzeware",
+   "pt": "O AnalyzeWare automatiza a análise de negócio e fornece insights estratégicos com IA em minutos.",
+   "why": "\"Informações\" é um brasileirismo neste uso; \"fornece\" é mais natural do que \"entrega\"."
+  },
+  {
+   "path": "blurbs.brave-particle",
+   "pt": "A infraestrutura à medida para a moda europeia. +15 000 fatos MTM entregues, zero stock.",
+   "why": "Preserva o sinal დადitivo do número original."
+  },
+  {
+   "path": "blurbs.nooked",
+   "pt": "Estúdio de visualização arquitetónica com IA de raiz",
+   "why": "\"Nativo em IA\" é um decalque pouco natural."
+  },
+  {
+   "path": "blurbs.wetransact",
+   "pt": "Torna a venda no Microsoft Marketplace tão simples como 1-2-3",
+   "why": "Faltava o verbo principal na frase."
+  },
+  {
+   "path": "blurbs.manie",
+   "pt": "Muda de fornecedor de energia para pagar sempre o melhor preço do mercado",
+   "why": "\"Muda o seu fornecedor\" é menos idiomático em português europeu."
+  },
+  {
+   "path": "blurbs.rosent",
+   "pt": "A plataforma de recrutamento baseada em agentes",
+   "why": "Evita o decalque pouco natural \"agêntica\"."
+  },
+  {
+   "path": "blurbs.guidesofia",
+   "pt": "Criamos audioguias com IA, personalizados em tempo real, para museus, câmaras municipais e operadores turísticos.",
+   "why": "Corrige a capitalização da sigla IA."
+  },
+  {
+   "path": "blurbs.flollow",
+   "pt": "Plataforma global de comércio e media de retalho que transforma intenção de compra em tráfego físico mensurável.",
+   "why": "Traduz termos genéricos que ficaram desnecessariamente em inglês."
+  },
+  {
+   "path": "blurbs.suncontract",
+   "pt": "Plataforma blockchain para troca de energia renovável entre pares",
+   "why": "\"Peer-to-peer\" não implica necessariamente transações entre particulares."
+  },
+  {
+   "path": "blurbs.embargo",
+   "pt": "Software de CRM que ajuda empresas de alimentação e bebidas a usar dados de clientes para aumentar as receitas.",
+   "why": "A tradução atual omite a ideia de crescimento de receitas."
+  },
+  {
+   "path": "blurbs.finmap",
+   "pt": "Gestão de tesouraria e financeira para proprietários de pequenas e médias empresas.",
+   "why": "Corrige a coordenação incompleta em \"fluxo de caixa e financeira\"."
+  },
+  {
+   "path": "blurbs.zalvior",
+   "pt": "O sistema operativo de IA para empresas à escala mundial",
+   "why": "\"Do mundo para empresas\" é uma tradução literal pouco clara."
+  },
+  {
+   "path": "blurbs.utripo",
+   "pt": "uTripo é uma app de descoberta e reservas de viagens com feed de vídeo.",
+   "why": "\"Por feed de vídeo\" é pouco natural."
+  },
+  {
+   "path": "blurbs.meetball",
+   "pt": "Conheça as pessoas que espera encontrar em eventos e nas suas comunidades",
+   "why": "\"Queria encontrar\" altera o tempo e a intenção do original."
+  },
+  {
+   "path": "blurbs.clustie",
+   "pt": "Segmentação de públicos e personalização com IA que ajudam as marcas de e-commerce a crescer",
+   "why": "\"Públicos\" é mais idiomático do que \"audiências\" neste contexto."
+  },
+  {
+   "path": "blurbs.inovation-ai",
+   "pt": "CRM e agentes omnicanal concebidos de raiz para IA, para automatizar o apoio, aumentar as vendas e escalar o crescimento com governação",
+   "why": "\"Nativos em IA\" é um decalque pouco natural de AI-first."
+  },
+  {
+   "path": "blurbs.badge",
+   "pt": "Simplifica o trabalho remoto com cafés onde se pode trabalhar com portátil ao alcance de um toque.",
+   "why": "\"Cafés para portátil\" soa pouco natural."
+  },
+  {
+   "path": "blurbs.tizit",
+   "pt": "Mostra aos condutores o melhor lugar de estacionamento disponível, na rua ou num parque.",
+   "why": "Falta o artigo em \"em parque\"."
+  },
+  {
+   "path": "blurbs.wks",
+   "pt": "Análise com IA das interações com clientes que gera insights ao nível individual",
+   "why": "Formulação mais natural e direta."
+  }
+ ],
+ "verdict": "A tradução está globalmente sólida, mas contém alguns decalques do inglês, construções pouco idiomáticas e pequenas imprecisões terminológicas.",
+ "usage": {
+  "prompt_tokens": 7289,
+  "completion_tokens": 3448,
+  "total_tokens": 10737,
+  "cost": 0.059597,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 7286,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.059597,
+   "upstream_inference_prompt_cost": 0.018221,
+   "upstream_inference_completions_cost": 0.041376
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1881,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ }
+}

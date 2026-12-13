@@ -1,0 +1,118 @@
+{
+ "fixes": [
+  {
+   "path": "programs.how[1][1]",
+   "pt": "A equipa e os parceiros da indústria escolhem as candidaturas mais adequadas.",
+   "why": "\"Best fit\" refere-se às candidaturas mais adequadas, não às mais fortes."
+  },
+  {
+   "path": "programs.close_p",
+   "pt": "As candidaturas reabrem. A adesão aos hubs está aberta todos os dias do ano.",
+   "why": "Formulação mais natural para chamadas que voltam a abrir."
+  },
+  {
+   "path": "incubation.stages.idea[1]",
+   "pt": "Tem um problema que vale a pena resolver e quer testá-lo com clientes reais.",
+   "why": "Completa a frase e evita uma construção fragmentada."
+  },
+  {
+   "path": "incubation.stages.preseed[3]",
+   "pt": "A maioria das startups incubadas está aqui. Foco: receita inicial, preparação para captar investimento e desenvolvimento dos fundadores.",
+   "why": "Traduz \"fundraising\" e melhora a naturalidade de \"desenvolvimento de fundadores\"."
+  },
+  {
+   "path": "incubation.stages.series[1]",
+   "pt": "A aumentar a equipa e pronta para internacionalizar.",
+   "why": "\"A escalar a equipa\" é um anglicismo evitável."
+  },
+  {
+   "path": "incubation.stages.series[3]",
+   "pt": "Nesta fase, o programa de scaleup é mais indicado: liderança, expansão internacional e ligação a investidores e empresas.",
+   "why": "Traduz \"matching\" e torna a enumeração mais fluida."
+  },
+  {
+   "path": "incubation.cadence[0][1]",
+   "pt": "Integração",
+   "why": "\"Onboarding\" deve ser traduzido."
+  },
+  {
+   "path": "incubation.cadence[1][1]",
+   "pt": "Ponto de situação",
+   "why": "Alternativa portuguesa natural a \"Check-in\"."
+  },
+  {
+   "path": "incubation.cadence[2][2]",
+   "pt": "Eventos, formação e acompanhamento individual.",
+   "why": "Traduz \"one-to-one coaching\" de forma natural."
+  },
+  {
+   "path": "incubation.gets[1][0]",
+   "pt": "Captação de investimento",
+   "why": "Traduz \"Fundraising\" e mantém a terminologia consistente."
+  },
+  {
+   "path": "incubation.gets[1][1]",
+   "pt": "Estratégia e ligações a 150 investidores.",
+   "why": "\"Ligações a investidores\" transmite melhor o sentido de \"introductions\"."
+  },
+  {
+   "path": "incubation.gets[2][0]",
+   "pt": "Ligação a empresas",
+   "why": "Traduz o título inglês \"Corporate matching\"."
+  },
+  {
+   "path": "incubation.gets[3][0]",
+   "pt": "Desenvolvimento dos fundadores",
+   "why": "Construção mais natural em português."
+  },
+  {
+   "path": "incubation.gets[4][1]",
+   "pt": "Apoio jurídico, de cloud e contabilístico.",
+   "why": "Melhora o paralelismo e a correção da enumeração."
+  },
+  {
+   "path": "incubation.ws_none_d",
+   "pt": "Online ou no seu próprio espaço",
+   "why": "Elimina a vírgula indevida e usa a preposição mais natural."
+  },
+  {
+   "path": "incubation.batch_next",
+   "pt": "Próximo ciclo",
+   "why": "Rótulo mais natural para a próxima entrada no programa."
+  },
+  {
+   "path": "incubation.criteria[2][1]",
+   "pt": "Sinais de interesse dos clientes: pilotos, utilizadores ativos ou primeira receita.",
+   "why": "Evita o calque pouco natural \"os clientes se importam\"."
+  },
+  {
+   "path": "incubation.steps[1][1]",
+   "pt": "Os fundadores pré-selecionados fazem um pitch de três minutos, seguido de uma sessão de perguntas e respostas com a equipa e os parceiros.",
+   "why": "Traduz integralmente \"Q&A\"."
+  }
+ ],
+ "verdict": "A tradução é globalmente sólida e natural, mas contém alguns anglicismos desnecessários e pequenos calques a corrigir.",
+ "usage": {
+  "prompt_tokens": 5822,
+  "completion_tokens": 3768,
+  "total_tokens": 9590,
+  "cost": 0.0597695,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 5819,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0597695,
+   "upstream_inference_prompt_cost": 0.0145535,
+   "upstream_inference_completions_cost": 0.045216
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2959,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ }
+}

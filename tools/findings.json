@@ -1,0 +1,664 @@
+{
+ "en": [
+  {
+   "id": "D1",
+   "sev": "high",
+   "pillar": "1_design_branding",
+   "finding": "The first desktop screen shows abstract shapes and a small logo: no headline, no value proposition, no main action.",
+   "fix": "A headline, a one-line explanation of what UFL is and a link to what's open, all on the first screen."
+  },
+  {
+   "id": "D2",
+   "sev": "medium",
+   "pillar": "1_design_branding",
+   "finding": "No body font is declared, so body text falls back to Times New Roman next to the TT Firs Neue display face.",
+   "fix": "One self-hosted family (Archivo) for display and text, with a declared fallback stack."
+  },
+  {
+   "id": "D3",
+   "sev": "medium",
+   "pillar": "1_design_branding",
+   "finding": "The sticky header overlaps large headings on scroll with too little backdrop, so menu links become hard to read.",
+   "fix": "A solid header on the page colour; sticky elements are offset by the header height."
+  },
+  {
+   "id": "D4",
+   "sev": "medium",
+   "pillar": "1_design_branding",
+   "finding": "The cookie banner covers about 45% of a 375px phone screen on first load.",
+   "fix": "No cookies and no tracking, so no banner. One small dismissible notice says this is a proposal."
+  },
+  {
+   "id": "D5",
+   "sev": "high",
+   "pillar": "1_design_branding",
+   "finding": "The menu exposes raw WordPress URLs (?page_id=438, ?page_id=442) and lists 'Scaling Up' twice.",
+   "fix": "Readable paths in two languages and a single entry per destination."
+  },
+  {
+   "id": "D6",
+   "sev": "medium",
+   "pillar": "1_design_branding",
+   "finding": "Events leave for Luma, 'Why Lisbon?' downloads a PDF and the six hubs live on separate subdomains with their own menus.",
+   "fix": "Events, hubs and the directory live on the main site; outbound links are marked and go to the right page."
+  },
+  {
+   "id": "D7",
+   "sev": "low",
+   "pillar": "1_design_branding",
+   "finding": "The brand ingredients are strong (cream, pink, mint, blue, a geometric display face) but are used without contrast discipline or hierarchy.",
+   "fix": "The palette is kept at full strength in flat panels, with black text on every colour so every pair passes AA."
+  },
+  {
+   "id": "P1",
+   "sev": "high",
+   "pillar": "2_compatibility",
+   "finding": "Slow desktop load: 479 ms to first byte, 4.4 s to interactive, 6.6 s to load.",
+   "fix": "Static HTML, no framework, one stylesheet, one deferred script."
+  },
+  {
+   "id": "P2",
+   "sev": "high",
+   "pillar": "2_compatibility",
+   "finding": "Heavy HTML: 195 KB for the home page and 1.25 MB for /startups/.",
+   "fix": "The full 500-company directory is server-rendered and filtered in the browser; page weights are published on GitHub."
+  },
+  {
+   "id": "P3",
+   "sev": "medium",
+   "pillar": "2_compatibility",
+   "finding": "28 of 74 home-page images never loaded (naturalWidth 0) after a full scroll.",
+   "fix": "Every image has dimensions, a responsive srcset and lazy loading below the fold."
+  },
+  {
+   "id": "P4",
+   "sev": "critical",
+   "pillar": "2_compatibility",
+   "finding": "Two main menu links return 404: 'Scaling Up' and 'Soft Landing Program'.",
+   "fix": "Every menu link is checked at build time."
+  },
+  {
+   "id": "P5",
+   "sev": "high",
+   "pillar": "2_compatibility",
+   "finding": "/pt/ silently redirects to the English home page.",
+   "fix": "A complete European Portuguese mirror under /pt/ with translated paths."
+  },
+  {
+   "id": "P6",
+   "sev": "low",
+   "pillar": "2_compatibility",
+   "finding": "IE8 and IE9 shims (html5shiv, respond.js) are still loaded, with a mistyped X-UA-Compatible tag.",
+   "fix": "No legacy shims; modern HTML with progressive enhancement."
+  },
+  {
+   "id": "P7",
+   "sev": "low",
+   "pillar": "2_compatibility",
+   "finding": "No IPv6 (AAAA) record.",
+   "fix": "Out of scope for a static proposal; recommended for the production host."
+  },
+  {
+   "id": "P8",
+   "sev": "medium",
+   "pillar": "2_compatibility",
+   "finding": "Heavy stack: WordPress, WPBakery and LiteSpeed with 15 scripts, 6 stylesheets and jQuery.",
+   "fix": "Two small first-party scripts and one stylesheet."
+  },
+  {
+   "id": "A1",
+   "sev": "high",
+   "pillar": "3_accessibility",
+   "finding": "No navigation landmark anywhere on the page.",
+   "fix": "Header, main, nav and footer landmarks on every page."
+  },
+  {
+   "id": "A2",
+   "sev": "high",
+   "pillar": "3_accessibility",
+   "finding": "No skip-to-content link.",
+   "fix": "A skip link is the first focusable element on every page."
+  },
+  {
+   "id": "A3",
+   "sev": "medium",
+   "pillar": "3_accessibility",
+   "finding": "Six empty h2/h3 headings break the screen-reader outline.",
+   "fix": "Every section has a real heading; the outline is checked at build."
+  },
+  {
+   "id": "A4",
+   "sev": "high",
+   "pillar": "3_accessibility",
+   "finding": "Five empty links, including the logo, and six buttons without accessible names.",
+   "fix": "Every link and button has a visible or programmatic name."
+  },
+  {
+   "id": "A5",
+   "sev": "high",
+   "pillar": "3_accessibility",
+   "finding": "Three of five visible form fields have no label.",
+   "fix": "Every field has a visible label tied to its input."
+  },
+  {
+   "id": "A6",
+   "sev": "critical",
+   "pillar": "3_accessibility",
+   "finding": "Contrast failures: mint on white 1.50:1, grey dates 1.84:1, pink on cream 3.46:1, white on pink 3.55:1, white on blue 4.27:1.",
+   "fix": "Black text on pink (5.6:1), blue (4.9:1) and mint (14:1), and a high-contrast mode in settings."
+  },
+  {
+   "id": "A7",
+   "sev": "low",
+   "pillar": "3_accessibility",
+   "finding": "A hidden Unicode line separator (U+2028) and non-breaking spaces sit inside the H1.",
+   "fix": "Clean headline text with line breaks authored in markup."
+  },
+  {
+   "id": "A8",
+   "sev": "medium",
+   "pillar": "3_accessibility",
+   "finding": "Portuguese text appears inside lang='en' pages without a lang attribute.",
+   "fix": "Each language has its own pages with the correct lang, and the language switch is marked with its own lang."
+  },
+  {
+   "id": "S1",
+   "sev": "low",
+   "pillar": "4_security_passive",
+   "finding": "No public record of a data breach was found as of December 2026.",
+   "fix": "No change needed; keep monitoring."
+  },
+  {
+   "id": "S2",
+   "sev": "critical",
+   "pillar": "4_security_passive",
+   "finding": "The WordPress origin sends no security headers at all: no HSTS, CSP, X-Frame-Options, X-Content-Type-Options, Referrer-Policy or Permissions-Policy.",
+   "fix": "Strict CSP with self-only scripts, styles and fonts, plus HSTS, frame-ancestors, nosniff, referrer and permissions policies."
+  },
+  {
+   "id": "S3",
+   "sev": "high",
+   "pillar": "4_security_passive",
+   "finding": "Email spoofing risk: DMARC is p=none with no reporting address, and SPF soft-fails (~all).",
+   "fix": "Recommended: DMARC quarantine then reject with rua reporting, SPF -all."
+  },
+  {
+   "id": "S4",
+   "sev": "low",
+   "pillar": "4_security_passive",
+   "finding": "No CAA record limits which authorities may issue certificates.",
+   "fix": "Recommended: a CAA record for the chosen certificate authority."
+  },
+  {
+   "id": "S5",
+   "sev": "medium",
+   "pillar": "4_security_passive",
+   "finding": "No /.well-known/security.txt; the URL returns a 109 KB HTML 404.",
+   "fix": "A security.txt with contact and expiry."
+  },
+  {
+   "id": "S6",
+   "sev": "high",
+   "pillar": "4_security_passive",
+   "finding": "The public REST API index (/wp-json/, 348 KB) lists installed plugins, including the duplicator backup plugin.",
+   "fix": "No CMS surface at all; recommended for production: restrict the REST index and remove unused backup plugins."
+  },
+  {
+   "id": "S7",
+   "sev": "high",
+   "pillar": "4_security_passive",
+   "finding": "Author enumeration is open at /wp-json/wp/v2/users, exposing staff usernames.",
+   "fix": "No user endpoints; recommended for production: block the users route for anonymous requests."
+  },
+  {
+   "id": "S8",
+   "sev": "medium",
+   "pillar": "4_security_passive",
+   "finding": "xmlrpc.php is advertised and a generator tag discloses the page builder.",
+   "fix": "No generator tags and no XML-RPC."
+  },
+  {
+   "id": "S9",
+   "sev": "low",
+   "pillar": "4_security_passive",
+   "finding": "None of 15 scripts use Subresource Integrity, and 18 target=_blank links lack rel=noopener.",
+   "fix": "No third-party scripts; external links open in the same tab."
+  },
+  {
+   "id": "G1",
+   "sev": "high",
+   "pillar": "5_seo_geo",
+   "finding": "No JSON-LD on the home page despite an SEO plugin being installed.",
+   "fix": "Organization, WebSite, Event, FAQPage, Service, Place, ItemList and BreadcrumbList data where they apply."
+  },
+  {
+   "id": "G2",
+   "sev": "medium",
+   "pillar": "5_seo_geo",
+   "finding": "No /llms.txt for AI agents.",
+   "fix": "An llms.txt summarising programs, prices, hubs and deadlines."
+  },
+  {
+   "id": "G3",
+   "sev": "critical",
+   "pillar": "5_seo_geo",
+   "finding": "A bot challenge answers non-JavaScript clients with a 12 KB 'One moment, please' page, even for robots.txt and sitemap.xml, hiding the site from AI search and link previews.",
+   "fix": "Plain static pages for every client. Note: SiteGround's own bot protection must also be switched off for this proposal's domain."
+  },
+  {
+   "id": "G4",
+   "sev": "high",
+   "pillar": "5_seo_geo",
+   "finding": "lang='en' is paired with og:locale pt_PT, there are no hreflang tags and /pt/ redirects to English.",
+   "fix": "Matching lang, og:locale and hreflang pairs, including x-default."
+  },
+  {
+   "id": "G5",
+   "sev": "medium",
+   "pillar": "5_seo_geo",
+   "finding": "The sitemap index lists one child sitemap; startups and events have no indexable pages.",
+   "fix": "One sitemap with every page in both languages and their alternates."
+  },
+  {
+   "id": "G6",
+   "sev": "high",
+   "pillar": "5_seo_geo",
+   "finding": "Two menu URLs are 404s and 'Why Lisbon?' is a PDF instead of an indexable page.",
+   "fix": "Every destination is an HTML page in the sitemap."
+  },
+  {
+   "id": "G7",
+   "sev": "low",
+   "pillar": "5_seo_geo",
+   "finding": "The social image alt is 'Homepage' and the image is WebP only.",
+   "fix": "A 1200×630 PNG card per language with a descriptive alt."
+  },
+  {
+   "id": "C1",
+   "sev": "critical",
+   "pillar": "6_content",
+   "finding": "The contact form tells people to write to hello@unicronfactorylisboa.com ('unicorn' misspelled), an address that cannot receive mail.",
+   "fix": "The correct address everywhere; the error is flagged on the About page."
+  },
+  {
+   "id": "C2",
+   "sev": "high",
+   "pillar": "6_content",
+   "finding": "An internal placeholder, 'Falta colocar partners nesta categoria.', is published on four pages.",
+   "fix": "No placeholder copy; empty partner groups are simply not rendered."
+  },
+  {
+   "id": "C3",
+   "sev": "high",
+   "pillar": "6_content",
+   "finding": "Incubation shows 'Applications open until 1 December 2026' on 13 December.",
+   "fix": "Deadlines are dates in the data, so expired calls are struck through and moved automatically."
+  },
+  {
+   "id": "C4",
+   "sev": "high",
+   "pillar": "6_content",
+   "finding": "Mission Carbon 0 closes on 15 December on one page and 6 December on another.",
+   "fix": "One source of truth per program, rendered everywhere from the same record."
+  },
+  {
+   "id": "C5",
+   "sev": "medium",
+   "pillar": "6_content",
+   "finding": "Hub links carry a hard-coded Google Analytics session (_gl, _ga), so every visitor shares one tracking ID; the healthhub link is plain http.",
+   "fix": "Clean https links with no tracking parameters."
+  },
+  {
+   "id": "C6",
+   "sev": "medium",
+   "pillar": "6_content",
+   "finding": "78 of 500 directory entries show sectors in the country field, and duplicate labels split counts (USA / United States, Retail Tech / RetailTech).",
+   "fix": "Normalised labels, 'Country not listed' where missing, and a data note on the directory."
+  },
+  {
+   "id": "C7",
+   "sev": "medium",
+   "pillar": "6_content",
+   "finding": "The second edition of LX Circular is announced as 'LX Circular I Demo Day'.",
+   "fix": "The event is named by what it is, with the discrepancy noted."
+  },
+  {
+   "id": "C8",
+   "sev": "low",
+   "pillar": "6_content",
+   "finding": "The 2027 Summer School card says '… and more 2026', and the 'Our Awards' section is an empty heading.",
+   "fix": "Dates generated from data; no empty sections."
+  }
+ ],
+ "pt": [
+  {
+   "id": "D1",
+   "sev": "high",
+   "pillar": "1_design_branding",
+   "finding": "O primeiro ecrã no computador mostra formas abstratas e um logótipo pequeno: sem título, sem proposta de valor, sem ação principal.",
+   "fix": "Um título, uma frase a explicar o que é a UFL e uma ligação ao que está aberto, tudo no primeiro ecrã."
+  },
+  {
+   "id": "D2",
+   "sev": "medium",
+   "pillar": "1_design_branding",
+   "finding": "Não é declarada nenhuma fonte para o texto, por isso o corpo de texto recorre à Times New Roman ao lado da fonte de títulos TT Firs Neue.",
+   "fix": "Uma só família alojada no próprio servidor (Archivo) para títulos e texto, com fontes alternativas declaradas."
+  },
+  {
+   "id": "D3",
+   "sev": "medium",
+   "pillar": "1_design_branding",
+   "finding": "O cabeçalho fixo sobrepõe-se aos títulos grandes ao percorrer a página, com pouco fundo, e as ligações do menu tornam-se difíceis de ler.",
+   "fix": "Um cabeçalho sólido, na cor da página; os elementos fixos são deslocados pela altura do cabeçalho."
+  },
+  {
+   "id": "D4",
+   "sev": "medium",
+   "pillar": "1_design_branding",
+   "finding": "O banner de cookies cobre cerca de 45% do ecrã de um telemóvel de 375 px no primeiro carregamento.",
+   "fix": "Sem cookies e sem rastreio, logo sem banner. Um pequeno aviso que pode ser fechado indica que isto é uma proposta."
+  },
+  {
+   "id": "D5",
+   "sev": "high",
+   "pillar": "1_design_branding",
+   "finding": "O menu expõe URLs em bruto do WordPress (?page_id=438, ?page_id=442) e lista 'Scaling Up' duas vezes.",
+   "fix": "Endereços legíveis em dois idiomas e uma única entrada por destino."
+  },
+  {
+   "id": "D6",
+   "sev": "medium",
+   "pillar": "1_design_branding",
+   "finding": "Os eventos remetem para a Luma, 'Why Lisbon?' descarrega um PDF e os seis hubs vivem em subdomínios separados, cada um com o seu menu.",
+   "fix": "Eventos, hubs e diretório ficam no site principal; as ligações externas estão assinaladas e levam à página certa."
+  },
+  {
+   "id": "D7",
+   "sev": "low",
+   "pillar": "1_design_branding",
+   "finding": "Os ingredientes da marca são fortes (creme, rosa, menta, azul, uma fonte de display geométrica), mas são usados sem disciplina de contraste nem hierarquia.",
+   "fix": "A paleta é usada em toda a sua intensidade, em painéis planos, com texto preto em todas as cores, para que todos os pares cumpram o nível AA."
+  },
+  {
+   "id": "P1",
+   "sev": "high",
+   "pillar": "2_compatibility",
+   "finding": "Carregamento lento em desktop: 479 ms até ao primeiro byte, 4,4 s até ficar interativo, 6,6 s até ao carregamento.",
+   "fix": "HTML estático, sem framework, uma folha de estilos e um script diferido."
+  },
+  {
+   "id": "P2",
+   "sev": "high",
+   "pillar": "2_compatibility",
+   "finding": "HTML pesado: 195 KB na página inicial e 1,25 MB em /startups/.",
+   "fix": "O diretório completo de 500 empresas é renderizado no servidor e filtrado no navegador; o peso das páginas é publicado no GitHub."
+  },
+  {
+   "id": "P3",
+   "sev": "medium",
+   "pillar": "2_compatibility",
+   "finding": "28 de 74 imagens da página inicial nunca carregaram (naturalWidth 0) após um scroll completo.",
+   "fix": "Todas as imagens têm dimensões, srcset responsivo e carregamento diferido abaixo da dobra."
+  },
+  {
+   "id": "P4",
+   "sev": "critical",
+   "pillar": "2_compatibility",
+   "finding": "Duas ligações do menu principal devolvem 404: 'Scaling Up' e 'Soft Landing Program'.",
+   "fix": "Todas as ligações do menu são verificadas na compilação."
+  },
+  {
+   "id": "P5",
+   "sev": "high",
+   "pillar": "2_compatibility",
+   "finding": "/pt/ redireciona em silêncio para a página inicial em inglês.",
+   "fix": "Um espelho completo em português europeu em /pt/, com caminhos traduzidos."
+  },
+  {
+   "id": "P6",
+   "sev": "low",
+   "pillar": "2_compatibility",
+   "finding": "Os shims para IE8 e IE9 (html5shiv, respond.js) continuam a ser carregados, com uma metaetiqueta X-UA-Compatible mal escrita.",
+   "fix": "Sem shims antigos; HTML moderno com melhoria progressiva."
+  },
+  {
+   "id": "P7",
+   "sev": "low",
+   "pillar": "2_compatibility",
+   "finding": "Não existe um registo AAAA para IPv6.",
+   "fix": "Fora do âmbito de uma proposta estática; recomendado para o alojamento de produção."
+  },
+  {
+   "id": "P8",
+   "sev": "medium",
+   "pillar": "2_compatibility",
+   "finding": "Stack pesada: WordPress, WPBakery e LiteSpeed, com 15 scripts, 6 folhas de estilo e jQuery.",
+   "fix": "Dois pequenos scripts próprios e uma folha de estilos."
+  },
+  {
+   "id": "A1",
+   "sev": "high",
+   "pillar": "3_accessibility",
+   "finding": "Não existe qualquer marco de navegação na página.",
+   "fix": "Marcos de cabeçalho, conteúdo principal, navegação e rodapé em todas as páginas."
+  },
+  {
+   "id": "A2",
+   "sev": "high",
+   "pillar": "3_accessibility",
+   "finding": "Sem ligação para saltar para o conteúdo.",
+   "fix": "Uma ligação para saltar para o conteúdo é o primeiro elemento focável de cada página."
+  },
+  {
+   "id": "A3",
+   "sev": "medium",
+   "pillar": "3_accessibility",
+   "finding": "Seis títulos h2/h3 vazios quebram a estrutura para leitores de ecrã.",
+   "fix": "Cada secção tem um título a sério; a estrutura é verificada na compilação."
+  },
+  {
+   "id": "A4",
+   "sev": "high",
+   "pillar": "3_accessibility",
+   "finding": "Cinco ligações vazias, incluindo o logótipo, e seis botões sem nome acessível.",
+   "fix": "Todas as ligações e botões têm um nome visível ou programático."
+  },
+  {
+   "id": "A5",
+   "sev": "high",
+   "pillar": "3_accessibility",
+   "finding": "Três dos cinco campos de formulário visíveis não têm etiqueta.",
+   "fix": "Todos os campos têm uma etiqueta visível associada ao respetivo input."
+  },
+  {
+   "id": "A6",
+   "sev": "critical",
+   "pillar": "3_accessibility",
+   "finding": "Falhas de contraste: menta sobre branco 1,50:1, datas cinzentas 1,84:1, rosa sobre creme 3,46:1, branco sobre rosa 3,55:1, branco sobre azul 4,27:1.",
+   "fix": "Texto preto sobre rosa (5,6:1), azul (4,9:1) e menta (14:1), e um modo de alto contraste nas definições."
+  },
+  {
+   "id": "A7",
+   "sev": "low",
+   "pillar": "3_accessibility",
+   "finding": "Um separador de linha Unicode oculto (U+2028) e espaços não separáveis estão dentro do H1.",
+   "fix": "Texto de título limpo, com quebras de linha definidas no HTML."
+  },
+  {
+   "id": "A8",
+   "sev": "medium",
+   "pillar": "3_accessibility",
+   "finding": "Aparece texto em português dentro de páginas lang='en', sem atributo lang.",
+   "fix": "Cada idioma tem as suas páginas com o lang correto, e o seletor de idioma tem o seu próprio lang."
+  },
+  {
+   "id": "S1",
+   "sev": "low",
+   "pillar": "4_security_passive",
+   "finding": "Não foi encontrado nenhum registo público de violação de dados até dezembro de 2026.",
+   "fix": "Sem alterações necessárias; continuar a monitorizar."
+  },
+  {
+   "id": "S2",
+   "sev": "critical",
+   "pillar": "4_security_passive",
+   "finding": "A origem WordPress não envia quaisquer cabeçalhos de segurança: sem HSTS, CSP, X-Frame-Options, X-Content-Type-Options, Referrer-Policy nem Permissions-Policy.",
+   "fix": "CSP estrita com scripts, estilos e fontes só do próprio domínio, mais HSTS, frame-ancestors, nosniff e políticas de referrer e de permissões."
+  },
+  {
+   "id": "S3",
+   "sev": "high",
+   "pillar": "4_security_passive",
+   "finding": "Risco de falsificação de email: o DMARC está em p=none sem endereço de relatórios, e o SPF falha de forma suave (~all).",
+   "fix": "Recomendado: DMARC em quarantine e depois reject, com relatórios rua, e SPF -all."
+  },
+  {
+   "id": "S4",
+   "sev": "low",
+   "pillar": "4_security_passive",
+   "finding": "Nenhum registo CAA limita as autoridades que podem emitir certificados.",
+   "fix": "Recomendado: um registo CAA para a autoridade de certificação escolhida."
+  },
+  {
+   "id": "S5",
+   "sev": "medium",
+   "pillar": "4_security_passive",
+   "finding": "Sem /.well-known/security.txt; o URL devolve um 404 em HTML de 109 KB.",
+   "fix": "Um security.txt com contacto e validade."
+  },
+  {
+   "id": "S6",
+   "sev": "high",
+   "pillar": "4_security_passive",
+   "finding": "O índice público da API REST (/wp-json/, 348 KB) lista os plugins instalados, incluindo o plugin de cópias de segurança Duplicator.",
+   "fix": "Sem qualquer superfície de CMS; recomendado em produção: restringir o índice REST e remover plugins de cópias de segurança não usados."
+  },
+  {
+   "id": "S7",
+   "sev": "high",
+   "pillar": "4_security_passive",
+   "finding": "A enumeração de autores está aberta em /wp-json/wp/v2/users e expõe nomes de utilizador da equipa.",
+   "fix": "Sem endpoints de utilizadores; recomendado em produção: bloquear a rota de utilizadores para pedidos anónimos."
+  },
+  {
+   "id": "S8",
+   "sev": "medium",
+   "pillar": "4_security_passive",
+   "finding": "O xmlrpc.php está anunciado e uma etiqueta generator revela o page builder.",
+   "fix": "Sem etiquetas generator e sem XML-RPC."
+  },
+  {
+   "id": "S9",
+   "sev": "low",
+   "pillar": "4_security_passive",
+   "finding": "Nenhum dos 15 scripts usa Subresource Integrity, e 18 ligações target=_blank não têm rel=noopener.",
+   "fix": "Sem scripts de terceiros; as ligações externas abrem no mesmo separador."
+  },
+  {
+   "id": "G1",
+   "sev": "high",
+   "pillar": "5_seo_geo",
+   "finding": "Sem JSON-LD na página inicial, apesar de haver um plugin de SEO instalado.",
+   "fix": "Dados Organization, WebSite, Event, FAQPage, Service, Place, ItemList e BreadcrumbList onde se aplicam."
+  },
+  {
+   "id": "G2",
+   "sev": "medium",
+   "pillar": "5_seo_geo",
+   "finding": "Sem /llms.txt para agentes de IA.",
+   "fix": "Um llms.txt que resume programas, preços, hubs e prazos."
+  },
+  {
+   "id": "G3",
+   "sev": "critical",
+   "pillar": "5_seo_geo",
+   "finding": "Um desafio anti-bot responde a clientes sem JavaScript com uma página \"One moment, please\" de 12 KB, até para robots.txt e sitemap.xml, escondendo o site dos motores de pesquisa com IA e das pré-visualizações de ligações.",
+   "fix": "Páginas estáticas simples para todos os clientes. Nota: a proteção anti-bot da própria SiteGround também tem de ser desligada para o domínio desta proposta."
+  },
+  {
+   "id": "G4",
+   "sev": "high",
+   "pillar": "5_seo_geo",
+   "finding": "lang='en' aparece com og:locale pt_PT, não há etiquetas hreflang e /pt/ redireciona para inglês.",
+   "fix": "lang, og:locale e hreflang coerentes, incluindo x-default."
+  },
+  {
+   "id": "G5",
+   "sev": "medium",
+   "pillar": "5_seo_geo",
+   "finding": "O índice de sitemaps lista um só sitemap filho; startups e eventos não têm páginas indexáveis.",
+   "fix": "Um só sitemap com todas as páginas nos dois idiomas e respetivas alternativas."
+  },
+  {
+   "id": "G6",
+   "sev": "high",
+   "pillar": "5_seo_geo",
+   "finding": "Dois URLs do menu dão 404 e 'Why Lisbon?' é um PDF em vez de uma página indexável.",
+   "fix": "Todos os destinos são páginas HTML no sitemap."
+  },
+  {
+   "id": "G7",
+   "sev": "low",
+   "pillar": "5_seo_geo",
+   "finding": "O alt da imagem social é \"Homepage\" e a imagem só está disponível em WebP.",
+   "fix": "Um cartão PNG de 1200×630 por idioma, com alt descritivo."
+  },
+  {
+   "id": "C1",
+   "sev": "critical",
+   "pillar": "6_content",
+   "finding": "O formulário de contacto pede para escrever para hello@unicronfactorylisboa.com ('unicorn' mal escrito), um endereço que não recebe correio.",
+   "fix": "O endereço correto em todo o lado; o erro é assinalado na página Sobre."
+  },
+  {
+   "id": "C2",
+   "sev": "high",
+   "pillar": "6_content",
+   "finding": "Um texto provisório interno, 'Falta colocar partners nesta categoria.', está publicado em quatro páginas.",
+   "fix": "Sem texto provisório; os grupos de parceiros vazios simplesmente não são apresentados."
+  },
+  {
+   "id": "C3",
+   "sev": "high",
+   "pillar": "6_content",
+   "finding": "A Incubação mostra 'Applications open until 1 December 2026' a 13 de dezembro.",
+   "fix": "Os prazos são datas nos dados, por isso as candidaturas expiradas aparecem riscadas e são movidas automaticamente."
+  },
+  {
+   "id": "C4",
+   "sev": "high",
+   "pillar": "6_content",
+   "finding": "A Mission Carbon 0 encerra a 15 de dezembro numa página e a 6 de dezembro noutra.",
+   "fix": "Uma única fonte de verdade por programa, apresentada em todo o lado a partir do mesmo registo."
+  },
+  {
+   "id": "C5",
+   "sev": "medium",
+   "pillar": "6_content",
+   "finding": "As ligações dos hubs incluem parâmetros de sessão do Google Analytics codificados (_gl, _ga), pelo que todos os visitantes partilham o mesmo ID de rastreio; a ligação do healthhub usa apenas http.",
+   "fix": "Ligações https limpas, sem parâmetros de rastreio."
+  },
+  {
+   "id": "C6",
+   "sev": "medium",
+   "pillar": "6_content",
+   "finding": "78 de 500 entradas do diretório mostram setores no campo do país, e etiquetas duplicadas dividem as contagens (USA / United States, Retail Tech / RetailTech).",
+   "fix": "Etiquetas normalizadas, \"País não indicado\" onde estiver em falta e uma nota sobre os dados no diretório."
+  },
+  {
+   "id": "C7",
+   "sev": "medium",
+   "pillar": "6_content",
+   "finding": "A segunda edição da LX Circular é anunciada como 'LX Circular I Demo Day'.",
+   "fix": "O evento tem o nome do que realmente é, com a discrepância assinalada."
+  },
+  {
+   "id": "C8",
+   "sev": "low",
+   "pillar": "6_content",
+   "finding": "O cartão da Summer School 2027 diz \"… and more 2026\" e a secção \"Os nossos prémios\" é um título vazio.",
+   "fix": "Datas geradas a partir dos dados; sem secções vazias."
+  }
+ ]
+}

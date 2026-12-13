@@ -1,0 +1,138 @@
+{
+ "fixes": [
+  {
+   "path": "a11y.p_motion",
+   "pt": "Sensível ao movimento",
+   "why": "Perfil descrito por um adjetivo, não por um substantivo abstrato."
+  },
+  {
+   "path": "a11y.p_kbd",
+   "pt": "Só com teclado",
+   "why": "Formulação mais natural para indicar utilização exclusiva do teclado."
+  },
+  {
+   "path": "a11y.t_font",
+   "pt": "Tipo de letra de fácil leitura",
+   "why": "Construção mais idiomática em português europeu."
+  },
+  {
+   "path": "a11y.no_speech",
+   "pt": "O seu navegador não permite a leitura em voz alta.",
+   "why": "Formulação mais natural para uma limitação do navegador."
+  },
+  {
+   "path": "bands.about_comercio[2]",
+   "pt": "Uma iniciativa da Câmara Municipal de Lisboa, gerida junto ao rio, a quatro quilómetros a leste da Praça do Comércio.",
+   "why": "Evita a expressão literal e pouco natural \"à beira-rio\"."
+  },
+  {
+   "path": "findings[0].finding",
+   "pt": "O primeiro ecrã no computador mostra formas abstratas e um logótipo pequeno: sem título, sem proposta de valor, sem ação principal.",
+   "why": "\"Em desktop\" é um anglicismo pouco natural neste contexto."
+  },
+  {
+   "path": "findings[2].finding",
+   "pt": "O cabeçalho fixo sobrepõe-se aos títulos grandes ao percorrer a página, com pouco fundo, e as ligações do menu tornam-se difíceis de ler.",
+   "why": "Evita o anglicismo desnecessário \"scroll\"."
+  },
+  {
+   "path": "findings[3].fix",
+   "pt": "Sem cookies e sem rastreio, logo sem banner. Um pequeno aviso que pode ser fechado indica que isto é uma proposta.",
+   "why": "\"Dispensável\" não significa \"dismissible\"."
+  },
+  {
+   "path": "findings[6].fix",
+   "pt": "A paleta é usada em toda a sua intensidade, em painéis planos, com texto preto em todas as cores, para que todos os pares cumpram o nível AA.",
+   "why": "Formulação mais idiomática e referência correta ao nível de conformidade AA."
+  },
+  {
+   "path": "findings[7].finding",
+   "pt": "Carregamento lento em desktop: 479 ms até ao primeiro byte, 4,4 s até ficar interativo, 6,6 s até ao carregamento.",
+   "why": "\"Até carregar\" é ambíguo e menos natural em métricas de desempenho."
+  },
+  {
+   "path": "findings[8].fix",
+   "pt": "O diretório completo de 500 empresas é renderizado no servidor e filtrado no navegador; o peso das páginas é publicado no GitHub.",
+   "why": "\"Navegador\" é o termo português adequado para \"browser\"."
+  },
+  {
+   "path": "findings[12].finding",
+   "pt": "Os shims para IE8 e IE9 (html5shiv, respond.js) continuam a ser carregados, com uma metaetiqueta X-UA-Compatible mal escrita.",
+   "why": "Especifica corretamente o elemento HTML em causa."
+  },
+  {
+   "path": "findings[13].finding",
+   "pt": "Não existe um registo AAAA para IPv6.",
+   "why": "Formulação mais clara e tecnicamente precisa."
+  },
+  {
+   "path": "findings[15].finding",
+   "pt": "Não existe qualquer marco de navegação na página.",
+   "why": "Evita \"landmark\" sem tradução."
+  },
+  {
+   "path": "findings[15].fix",
+   "pt": "Marcos de cabeçalho, conteúdo principal, navegação e rodapé em todas as páginas.",
+   "why": "Mantém a terminologia em português de forma consistente."
+  },
+  {
+   "path": "findings[16].fix",
+   "pt": "Uma ligação para saltar para o conteúdo é o primeiro elemento focável de cada página.",
+   "why": "\"Ligação de salto\" é uma tradução demasiado literal de \"skip link\"."
+  },
+  {
+   "path": "findings[21].fix",
+   "pt": "Texto de título limpo, com quebras de linha definidas no HTML.",
+   "why": "\"Markup\" deve ser traduzido neste contexto."
+  },
+  {
+   "path": "findings[23].finding",
+   "pt": "Não foi encontrado nenhum registo público de violação de dados até dezembro de 2026.",
+   "why": "\"As of December 2026\" significa \"até dezembro de 2026\", não apenas \"em dezembro\"."
+  },
+  {
+   "path": "findings[28].finding",
+   "pt": "O índice público da API REST (/wp-json/, 348 KB) lista os plugins instalados, incluindo o plugin de cópias de segurança Duplicator.",
+   "why": "Duplicator é o nome do plugin e deve manter a capitalização."
+  },
+  {
+   "path": "findings[34].finding",
+   "pt": "Um desafio anti-bot responde a clientes sem JavaScript com uma página \"One moment, please\" de 12 KB, até para robots.txt e sitemap.xml, escondendo o site dos motores de pesquisa com IA e das pré-visualizações de ligações.",
+   "why": "\"Pesquisa por IA\" é ambíguo; trata-se de pesquisa feita por motores com IA."
+  },
+  {
+   "path": "findings[38].finding",
+   "pt": "O alt da imagem social é \"Homepage\" e a imagem só está disponível em WebP.",
+   "why": "Formulação mais natural do que \"existe só em WebP\"."
+  },
+  {
+   "path": "findings[42].finding",
+   "pt": "A Mission Carbon 0 encerra a 15 de dezembro numa página e a 6 de dezembro noutra.",
+   "why": "\"Encerra\" é mais natural do que \"fecha\" para um programa ou prazo."
+  }
+ ],
+ "verdict": "A tradução está globalmente sólida, mas contém alguns anglicismos, formulações literais e pequenas imprecisões técnicas a corrigir.",
+ "usage": {
+  "prompt_tokens": 8229,
+  "completion_tokens": 2795,
+  "total_tokens": 11024,
+  "cost": 0.054111,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 8226,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.054111,
+   "upstream_inference_prompt_cost": 0.020571,
+   "upstream_inference_completions_cost": 0.03354
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1626,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,252 @@
+[
+ {
+  "model": "anthropic/claude-opus-4.8",
+  "usage": {
+   "prompt_tokens": 52969,
+   "completion_tokens": 3438,
+   "total_tokens": 56407,
+   "cost": 0.350795,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.350795,
+    "upstream_inference_prompt_cost": 0.264845,
+    "upstream_inference_completions_cost": 0.08595
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  },
+  "result": {
+   "scores": {
+    "design": 82,
+    "compatibility": 79,
+    "accessibility": 68,
+    "security": 82,
+    "seo_geo": 74,
+    "docs": 77,
+    "overall": 76
+   },
+   "verdict": "A genuinely accomplished, dependency-free bilingual rebuild with a coherent design system, strong headers, and honest framing, but it ships real accessibility defects in its two headline features — the custom accessibility widget and the native dialogs — plus a data-size attribute mismatch that silently breaks text scaling. The audit scorecard's precision (43.3/100, four named frontier models) and some JSON-LD/hreflang choices undercut the credibility the rest of the work earns.",
+   "issues": [
+    {
+     "sev": "critical",
+     "area": "a11y",
+     "file": "src/app.js",
+     "problem": "Native <dialog>.showModal() is used for the menu, settings and a11y panels, but there is no focus restoration to the triggering button on close, and no code moves focus to a sensible first element — showModal focuses the dialog itself only if nothing is autofocusable. Combined with the Alt+A toggle that calls dlgA.close() while focus may be inside the dialog, keyboard/screen-reader users are dumped to document start. aria-expanded is also only reset on the openSel buttons, not synced if the dialog is closed via Esc from a different trigger.",
+     "fix": "On 'close', call the stored trigger element's .focus(); on open, store document.activeElement and move focus to the first interactive control or the heading (tabindex=-1). Add an explicit focus() in wireDialog's open handler."
+    },
+    {
+     "sev": "critical",
+     "area": "a11y",
+     "file": "site/index.html",
+     "problem": "boot.js default map uses size:\"0\" and CSS keys off html[data-size=\"1..4\"], but the server-rendered HTML ships data-size=\"m\" (also data-motion/contrast as attributes CSS never reads for 'm'). On first load before any localStorage value, --scale stays 1 but the attribute is an invalid 'm'; the A/A stepper and SIZES array assume numeric 0-4, so Number('m')||0 masks it. The 'm'/'0' inconsistency between generator, boot and app means the shipped markup and the boot default disagree.",
+     "fix": "Make build.py emit data-size=\"0\" (or map m→0). Align boot.js D.size, CSS selectors and app.js on one scheme (0–4)."
+    },
+    {
+     "sev": "high",
+     "area": "a11y",
+     "file": "src/app.js",
+     "problem": "Read-aloud enqueues every block as a separate SpeechSynthesisUtterance with no boundary/pause handling and no way to resume; 'speaking' is set true but there is no visual 'reading now' indication per block, and closing the dialog or navigating does not call stopSpeak, so speech continues after the panel is dismissed. sb.disabled path dereferences sb without null-check if the button is absent.",
+     "fix": "Guard `if(sb)` before disabling; call stopSpeak() on dialog 'close' and on beforeunload; consider a single concatenated utterance or track index to allow pause/resume."
+    },
+    {
+     "sev": "high",
+     "area": "a11y",
+     "file": "site/index.html",
+     "problem": "The menu open control is <a href=\"#footer-nav\" data-open-menu> with role of link but aria-haspopup=\"dialog\"; if JS fails it jumps to the footer, and as a link it is not a button operating a dialog (space won't activate, screen readers announce 'link'). The settings trigger is a <button> but the menu trigger is not, an inconsistency in the design system.",
+     "fix": "Use <button type=\"button\"> for the menu trigger (progressive enhancement: render a real <details> or server nav fallback), matching the settings button."
+    },
+    {
+     "sev": "high",
+     "area": "code",
+     "file": "src/app.js",
+     "problem": "Countdowns compute 'days left' from Date.now() vs a fixed +00:00 deadline using Math.floor over raw ms, so wall-clock 'days left' is not calendar-day aware and will read differently by timezone; the server-rendered fallback text (e.g. 'Sun 13 Dec') is static and can contradict the live JS value. Also tick() parses #deadlines JSON every 30s and swallows all errors silently.",
+     "fix": "Compute remaining time against the deadline's own timezone consistently and document that 'days left' is 24h-based; parse #deadlines once outside tick(); surface parse failures in dev."
+    },
+    {
+     "sev": "high",
+     "area": "seo",
+     "file": "site/index.html",
+     "problem": "JSON-LD Organization uses url/logo/email/sameAs of the REAL unicornfactorylisboa.com on a proposal domain that is explicitly 'not affiliated'. This asserts to search engines that factory.paulfleury.com represents the official org, risking entity confusion and contradicting the disclaimer. WebSite node lacks the matching Organization @id linkage.",
+     "fix": "Either drop Organization markup on the proposal, or scope it with @id to the proposal and clearly mark it as 'about' via a CreativeWork/WebSite with 'isBasedOn', not as the Organization itself."
+    },
+    {
+     "sev": "medium",
+     "area": "i18n",
+     "file": "site/pt/incubacao/index.html",
+     "problem": "PT page sets hreflang x-default to the English /incubation/ URL; x-default should be the language-neutral entry, and pointing it at EN disadvantages PT users in some engines. Also og:locale en_GB / pt_PT is fine, but lang=\"en\" on WebSite JSON-LD while the home is en-GB vs hreflang 'en' is inconsistent (hreflang 'en' vs content en-GB).",
+     "fix": "Keep x-default pointing at a single canonical (the EN home root is defensible) but be consistent across all pages; align JSON-LD inLanguage with hreflang codes (use 'en' or 'en-GB' consistently)."
+    },
+    {
+     "sev": "medium",
+     "area": "security",
+     "file": "static/.htaccess",
+     "problem": "CSP has no frame-src/child-src yet README claims images limited to 'self, CDN and Luma'; media-src is 'self' only but the page embeds a self-hosted webm (fine) — however there is no Luma frame embed path, so the README/CSP描述 don't fully match. Missing Cross-Origin-Resource-Policy and Cross-Origin-Embedder-Policy; HSTS lacks 'preload' despite 1-year max-age implying preload intent. No Report-To/report-uri for CSP.",
+     "fix": "Reconcile README wording with the actual CSP (Luma only appears in img-src); add CORP 'same-origin'; decide on preload explicitly; add report-uri or a report-only companion."
+    },
+    {
+     "sev": "medium",
+     "area": "a11y",
+     "file": "src/app.js",
+     "problem": "Reading guide listens on pointermove globally and only checks data-guide inside the handler; on touch devices it never follows (no pointer), and transform uses clientY without clamping, so it can sit off-screen. The guide element is aria-hidden but there is no keyboard way to move it, limiting usefulness for the motor-impaired users it targets.",
+     "fix": "Gate the listener to attach only when guide is enabled; support keyboard arrow movement; clamp to viewport; consider following caret/focus rather than pointer."
+    },
+    {
+     "sev": "medium",
+     "area": "perf",
+     "file": "site/startups (directory)",
+     "problem": "The 450 KB startups page inlines all 500 companies and filters by toggling li.hidden; initial render pays full DOM cost and the 'More' pager only reveals already-parsed nodes. norm() memoises per-item but data-k + textContent concatenation runs lazily during first filter of a 500-node list on the main thread, risking input jank on low-end mobiles.",
+     "fix": "Ship the directory data as JSON and render visible rows only (virtualise or paginate server-side), or precompute normalised search keys at build time into a data attribute to avoid runtime normalization of 500 nodes."
+    },
+    {
+     "sev": "medium",
+     "area": "docs",
+     "file": "README.md",
+     "problem": "README asserts a single-decimal consensus (43.3/100) from four specifically-versioned future models (Gemini 4 Neon, Claude Opus 4.8, GPT-5.4, Grok 4.7) dated 13 Dec 2026, and 'applied 163 targeted corrections'. This false precision and unverifiable tooling undercuts the audit's credibility and the 'honesty' the disclaimer cultivates.",
+     "fix": "Present scores as approximate ranges, state model versions as placeholders or real tools actually used, and either publish the raw round1 JSON that substantiates 43.3 or soften to 'roughly 43/100'."
+    },
+    {
+     "sev": "low",
+     "area": "a11y",
+     "file": "src/styles.css",
+     "problem": "The waterline hero duplicates the H1 text in an aria-hidden .h1c layer, and the real <h1> uses a .vh prefix span plus two .ln lines; the masked reveal sets translateY(108%) on spans so with CSS loaded but JS/fonts failing before go(), the heading can remain visually clipped (opacity/transform) though it's present in the DOM — a FOUC/legibility risk if d.fonts.ready never resolves on some browsers beyond the 700ms fallback only covering .rise go, not .ln baseline transform.",
+     "fix": "Ensure the .ln>span default (non-.go) state is visible when JS is absent (it is via .js gate) but also add a <noscript> or guarantee go() runs; verify the 700ms timeout path also clears initial translate on .ln spans."
+    }
+   ],
+   "keep": [
+    "Dependency-free, no-tracker architecture with self-hosted fonts, a strong real CSP, HSTS, Permissions-Policy and sensible cache headers in .htaccess.",
+    "Coherent, well-documented 'loud and flat' design system: tokenised palette, five type steps, consistent 44px targets, prefers-reduced-motion/forced-colors handling.",
+    "Genuinely complete bilingual EN/PT-PT build with per-language canonical/hreflang/OG, Portuguese slugs, and translated ARIA/JS strings — rare in redesign proposals.",
+    "Honest, specific disclaimer and passive-only security framing, with full image licensing/attribution in both README and page footers."
+   ]
+  }
+ },
+ {
+  "model": "openai/gpt-5.6-terra",
+  "usage": {
+   "prompt_tokens": 36006,
+   "completion_tokens": 3605,
+   "total_tokens": 39611,
+   "cost": 0.0504666,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 36003,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.0504666,
+    "upstream_inference_prompt_cost": 0.0072066,
+    "upstream_inference_completions_cost": 0.04326
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 2070,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  },
+  "result": {
+   "scores": {
+    "design": 72,
+    "compatibility": 74,
+    "accessibility": 58,
+    "security": 76,
+    "seo_geo": 54,
+    "docs": 61,
+    "overall": 65
+   },
+   "verdict": "This is a materially stronger static implementation than the audited site, with coherent visual primitives, self-hosted assets and a mostly sound baseline header policy. However, it overclaims accessibility and structured-data correctness: the widget does not reliably deliver its stated accommodations, and the proposal marks itself up as the official organisation it explicitly says it is not.",
+   "issues": [
+    {
+     "sev": "high",
+     "area": "seo",
+     "file": "site/index.html",
+     "problem": "The proposal publishes Organization JSON-LD for “Unicorn Factory Lisboa” with the official domain, official email, logo and parent government organisation, even though this page is hosted on factory.paulfleury.com and disclaims affiliation. The PT incubation page also presents an official-looking Service whose provider is Unicorn Factory Lisboa and whose offer sends users to its application portal.",
+     "fix": "Do not publish Organisation/Service markup for an entity the proposal does not control. Mark up the proposal itself as a WebSite/WebPage and its author/publisher as Paul Fleury, and express the audited organisation only as a clearly labelled mention/citation if needed."
+    },
+    {
+     "sev": "high",
+     "area": "a11y",
+     "file": "src/styles.css",
+     "problem": "The claimed reduced-motion support is incomplete. JavaScript only prevents in-view video playback, while CSS continues the blinking deadline dot, hero line reveals, section entrance transforms/transitions, hover transforms and other animation when `prefers-reduced-motion: reduce` or the widget’s motion setting is active.",
+     "fix": "Add a comprehensive `@media (prefers-reduced-motion: reduce)` rule and matching `html[data-motion=\"reduce\"]` rule that set animation duration/iteration count to effectively none, remove smooth transitions/transforms, and hide or pause purely decorative motion. Ensure the motion toggle covers CSS as well as video."
+    },
+    {
+     "sev": "high",
+     "area": "design",
+     "file": "site/index.html",
+     "problem": "The shipped English homepage logo links contain a self-closing empty `<svg/>` (`<a class=\"logo\" ...><svg/></a>`), unlike the PT page’s populated SVG. This leaves the primary brand mark visually blank on the homepage.",
+     "fix": "Generate the full, accessible logo SVG consistently on every page, or use an `<img>` with an appropriate empty/non-empty alt strategy inside the already labelled link."
+    },
+    {
+     "sev": "medium",
+     "area": "a11y",
+     "file": "src/styles.css",
+     "problem": "The accessibility panel’s text-size control does not scale much of the advertised interface: `.t-h2`, `.t-xl`, many `clamp()` display sizes, menu links, hero headings and several fixed-size components omit `var(--scale)`. Selecting 160% therefore produces inconsistent enlargement rather than the stated five-step page-wide text size.",
+     "fix": "Apply `--scale` systematically to every text token, including display tokens and component-level fixed sizes; test each step at narrow widths for clipping and reflow."
+    },
+    {
+     "sev": "medium",
+     "area": "a11y",
+     "file": "src/app.js",
+     "problem": "Read-aloud queues a separate `SpeechSynthesisUtterance` for every heading, paragraph, list item and table cell. It only resets state on the final utterance’s `onend`; cancellation by the browser, voice errors, or an interrupted queue can leave the control falsely labelled as “Stop reading”. The output also reads fragmented table content rather than meaningful rows.",
+     "fix": "Build bounded semantic chunks (including complete table rows), track the active utterance/queue, and handle `onend` and `onerror` for every utterance. Reset state after `speechSynthesis.cancel()` and on `visibilitychange`/dialog close."
+    },
+    {
+     "sev": "medium",
+     "area": "perf",
+     "file": "site/startups/index.html",
+     "problem": "The directory deliberately ships all 500 companies in a 450.8 KB HTML document and then creates/searches a DOM node for every record on every filter operation. The “load more” UI only hides already downloaded and parsed entries, so it does not improve initial transfer, parsing, memory or low-end mobile responsiveness.",
+     "fix": "Server-generate paginated/filterable documents with crawlable page links, or fetch a compact same-origin JSON index on demand and render only the current result window. Preserve shareable query URLs and provide a no-JS paginated fallback."
+    },
+    {
+     "sev": "medium",
+     "area": "security",
+     "file": "static/.htaccess",
+     "problem": "The CSP unnecessarily authorises two third-party image origins and `data:` despite the supplied proposal pages using self-hosted media. This weakens an otherwise strict policy and contradicts the README’s “images limited to self, the official data CDN and Luma” privacy framing when neither is needed for the shown static output.",
+     "fix": "Remove unused `https://uxmjbzuhfgalgwnaobxt.supabase.co`, `https://images.lumacdn.com`, and `data:` from `img-src`; add an origin only on the specific deployment that demonstrably needs it. Validate the final header with CSP reporting during rollout."
+    },
+    {
+     "sev": "medium",
+     "area": "security",
+     "file": "src/app.js",
+     "problem": "The browser-generated ICS serializer escapes commas and semicolons only. It does not escape backslashes or CR/LF in event name/location, so a malformed or future externally sourced event value can inject additional iCalendar properties.",
+     "fix": "Implement RFC 5545 text escaping: escape backslash first, then comma/semicolon, and convert CRLF/LF to `\\n`; validate event fields before serialisation and terminate the VCALENDAR with CRLF."
+    },
+    {
+     "sev": "low",
+     "area": "docs",
+     "file": "README.md",
+     "problem": "The README says the proposal has “no inline scripts”, but each built page includes inline JSON data scripts (`#i18n`, `#deadlines`) and multiple inline `application/ld+json` scripts. They are non-executable and compatible with the CSP, but the claim is technically inaccurate.",
+     "fix": "State “no inline executable JavaScript or CSS” instead, or move JSON/JSON-LD to external same-origin files if literal no-inline-script policy is required."
+    },
+    {
+     "sev": "low",
+     "area": "security",
+     "file": "static/.htaccess",
+     "problem": "Long-lived immutable caching is assigned to CSS, JS and fonts while the generated URLs are only versioned as `?v=2.0`. A deployment that changes an asset without changing that query string can remain stale for a year in shared/browser caches.",
+     "fix": "Fingerprint asset filenames at build time (for example `app.<hash>.js`) and emit those names into generated HTML, or enforce automatic version changes for every asset-content change."
+    }
+   ],
+   "keep": [
+    "Self-hosted Archivo, responsive WebP `srcset`, lazy below-fold imagery and no third-party runtime JavaScript are strong privacy/performance choices.",
+    "The static shell has useful fundamentals: a skip link, semantic main/header/footer, real buttons for controls, native dialogs, labelled form groups and 44px-or-larger core controls.",
+    "The CSP includes meaningful restrictive directives (`object-src 'none'`, `base-uri 'self'`, `form-action 'self'`, `frame-ancestors 'none'`) and is accompanied by sensible HTTPS, nosniff, referrer and permissions headers.",
+    "Canonical URLs, reciprocal EN/PT-PT alternates, language-specific Open Graph metadata and clearly labelled proposal disclaimers are substantially better than generic multilingual boilerplate."
+   ]
+  }
+ },
+ {
+  "model": "google/gemini-4-hydrogen",
+  "error": "substring not found"
+ }
+]

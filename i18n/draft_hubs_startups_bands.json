@@ -1,0 +1,152 @@
+{
+ "hubs": {
+  "title": "Seis hubs de inovação em Lisboa — Unicorn Factory Lisboa",
+  "desc": "Beato Innovation District, AIhub, healthhub, greenhub, Engineers Hub e gaminghub: moradas, parceiros e adesão desde 50 € por mês.",
+  "h1": [
+   "Seis hubs.",
+   "Um só passe."
+  ],
+  "lead": "Comunidades setoriais que põem fundadores ao lado das empresas, investidores e especialistas da sua indústria. Quem entra num hub tem acesso às iniciativas de todos os outros.",
+  "cta": "Torne-se membro",
+  "sheets_h": [
+   "Escolha o seu",
+   "piso"
+  ],
+  "address": "Morada",
+  "partners": "Parceiros",
+  "visit": "Site do hub",
+  "map": "Abrir no mapa",
+  "list": {
+   "beato": [
+    "Beato Innovation District",
+    "Sede",
+    "O hub principal: um campus de inovação aberta na antiga Padaria Militar, partilhado todos os dias por fundadores, freelancers, startups, scaleups, grandes empresas e pela vizinhança."
+   ],
+   "ai": [
+    "AIhub",
+    "Inteligência artificial",
+    "Para startups, empresas e investigadores de IA, machine learning e ciência de dados, com escritórios em Alvalade, workshops e eventos com empresas e universidades."
+   ],
+   "health": [
+    "healthhub",
+    "Saúde e ciências da vida",
+    "Clínicos, investigadores e indústria lado a lado no Rossio: saúde digital, medtech, biotech, saúde mental, bem-estar e longevidade."
+   ],
+   "green": [
+    "greenhub",
+    "Clima e circularidade",
+    "Climate tech, energia limpa, mobilidade, resíduos e economia circular, também no Rossio, com demo days junto de empresas parceiras."
+   ],
+   "eng": [
+    "Engineers Hub",
+    "Engenharia deep tech",
+    "Infraestruturas, construção, aeroespacial e robótica, criado com a Ordem dos Engenheiros Região Sul na Avenida Fontes Pereira de Melo."
+   ],
+   "gaming": [
+    "gaminghub",
+    "Jogos",
+    "O primeiro hub de jogos de Lisboa, dos estúdios indie à realidade virtual: editoras, programadores, investidores e jogadores em mobile, PC, consola e XR."
+   ]
+  },
+  "no_address": "Morada não publicada no site oficial",
+  "inside_h": "O que há em todos os hubs",
+  "inside": [
+   [
+    "Comunidade e eventos",
+    "Eventos exclusivos para membros, workshops, showcases e um canal da comunidade."
+   ],
+   [
+    "Especialistas e formação",
+    "Workshops técnicos, recursos de aprendizagem e o Expert Circle do hub."
+   ],
+   [
+    "Indústria",
+    "Empresas parceiras, demo days e office hours."
+   ],
+   [
+    "Espaço de trabalho",
+    "Coworking, gabinetes, salas de reunião e espaço para eventos."
+   ]
+  ],
+  "tiers_h": "Duas formas de aderir",
+  "tiers_p": "Ambas com um mínimo de 12 meses e taxa de inscrição de 120 €. Quem está em Incubação e Scaling Up tem o Immersion grátis enquanto o programa durar.",
+  "tier_a_cap": "Immersion, por mês + IVA",
+  "tier_a": "50 €",
+  "tier_b_cap": "Catalyst, por mês + IVA",
+  "tier_b": "100 €",
+  "tier_a_d": "Eventos para membros, workshops técnicos, Expert Circle, demo days, office hours com parceiros, benefícios e a newsletter do hub.",
+  "tier_b_d": "Tudo o que inclui o Immersion, mais cinco passes diários de coworking por mês e acesso ao espaço de eventos, caso a caso.",
+  "close_h": [
+   "Uma adesão,",
+   "seis portas"
+  ],
+  "close_p": "A adesão está aberta todo o ano, a partir de qualquer lugar.",
+  "close_cta": "Torne-se membro de um hub"
+ },
+ "startups": {
+  "title": "500 startups da Unicorn Factory Lisboa — diretório pesquisável",
+  "desc": "Pesquise 500 startups incubadas ou aceleradas pela Unicorn Factory Lisboa por setor, país e estado: 260 ativas, 240 alumni, 30 países.",
+  "h1": [
+   "500",
+   "empresas"
+  ],
+  "lead": "Todas as startups do diretório oficial, numa lista rápida. Pesquise por nome ou atividade, filtre por setor, país e estado e partilhe a ligação.",
+  "cta": "Começar a pesquisar",
+  "search": "Pesquisar",
+  "search_ph": "Nome, produto, setor…",
+  "industry": "Setor",
+  "country": "País",
+  "status": "Estado",
+  "any_industry": "Todos os setores",
+  "any_country": "Todos os países",
+  "any_status": "Ativas e alumni",
+  "active": "Ativa",
+  "alumni": "Alumni",
+  "reset": "Limpar filtros",
+  "more": "Mostrar mais 60",
+  "no_country": "País não indicado",
+  "website": "Website",
+  "sectors_h": "Maiores setores",
+  "countries_h": "De onde vêm",
+  "data_note": "Fonte: a API do diretório oficial, lida a 13 de dezembro de 2026. Unificámos etiquetas duplicadas (USA e United States, Retail Tech e RetailTech, Mobility Tech e MobilityTech, Media Tech e MediaTech). 78 registos não indicam país no site oficial.",
+  "empty": "Sem resultados. Experimente uma palavra mais ampla ou limpe um filtro."
+ },
+ "bands": {
+  "inc_crowd": [
+   "Fundadores em mesas compridas numa antiga nave fabril",
+   "As antigas naves da padaria, outra vez cheias: uma noite da comunidade no Hub Criativo do Beato."
+  ],
+  "inc_comercio": [
+   "Estátua equestre de D. José I na Praça do Comércio sob um céu tempestuoso",
+   "Praça do Comércio. A cidade é o laboratório: as startups incubadas fazem pilotos com os serviços da própria Lisboa."
+  ],
+  "about_comercio": [
+   "Estátua equestre de D. José I na Praça do Comércio sob um céu tempestuoso",
+   "Uma iniciativa da Câmara Municipal de Lisboa, gerida à beira-rio, a quatro quilómetros a este da Praça do Comércio."
+  ],
+  "edu_xabregas": [
+   "Mural do macaco gigante de Bordalo II, feito de sucata, numa parede em Xabregas",
+   "O macaco de sucata de Bordalo II em Xabregas, a pouca distância do bairro do Beato."
+  ],
+  "edu_comercio": [
+   "Estátua equestre de D. José I na Praça do Comércio sob um céu tempestuoso",
+   "Lisboa como sala de aula: os desafios vêm das empresas e da cidade, não dos manuais."
+  ],
+  "ev_night": [
+   "Um tubista de chapéu de palha num evento noturno no Hub Criativo do Beato",
+   "A maioria dos eventos é no Beato. Alguns acabam com uma fanfarra."
+  ],
+  "audit_desktop": [
+   "Captura de ecrã da página inicial oficial a 1440 por 810 píxeis: formas abstratas coloridas, um logótipo ao centro e um banner de cookies",
+   "A página inicial oficial a 1440 × 810, captada a 13 de dezembro de 2026: formas e um logótipo, sem título, sem ação e com um banner de consentimento."
+  ],
+  "audit_mobile": [
+   "Captura de ecrã do site oficial num telemóvel de 375 píxeis, com o banner de consentimento a tapar a parte inferior do ecrã",
+   "Num telemóvel de 375 px, o banner de consentimento tapa os 40% inferiores do ecrã. (Esta captura mostra também que '?m=1' na página inicial devolve um 404: o WordPress lê 'm' como data de arquivo.)"
+  ],
+  "audit_challenge": [
+   "Captura de ecrã de uma página 'Please wait while your request is being verified'",
+   "O que um navegador headless, muitos crawlers de IA e pré-visualizações de ligações recebem em vez da página inicial."
+  ]
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "programs": {
+  "title": "Programas e prazos — Unicorn Factory Lisboa",
+  "desc": "Todas as candidaturas abertas na Unicorn Factory Lisboa, com prazos em tempo real: Global ScalingUp, Mission Carbon 0, From Start to Table, turmas de incubação, adesão aos hubs e formação.",
+  "h1": [
+   "Todas as fases,",
+   "uma cidade"
+  ],
+  "lead": "Da primeira ideia à Series A. Filtre pela sua fase e cada linha mostra quanto tempo falta.",
+  "cta": "Ir para o quadro",
+  "board_h": "Em cartaz",
+  "active_h": [
+   "A fechar",
+   "em breve"
+  ],
+  "thematic_h": "Programas temáticos",
+  "thematic_p": "Programas setoriais criados com parceiros da indústria em torno de desafios reais, cada um com calendário e seleção próprios.",
+  "thematic_stats": [
+   [
+    "295",
+    "startups apoiadas"
+   ],
+   [
+    "+55 M€",
+    "captados"
+   ],
+   [
+    "555 mil €",
+    "em prémios"
+   ],
+   [
+    "24",
+    "parceiros corporativos"
+   ]
+  ],
+  "how_h": "Como funciona um programa temático",
+  "how": [
+   [
+    "Candidatura",
+    "Envie o deck e conte à equipa o que está a construir."
+   ],
+   [
+    "Seleção",
+    "A equipa e os parceiros da indústria escolhem as candidaturas mais fortes."
+   ],
+   [
+    "Construção",
+    "Trabalhe lado a lado com mentores corporativos e do setor no seu produto."
+   ],
+   [
+    "Pitch",
+    "Demo Day perante parceiros e investidores. As melhores equipas ganham prémios."
+   ]
+  ],
+  "past_h": [
+   "Edições",
+   "anteriores"
+  ],
+  "fstt_quote": "Dos nossos atuais investidores aos melhores mentores, conhecemo-los através do programa. Foi um ponto de viragem.",
+  "fstt_who": "Diogo Valente",
+  "fstt_role": "Fundador, SWEE · From Start to Table",
+  "close_h": [
+   "Perdeu uma?",
+   "Vem aí outra"
+  ],
+  "close_p": "As candidaturas repetem-se. A adesão aos hubs está aberta todos os dias do ano.",
+  "close_cta": "Ver os hubs",
+  "status_open": "Aberto",
+  "status_closed": "Fechado",
+  "status_progress": "Em curso",
+  "partners": "Parceiros",
+  "closes": "Fecha",
+  "format": "Formato",
+  "where": "Onde",
+  "more": "Página oficial",
+  "active_alt": {
+   "gsu": "Cobertura de aço da Gare do Oriente sobre a praça da estação",
+   "mc": "Um elétrico amarelo de Lisboa a passar por uma fachada antiga no Calvário",
+   "fstt": "Bancas de comida e mesas compridas sob o teto de ferro do Mercado da Ribeira"
+  }
+ },
+ "active": {
+  "gsu": [
+   "Global ScalingUp",
+   "Scaleup",
+   "Quatro ecossistemas na Europa, MENA, EUA e Brasil. Uma só turma. Seis meses para internacionalizar.",
+   "Hubs parceiros internacionais",
+   "Candidate-se na F6S",
+   "https://www.f6s.com/scalingupbyunicornfactorylisboa/apply",
+   "Go"
+  ],
+  "mc": [
+   "Mission Carbon 0",
+   "Temático",
+   "Para soluções comprovadas (TRL 6+) que reduzam emissões em mobilidade, resíduos e materiais, e reabilitação urbana. Sete desafios reais, um piloto em locais parceiros em Lisboa, impacto medido face a uma base de referência.",
+   "Via Verde, Grupo Terris e Ponto Urbano, com a Câmara Municipal de Lisboa",
+   "Candidate-se em mission-carbonzero.com",
+   "https://mission-carbonzero.com/",
+   "CO₂"
+  ],
+  "fstt": [
+   "From Start to Table",
+   "Temático",
+   "Aceleração para agritech, tecnologia para restauração e hotelaria, e novos produtos alimentares e bebidas. Valide e escale com líderes do setor, mentores, investidores e mercados internacionais.",
+   "Turismo de Portugal, Delta Cafés, Jerónimo Martins e AHRESP",
+   "Candidate-se em fromstart-to-table.com",
+   "https://www.fromstart-to-table.com/",
+   "Food"
+  ]
+ },
+ "thematic": {
+  "th_mc": "Climate tech · mobilidade · resíduos e materiais · reabilitação urbana",
+  "th_fstt": "FoodTech · hotelaria e restauração",
+  "th_hoi": "HealthTech · prevenção em oncologia, cardiologia e cuidados respiratórios",
+  "th_hosp": "Hotelaria · pilotos de TravelTech com grupos hoteleiros",
+  "th_lil": "Soft landing · três dias de workshops para fundadores internacionais",
+  "th_cf": "Mobilidade · construção · retalho, oito semanas com cidades parceiras europeias",
+  "th_lifa": "Inovação social · pilotos de GovTech com a Câmara Municipal",
+  "th_lxc": "Economia circular · impacto",
+  "th_dba": "ConstruTech · novos materiais",
+  "th_htc": "Descarbonizar a saúde",
+  "th_pay": "Pagamentos e mobilidade para viajantes",
+  "th_htc_n": "HealthTech · Clima",
+  "th_pay_n": "PayTech · Turismo"
+ }
+}

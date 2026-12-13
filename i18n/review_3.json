@@ -1,0 +1,188 @@
+{
+ "fixes": [
+  {
+   "path": "education.h1[0]",
+   "pt": "Comece",
+   "why": "Formulação mais natural em headline."
+  },
+  {
+   "path": "education.h1[1]",
+   "pt": "cedo",
+   "why": "Mantém o sentido e a headline curta."
+  },
+  {
+   "path": "education.cta",
+   "pt": "Encontre um programa por idade",
+   "why": "CTA mais natural em português."
+  },
+  {
+   "path": "education.progs[0][5]",
+   "pt": "aberto",
+   "why": "Estado não deve ficar em inglês."
+  },
+  {
+   "path": "education.progs[1][3]",
+   "pt": "junho–julho de 2027 · Lisboa, Porto, Caldas da Rainha e outras cidades",
+   "why": "\"E mais\" é um calque pouco natural."
+  },
+  {
+   "path": "education.progs[1][5]",
+   "pt": "aberto",
+   "why": "Estado não deve ficar em inglês."
+  },
+  {
+   "path": "education.progs[2][5]",
+   "pt": "aberto",
+   "why": "Estado não deve ficar em inglês."
+  },
+  {
+   "path": "education.progs[3][5]",
+   "pt": "encerrado",
+   "why": "Estado não deve ficar em inglês."
+  },
+  {
+   "path": "education.stats_h[0]",
+   "pt": "No último ano",
+   "why": "Formulação mais idiomática para \"Last year\"."
+  },
+  {
+   "path": "education.how_h",
+   "pt": "Aprender na prática",
+   "why": "\"Aprender fazendo\" é uma construção de influência brasileira."
+  },
+  {
+   "path": "education.close_p",
+   "pt": "Escolas e universidades podem ser parceiras nos programas e nas visitas.",
+   "why": "Preposição mais natural."
+  },
+  {
+   "path": "about.desc",
+   "pt": "A Unicorn Factory Lisboa é uma iniciativa da Câmara Municipal de Lisboa para fazer de Lisboa o lugar onde os fundadores começam, crescem e ganham dimensão global. História, missão, áreas de atuação e contactos.",
+   "why": "\"Chegam ao mundo\" é uma tradução literal pouco natural de \"go global\"."
+  },
+  {
+   "path": "about.h1[1]",
+   "pt": "ao mundo",
+   "why": "\"Ao global\" é pouco idiomático; mantém a headline curta."
+  },
+  {
+   "path": "about.lead",
+   "pt": "Uma iniciativa emblemática da Câmara Municipal de Lisboa, criada para fazer de Lisboa o lugar onde os fundadores começam, crescem e ganham dimensão global.",
+   "why": "Formulação natural para \"go global\"."
+  },
+  {
+   "path": "about.story_h[1]",
+   "pt": "de novo",
+   "why": "Mais idiomático no contexto de uma fábrica que volta a ganhar vida."
+  },
+  {
+   "path": "about.story[2][1]",
+   "pt": "O Estado cede à Câmara a ala sul por 50 anos. Startup Lisboa abre o Hub Criativo do Beato.",
+   "why": "Não é necessário artigo antes do nome da organização."
+  },
+  {
+   "path": "about.story[4][1]",
+   "pt": "Lisboa é designada Capital Europeia da Inovação e a Unicorn Factory abre portas no complexo.",
+   "why": "\"Designada\" é mais adequado neste contexto institucional."
+  },
+  {
+   "path": "about.story_src",
+   "pt": "Fonte: Beato Innovation District, \"Sobre\".",
+   "why": "Aspas devem seguir a convenção definida."
+  },
+  {
+   "path": "about.areas[3][1]",
+   "pt": "O Beato e os hubs setoriais em toda Lisboa.",
+   "why": "\"Por toda a Lisboa\" usa artigo indevido."
+  },
+  {
+   "path": "about.areas[5][1]",
+   "pt": "Apoio à instalação de equipas que chegam, hubs parceiros e summits para as que partem.",
+   "why": "Traduz \"soft landing\" de forma clara e natural."
+  },
+  {
+   "path": "about.contact_note",
+   "pt": "O formulário de contacto oficial apresenta atualmente este endereço como \"hello@unicronfactorylisboa.com\", com \"unicorn\" mal escrito. O correio enviado para lá não chega à equipa.",
+   "why": "Aspas devem ser consistentes."
+  },
+  {
+   "path": "about.routes[3][1]",
+   "pt": "Empresas, mentores, investidores, especialistas, meio académico e parceiros internacionais.",
+   "why": "\"Academia\" é um anglicismo pouco natural neste contexto."
+  },
+  {
+   "path": "audit.title",
+   "pt": "A auditoria: unicornfactorylisboa.com teve 43/100 — proposta de reformulação",
+   "why": "\"Reformulação\" é mais natural do que \"redesenho\" para um website."
+  },
+  {
+   "path": "audit.cta",
+   "pt": "Ver todas as conclusões",
+   "why": "\"Findings\" corresponde melhor a \"conclusões\" do que a \"problemas\"."
+  },
+  {
+   "path": "audit.pillar_names.6_content",
+   "pt": "Integridade dos conteúdos",
+   "why": "Formulação mais natural e precisa."
+  },
+  {
+   "path": "audit.content_h[0]",
+   "pt": "Ao reconstruir",
+   "why": "Headline mais natural e dentro do limite de caracteres."
+  },
+  {
+   "path": "audit.content_h[1]",
+   "pt": "encontrámos",
+   "why": "Completa corretamente a headline \"Found while rebuilding\"."
+  },
+  {
+   "path": "audit.content[0][0]",
+   "pt": "Crítico",
+   "why": "Concordância mais adequada para o nível de gravidade."
+  },
+  {
+   "path": "audit.content[0][1]",
+   "pt": "O formulário de contacto manda escrever para hello@unicronfactorylisboa.com. \"Unicorn\" está mal escrito, por isso esse e-mail nunca chega à equipa.",
+   "why": "Aspas consistentes e grafia recomendada em pt-PT."
+  },
+  {
+   "path": "audit.content[1][1]",
+   "pt": "Um marcador interno, \"Falta colocar partners nesta categoria.\", está publicado nas páginas inicial, de programas, de educação e sobre nós.",
+   "why": "Aspas devem seguir a convenção definida."
+  },
+  {
+   "path": "audit.content[2][1]",
+   "pt": "A incubação surge como \"Candidaturas abertas até 1 de dezembro de 2026\" na página de Programas Ativos, a 13 de dezembro.",
+   "why": "Aspas devem seguir a convenção definida."
+  },
+  {
+   "path": "audit.content[4][1]",
+   "pt": "As ligações \"Visitar site\" dos hubs trazem uma sessão fixa do Google Analytics (_gl, _ga), por isso todos os visitantes herdam o mesmo identificador de rastreio. A ligação do healthhub usa HTTP simples.",
+   "why": "Traduz o texto da ligação, uniformiza as aspas e corrige a capitalização de HTTP."
+  }
+ ],
+ "verdict": "A tradução é globalmente boa e clara, mas precisa de alguns ajustes de naturalidade, estados em inglês, aspas e construções demasiado literais.",
+ "usage": {
+  "prompt_tokens": 6010,
+  "completion_tokens": 2364,
+  "total_tokens": 8374,
+  "cost": 0.0433915,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 6007,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0433915,
+   "upstream_inference_prompt_cost": 0.0150235,
+   "upstream_inference_completions_cost": 0.028368
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1034,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ }
+}

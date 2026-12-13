@@ -1,0 +1,240 @@
+{
+ "incubation": {
+  "title": "Incubação a 90 € por mês, sem ficar com capital — Unicorn Factory Lisboa",
+  "desc": "Programa de incubação da Unicorn Factory Lisboa: 90 € + IVA por mês, 120 € de inscrição, 0% do capital, online a partir de qualquer lugar. Quatro ciclos por ano, critérios de seleção, simulador de custos.",
+  "h1": [
+   "90 € por mês.",
+   "0% do capital."
+  ],
+  "lead": "Um programa orientado para fundadores, que se adapta ao crescimento da startup, no centro do ecossistema de Lisboa. Participe online, de qualquer lugar. Sem empresa constituída.",
+  "cta": "Candidate-se no portal oficial",
+  "stage_h": "É a sua fase?",
+  "stage_p": "Escolha onde está. Dizemos-lhe sem rodeios se a incubação é a porta certa.",
+  "stages": {
+   "idea": [
+    "Ideia",
+    "Um problema que vale a pena resolver e que quer testar com clientes reais.",
+    "Cedo demais, e não há mal",
+    "Teste primeiro a ideia. A Startup Academia, parte do Future Innovators, é gratuita, ao seu ritmo, com mentoria e procura de cofundador.",
+    "Abrir a Startup Academia"
+   ],
+   "preseed": [
+    "Pre-seed",
+    "Um MVP, primeiros utilizadores ou a primeira ronda em preparação.",
+    "O ponto ideal",
+    "A maioria das startups incubadas está aqui. Foco: receita inicial, preparação para fundraising e desenvolvimento de fundadores.",
+    "Candidate-se à incubação"
+   ],
+   "seed": [
+    "Post-seed",
+    "Ronda fechada ou receita a entrar, e é preciso crescer equipa e métricas.",
+    "Sim, com foco em escala",
+    "Foco: equipa sénior, crescimento da receita e preparação para a Series A. Veja também o Global ScalingUp.",
+    "Candidate-se à incubação"
+   ],
+   "series": [
+    "Series A",
+    "A escalar a equipa e pronta para internacionalizar.",
+    "Siga para o Scaling Up",
+    "Nesta fase, o programa de scaleup é mais indicado: liderança, expansão internacional, matching com investidores e empresas.",
+    "Ver Global ScalingUp"
+   ]
+  },
+  "get_h": [
+   "O que",
+   "recebe"
+  ],
+  "cadence": [
+   [
+    "Primeiras 10 semanas",
+    "Onboarding",
+    "Sessões semanais com especialistas e um Demo Day remoto."
+   ],
+   [
+    "Uma vez por trimestre",
+    "Check-in",
+    "Chamada de 30 minutos sobre progresso e bloqueios."
+   ],
+   [
+    "Todo o ano",
+    "Rede",
+    "Eventos, formação e coaching individual."
+   ]
+  ],
+  "gets": [
+   [
+    "Mentoria",
+    "Com fundadores experientes e especialistas do setor: 200 mentores à escolha."
+   ],
+   [
+    "Fundraising",
+    "Estratégia e apresentações a 150 investidores."
+   ],
+   [
+    "Corporate matching",
+    "Defina pilotos e conheça 20 parceiros corporativos."
+   ],
+   [
+    "Desenvolvimento de fundadores",
+    "Workshops e sessões práticas."
+   ],
+   [
+    "Vantagens",
+    "Apoio jurídico, cloud e contabilidade."
+   ],
+   [
+    "Global",
+    "Redes internacionais e hubs parceiros."
+   ],
+   [
+    "Comunidade",
+    "Entreajuda de 250 startups ativas."
+   ],
+   [
+    "Espaço",
+    "Coworking e escritórios em Lisboa, se quiser."
+   ]
+  ],
+  "cost_h": "Calcule o custo mensal",
+  "cost_p": "Preços reais da página oficial. Ative o IVA para ver o que sai da conta.",
+  "ws": "Espaço de trabalho",
+  "ws_none": "Sem espaço",
+  "ws_none_d": "Online, ou o seu próprio espaço",
+  "ws_desk": "Lugar em coworking",
+  "ws_desk_d": "Secretária flexível no centro",
+  "ws_office": "Escritório privado",
+  "ws_office_d": "Uma sala só para a equipa",
+  "seats": "Lugares",
+  "seat_less": "Menos um lugar",
+  "seat_more": "Mais um lugar",
+  "vat": "Mostrar com IVA a 23%",
+  "per_month": "por mês",
+  "membership": "Mensalidade",
+  "workspace": "Espaço de trabalho",
+  "enrolment": "Inscrição, uma só vez",
+  "first_year": "Primeiros 12 meses",
+  "batches_h": [
+   "Quatro ciclos",
+   "por ano"
+  ],
+  "batch_next": "Próxima candidatura",
+  "batches": [
+   [
+    "Inverno",
+    "Candidatura até novembro",
+    "Arranque por volta de janeiro",
+    11
+   ],
+   [
+    "Primavera",
+    "Candidatura até fevereiro",
+    "Arranque por volta de abril",
+    2
+   ],
+   [
+    "Verão",
+    "Candidatura até maio",
+    "Arranque por volta de julho",
+    5
+   ],
+   [
+    "Outono",
+    "Candidatura até agosto",
+    "Arranque por volta de outubro",
+    8
+   ]
+  ],
+  "criteria_h": "O que o júri procura",
+  "criteria": [
+   [
+    "Problema e solução",
+    "Um problema real e bem definido, e uma abordagem diferenciadora."
+   ],
+   [
+    "Equipa",
+    "Fundadores a construir o negócio, com tempo, competências e empenho para executar."
+   ],
+   [
+    "Tração inicial",
+    "Prova de que os clientes se importam: pilotos, utilizadores ativos ou primeira receita."
+   ],
+   [
+    "Mercado",
+    "Grande ou em rápido crescimento, com espaço para internacionalizar."
+   ],
+   [
+    "Modelo",
+    "Assente em tecnologia e escalável."
+   ]
+  ],
+  "criteria_note": "Sem restrições de sede, nacionalidade ou setor.",
+  "steps_h": "Da candidatura ao contrato",
+  "steps": [
+   [
+    "Triagem",
+    "Depois do prazo, a equipa analisa todas as candidaturas quanto a adequação e maturidade."
+   ],
+   [
+    "Dia do júri",
+    "Os fundadores pré-selecionados fazem um pitch de três minutos, seguido de perguntas da equipa e dos parceiros."
+   ],
+   [
+    "Contrato",
+    "120 € uma só vez, depois 90 € + IVA por mês, durante pelo menos 12 meses."
+   ]
+  ],
+  "prep_h": "Leve isto",
+  "prep": [
+   "Pitch deck em PDF",
+   "Equipa fundadora e funções",
+   "As métricas-chave da sua fase"
+  ],
+  "tips_h": "Torne-a forte",
+  "tips": [
+   "Seja específico sobre a tração. Números valem mais do que adjetivos.",
+   "Diga porquê agora e porquê esta equipa.",
+   "Diga o que espera do programa."
+  ],
+  "quotes": [
+   [
+    "Quando comecei a Lampsy, não tínhamos equipa, dinheiro nem tração. Pouco mais de um ano depois, ganhávamos concursos internacionais.",
+    "Vicente Garção",
+    "Cofundador e CEO, Lampsy Health"
+   ],
+   [
+    "O apoio e as oportunidades valeram muito mais do que investimos na incubação.",
+    "Rodolfo José Santos",
+    "Cofundador, VeriCasa"
+   ]
+  ],
+  "faq_h": "Respostas diretas",
+  "faq": [
+   [
+    "Ficam com capital?",
+    "Não. A incubação é uma adesão paga: 90 € + IVA por mês e 120 € de inscrição."
+   ],
+   [
+    "Preciso de viver em Lisboa?",
+    "Não. Pode participar totalmente online, a partir de qualquer lugar. Coworking e escritórios são opcionais."
+   ],
+   [
+    "Preciso de ter empresa constituída?",
+    "Não. Pode candidatar-se antes de constituir."
+   ],
+   [
+    "Qual é o compromisso?",
+    "Doze meses, no mínimo."
+   ],
+   [
+    "Quando me posso candidatar?",
+    "Quatro ciclos por ano. O de inverno fecha em novembro, o de primavera em fevereiro, o de verão em maio e o de outono em agosto."
+   ]
+  ],
+  "close_h": [
+   "Traga o deck.",
+   "Nós, a cidade."
+  ],
+  "close_p": "As candidaturas são analisadas depois de cada ciclo fechar. As equipas pré-selecionadas fazem pitch no Dia do Júri.",
+  "close_cta": "Candidate-se no portal oficial"
+ }
+}

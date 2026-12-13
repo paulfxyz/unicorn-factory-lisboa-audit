@@ -1,5 +1,5 @@
 Contact: mailto:hello@paulfleury.com
+Expires: 2027-12-31T23:59:59.000Z
 Preferred-Languages: en, pt, fr
 Canonical: https://factory.paulfleury.com/.well-known/security.txt
-Expires: 2027-12-31T23:59:59.000Z
-Policy: https://github.com/paulfxyz/unicorn-factory-lisboa-redesign
+Policy: https://github.com/paulfxyz/unicorn-factory-lisboa-redesign/security

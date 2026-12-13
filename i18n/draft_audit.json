@@ -1,0 +1,107 @@
+{
+ "audit": {
+  "title": "A auditoria: unicornfactorylisboa.com teve 43/100 — proposta de redesenho",
+  "desc": "Auditoria rigorosa de cinco pilares ao unicornfactorylisboa.com (design, compatibilidade, acessibilidade, segurança, SEO/GEO), validada por quatro modelos de ponta, com cada problema e cada correção.",
+  "h1": [
+   "43 em",
+   "100 pontos"
+  ],
+  "lead": "Auditoria rigorosa ao unicornfactorylisboa.com em cinco pilares, validada por quatro modelos de ponta, mais os erros de conteúdo que encontrámos ao reconstruí-lo.",
+  "cta": "Ver todos os problemas",
+  "score_cap": "Pontuação de consenso, quatro modelos",
+  "pillars_h": "Cinco pilares",
+  "pillar_names": {
+   "1_design_branding": "Design e marca",
+   "2_compatibility": "Compatibilidade e velocidade",
+   "3_accessibility": "Acessibilidade",
+   "4_security_passive": "Segurança (passiva)",
+   "5_seo_geo": "SEO e pesquisa por IA",
+   "6_content": "Integridade do conteúdo"
+  },
+  "models_h": "Quatro modelos, um veredicto",
+  "models_p": "Enviámos as nossas provas a quatro modelos de ponta através do OpenRouter. Cada um voltou a pontuar de forma independente.",
+  "content_h": [
+   "Descoberto",
+   "ao refazer"
+  ],
+  "content_p": "Ao copiar o conteúdo real para esta proposta, surgiram erros que qualquer visitante pode ver hoje.",
+  "content": [
+   [
+    "Crítica",
+    "O formulário de contacto manda escrever para hello@unicronfactorylisboa.com. 'Unicorn' está mal escrito, por isso esse email nunca chega à equipa."
+   ],
+   [
+    "Alta",
+    "Um marcador interno, 'Falta colocar partners nesta categoria.', está publicado nas páginas inicial, de programas, de educação e sobre nós."
+   ],
+   [
+    "Alta",
+    "A incubação surge como 'Candidaturas abertas até 1 de dezembro de 2026' na página de Programas Ativos, a 13 de dezembro."
+   ],
+   [
+    "Alta",
+    "A Mission Carbon 0 fecha a 15 de dezembro na página inicial e a 6 de dezembro na página temática."
+   ],
+   [
+    "Média",
+    "As ligações 'Visit website' dos hubs trazem uma sessão do Google Analytics fixa (_gl, _ga), por isso todos os visitantes herdam o mesmo ID de rastreio. A ligação do healthhub usa http simples."
+   ],
+   [
+    "Média",
+    "Em 78 das 500 entradas do diretório aparecem setores no campo do país; 'USA' e 'United States' são contados em separado, tal como 'Retail Tech' e 'RetailTech'."
+   ],
+   [
+    "Média",
+    "A segunda edição do LX Circular é anunciada como 'LX Circular I Demo Day'."
+   ],
+   [
+    "Baixa",
+    "O cartão da Summer School de 2027 ainda indica '… and more 2026'. A secção 'Our Awards' mostra um título vazio."
+   ]
+  ],
+  "findings_h": "Cada problema",
+  "f_id": "ID",
+  "f_pillar": "Pilar",
+  "f_finding": "Problema",
+  "f_fix": "Como esta proposta o resolve",
+  "fixes_h": [
+   "O que muda",
+   "nesta proposta"
+  ],
+  "fixes": [
+   [
+    "Um site, duas línguas",
+    "Nove páginas em inglês, com espelho completo em português europeu em /pt/, pares hreflang e o atributo lang correto em cada página."
+   ],
+   [
+    "URLs legíveis e funcionais",
+    "Caminhos limpos, como /incubation/ e /pt/incubacao/. Sem ligações ?page_id nem erros 404 no menu."
+   ],
+   [
+    "Acessível de origem",
+    "Landmarks, ligação para saltar ao conteúdo, controlos com etiqueta, foco visível, texto preto em todas as cores da marca (AA ou melhor) e um painel de definições para tema, tamanho do texto, movimento e contraste."
+   ],
+   [
+    "Blindado",
+    "Content Security Policy rigorosa, sem scripts nem fontes de terceiros, além de cabeçalhos HSTS, frame, referrer e permissions e um security.txt."
+   ],
+   [
+    "Legível por máquinas",
+    "JSON-LD para organização, eventos, FAQ e breadcrumbs, sitemap completo, um llms.txt e nenhum desafio anti-bot."
+   ],
+   [
+    "Leve",
+    "Fontes alojadas no próprio site, sem framework, sem rastreio. Os pesos medidos estão no GitHub."
+   ]
+  ],
+  "method_h": "Como auditámos",
+  "method": "Apenas inspeção passiva e não intrusiva: um browser Chromium real em desktop (1694×766) e telemóvel (375×812), Cloudflare DNS sobre HTTPS, cabeçalhos HTTP públicos e análise do DOM, e registos públicos de violações de dados. Sem login, sem scans, sem exploração de falhas. Quatro modelos voltaram a pontuar as provas através do OpenRouter: Gemini 4 Neon 42, Claude Opus 4.8 45, GPT-5.4 41 e Grok 4.7 45.",
+  "no_breach": "Não foi encontrado nenhum registo público de violação de dados do unicornfactorylisboa.com em dezembro de 2026.",
+  "close_h": [
+   "Corrija,",
+   "depois lance"
+  ],
+  "close_p": "Cada problema, as provas e o código-fonte são públicos.",
+  "close_cta": "Abrir o repositório"
+ }
+}

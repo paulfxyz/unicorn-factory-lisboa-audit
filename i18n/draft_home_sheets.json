@@ -1,0 +1,124 @@
+{
+ "home": {
+  "title": "Unicorn Factory Lisboa — É só um mito até acontecer",
+  "desc": "A plataforma de startups da Câmara Municipal de Lisboa: incubação desde 90 € por mês sem ficar com capital, um programa global de scaleup, seis hubs setoriais e 500 startups. Proposta de redesign.",
+  "h1_hidden": "Unicorn Factory Lisboa:",
+  "h1": [
+   "É apenas",
+   "um mito"
+  ],
+  "sub": "A Unicorn Factory Lisboa é a plataforma de startups da Câmara Municipal de Lisboa: incubação desde 90 € por mês, um programa global de scaleup e seis hubs setoriais. Sem ficar com capital.",
+  "sub_link": "Veja o que está aberto",
+  "t_slogan": [
+   "A fábrica",
+   "ainda produz"
+  ],
+  "t_word": "1897",
+  "t_word_cap": "Construída para cozer para o exército",
+  "t_photo_alt": "Multidão em mesas compridas dentro de um pavilhão de fábrica reconvertido no Hub Criativo do Beato",
+  "t_text": "A sede fica no Beato, na ala sul da Manutenção Militar, o complexo que cozeu pão, massa e bolacha para o exército português de 1897 até o último forno se apagar, em 2011. A Câmara Municipal de Lisboa assumiu-o em 2016 e encheu-o de fundadores. Hoje, a Unicorn Factory Lisboa tem incubação para equipas em fase inicial, um programa de scaleup para empresas que cruzam fronteiras, programas temáticos criados com a indústria e seis hubs setoriais, do Rossio a Alvalade. Desde 2012, apoiou mais de 1000 startups, que levantaram mais de 1 mil milhões € e criaram 6000 postos de trabalho. Não fica com capital, e a adesão faz-se online, antes mesmo de registar uma empresa.",
+  "board_h": "Abertas agora",
+  "board_fit": "Mostrar o que serve",
+  "fit": {
+   "all": "Tudo",
+   "idea": "Só uma ideia",
+   "preseed": "Pre-seed",
+   "seed": "Ronda levantada",
+   "scale": "Series A ou mais",
+   "corp": "Empresa ou investidor",
+   "young": "Estudante ou escola"
+  },
+  "board_more": "Todos os programas e prazos",
+  "sheets_h": [
+   "Quatro formas",
+   "de entrar"
+  ],
+  "cmp_h": "O acordo todo, em dois números",
+  "cmp_p": "A incubação custa 90 € por mês mais IVA, com 120 € de inscrição e um mínimo de 12 meses. A adesão é online, de qualquer lugar, e não é preciso ter empresa registada. Um lugar em coworking acrescenta 100 €; um gabinete privado começa nos 260 €.",
+  "cmp_a_cap": "Capital que retemos",
+  "cmp_a": "0%",
+  "cmp_b_cap": "Por mês, mais IVA",
+  "cmp_b": "90 €",
+  "cmp_cta": "Calcule o seu custo mensal",
+  "stats_h": [
+   "Desde 2012,",
+   "até hoje"
+  ],
+  "stats": [
+   [
+    "+1 mil milhões €",
+    "levantados por startups apoiadas pela plataforma"
+   ],
+   [
+    "+1000",
+    "startups apoiadas"
+   ],
+   [
+    "+6000",
+    "postos de trabalho criados, com +40 nacionalidades"
+   ]
+  ],
+  "made_h": [
+   "Feito na",
+   "fábrica"
+  ],
+  "made_p": "Algumas das 260 empresas que estão agora no programa. O diretório tem as 500, com pesquisa por setor, país e estado.",
+  "made_cta": "Ver as 500",
+  "verbs": [
+   [
+    "Arrancar",
+    "A incubação entra no pre-seed: dez semanas de onboarding, 200 mentores e quatro admissões por ano.",
+    "Incubação"
+   ],
+   [
+    "Crescer",
+    "O Global ScalingUp junta uma turma em quatro ecossistemas, Europa, MENA, EUA e Brasil, durante seis meses.",
+    "Programas"
+   ],
+   [
+    "Ir global",
+    "Lisboa é a ponte nos dois sentidos: soft landing para equipas que chegam, hubs parceiros e cimeiras para as que partem.",
+    "Sobre"
+   ]
+  ],
+  "quote": "A certa altura, 33% dos nossos leads vieram da UFL.",
+  "quote_who": "Gonçalo Gil",
+  "quote_role": "CEO e cofundador, ROOTKey",
+  "close_h": [
+   "Até se",
+   "tornar real"
+  ],
+  "close_p": "Quatro admissões de incubação por ano, candidaturas setoriais ao longo do ano e seis hubs que aceitam membros em qualquer dia.",
+  "close_cta": "Encontre o seu programa"
+ },
+ "sheets": {
+  "sh_inc": [
+   "Incubação",
+   "Do pre-seed ao seed",
+   "Uma adesão paga, não um acordo de capital: mentores, investidores, pilotos com empresas e uma comunidade de 250 startups ativas, desde 90 € por mês.",
+   "Ver incubação",
+   "Multidão à noite e um tubista dentro do Hub Criativo do Beato"
+  ],
+  "sh_gsu": [
+   "Global ScalingUp",
+   "Series A ou mais",
+   "Uma turma, quatro ecossistemas, seis meses: Europa, MENA, EUA e Brasil. Esta candidatura fecha a 13 de dezembro.",
+   "Ver todos os programas",
+   "A Ponte 25 de Abril sobre o Tejo, vista de cima"
+  ],
+  "sh_hubs": [
+   "Seis hubs setoriais",
+   "IA, saúde, ambiente, engenharia, jogos",
+   "Quem entra num hub tem acesso às iniciativas dos seis, do Rossio a Alvalade. Desde 50 € por mês.",
+   "Ver os hubs",
+   "Praça do Rossio com o Teatro Nacional e uma fonte de bronze"
+  ],
+  "sh_edu": [
+   "Educação",
+   "A partir dos 8 anos",
+   "My First Startup para crianças, escola de verão para adolescentes, Future Innovators para estudantes e um programa para professores.",
+   "Ver educação",
+   "Telhados de Alfama a descer até ao Tejo"
+  ]
+ }
+}
