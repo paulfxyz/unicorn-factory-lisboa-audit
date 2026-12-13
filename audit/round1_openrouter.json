@@ -1,0 +1,198 @@
+[
+  {
+    "model": "anthropic/claude-opus-4.8",
+    "ok": true,
+    "usage": {
+      "prompt_tokens": 3103,
+      "completion_tokens": 2068,
+      "total_tokens": 5171,
+      "cost": 0.067215,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.067215,
+        "upstream_inference_prompt_cost": 0.015515,
+        "upstream_inference_completions_cost": 0.0517
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "result": {
+      "model_verdict_summary": "This is a credible, evidence-dense passive audit with largely defensible findings; the technical, accessibility, and security evidence is specific and verifiable. The site is a high-visibility public-sector-adjacent property (Lisbon's startup ecosystem) shipping legacy WordPress cruft, broken navigation, severe WCAG failures, and zero structured data, which collectively justify the low scores. A few findings conflate origin-vs-edge behavior and over-penalize minor issues, but the overall diagnosis is sound and the redesign case is strong.",
+      "calibrated_scores": {
+        "design_branding": 54,
+        "compatibility": 50,
+        "accessibility": 41,
+        "security": 40,
+        "seo_geo": 40,
+        "overall": 45
+      },
+      "confirmed_critical_findings": [
+        "Two primary navigation links return HTTP 404 (?page_id=438, ?page_id=442) \u2014 broken core nav is both a UX and crawl-equity failure.",
+        "Severe WCAG 2.1 AA contrast failures across brand colors (1.50:1 mint-on-white, 1.84:1 gray dates) plus missing labels/landmarks make the site largely unusable for assistive tech.",
+        "Zero HTTP security headers on the WordPress/LiteSpeed origin (no HSTS, CSP, X-Content-Type-Options, X-Frame-Options), leaving the site exposed to clickjacking, MIME-sniffing, and downgrade risks.",
+        "WordPress author enumeration open at /wp-json/wp/v2/users exposing staff usernames/slugs \u2014 direct credential-stuffing and spear-phishing attack surface.",
+        "SiteGround/OpenResty JS challenge returning 200 interstitials to non-JS fetchers (even robots.txt/sitemap.xml) silently blocks AI crawlers, link previewers, and SEO tooling."
+      ],
+      "nuances_or_pushback": [
+        "The 1.25 MB raw HTML on /startups/ and 28 zero-width images likely reflect lazy-load/carousel markup and pre-hydration DOM state, not necessarily rendered payload \u2014 verify against transferred (compressed) bytes and post-scroll rendered state before scoring as catastrophic.",
+        "DMARC p=none with ~all SPF is a weak-but-common baseline, not an active exploit; frame it as hardening (move to p=quarantine/reject + rua) rather than a top-tier breach risk, and confirm whether a DKIM record exists before asserting full spoofability.",
+        "The 'security headers only on the interstitial' claim needs tighter verification \u2014 headers may differ by path/response-type; confirm the homepage HTML 200 response directly rather than inferring origin behavior from the challenge page, and note missing CSP is partially mitigated by the WAF/challenge layer.",
+        "Design score of 52 arguably over-credits structure given no H1 and no above-fold value proposition, but the strong brand palette and typography system are real assets worth preserving \u2014 the problem is execution discipline, not brand equity."
+      ],
+      "missed_or_elevated_risks": [
+        "Exposed Duplicator backup plugin namespace (duplicator/v1) is a notable risk \u2014 publicly accessible Duplicator installer/package artifacts have historically leaked DB credentials; actively probe for /backups, installer.php, and leftover package files.",
+        "WordPress + WPBakery + many plugins with an open REST API means version/CVE exposure should be enumerated \u2014 generator and plugin namespace disclosure enables targeted exploit matching against known WPBakery/Duplicator/RankMath CVEs.",
+        "The subdomain/hub ecosystem fragmentation (6 hubs, Luma events, PDF 'Why Lisbon?') is both a security surface (inconsistent TLS/headers per host) and a brand/SEO dilution risk that the audit notes but underweights strategically.",
+        "No cookie-consent/GDPR legal-compliance assessment \u2014 an EU public-facing Lisbon ecosystem site must document consent flow, tracker inventory, and DPA/privacy-policy adequacy; the banner covering 45% of mobile is a symptom, not the full compliance review."
+      ],
+      "redesign_must_haves": [
+        "Semantic multi-page architecture with one H1 per page, proper landmark roles (nav/main/header/footer), skip-to-content link, clean canonical URLs (no ?page_id=), and a single consolidated information architecture replacing fragmented subdomains/PDFs with indexable HTML.",
+        "Accessible design system enforcing WCAG 2.1 AA: tokenized color pairs that pass contrast (darken mint/gray, adjust pink CTA ratios), explicit body font-family, labeled form inputs, named links/buttons, and automated axe/Lighthouse CI gates on every build.",
+        "Hardened delivery: full security header set (HSTS preload, strict CSP, X-Content-Type-Options, X-Frame-Options/frame-ancestors, Referrer-Policy, Permissions-Policy), disabled REST user enumeration and xmlrpc, removed Duplicator artifacts, SRI on third-party scripts, rel='noopener' on target=_blank, and DNS CAA + IPv6 AAAA.",
+        "Structured data and GEO readiness: JSON-LD for Organization, WebSite, Event, and EducationalOrganization; valid /llms.txt and /robots.txt/sitemaps served as true 200s to non-JS crawlers (reconfigure the JS challenge to allow legitimate bots); correct hreflang + working /pt/ localization with matching og:locale.",
+        "Performance and localization budget: target TTFB <200ms and LCP <2.5s via static/edge rendering, compressed+optimized responsive images with PNG/JPG og fallbacks, removal of IE8/IE9 polyfills and the fix of the X-UA-Compatible typo, and lean JS/CSS bundling to replace the WPBakery stack."
+      ]
+    }
+  },
+  {
+    "model": "openai/gpt-5.4",
+    "ok": true,
+    "usage": {
+      "prompt_tokens": 1913,
+      "completion_tokens": 1129,
+      "total_tokens": 3042,
+      "cost": 0.0217175,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0217175,
+        "upstream_inference_prompt_cost": 0.0047825,
+        "upstream_inference_completions_cost": 0.016935
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "result": {
+      "model_verdict_summary": "The audit identifies several material issues and is directionally credible, especially around accessibility defects, weak security posture at origin, broken IA/localization, and crawler-hostile delivery. However, a few claims are overstated or need tighter evidentiary framing because passive inspection alone cannot always distinguish true failures from anti-bot variance, lazy-loaded UI states, or CDN/origin header separation.",
+      "calibrated_scores": {
+        "design_branding": 50,
+        "compatibility": 45,
+        "accessibility": 36,
+        "security": 41,
+        "seo_geo": 34,
+        "overall": 41
+      },
+      "confirmed_critical_findings": [
+        "Homepage above the fold lacks a clear value proposition and visible semantic H1, creating immediate messaging failure and weak information scent for users and crawlers.",
+        "Accessibility posture appears materially non-compliant: missing navigation landmarking/skip link, empty headings, empty interactive controls, unlabeled form inputs, and multiple AA contrast failures.",
+        "Two primary navigation destinations reportedly return 404, which is a severe trust, UX, crawl, and governance defect if confirmed across normal user sessions.",
+        "Localization implementation is broken or highly misleading: English html lang, Portuguese og locale, no hreflang strategy, and /pt/ redirecting to English materially undermines international UX and search targeting.",
+        "Security hardening is weak at the application origin: absent core security headers, exposed WordPress REST surfaces including user enumeration, XML-RPC advertisement, and low-maturity email authentication policy.",
+        "Bot-challenge behavior on robots.txt, sitemap.xml, and other machine endpoints is a major discoverability risk for search engines, AI retrieval systems, preview bots, and external automation."
+      ],
+      "nuances_or_pushback": [
+        "The claim of 'zero HTTP security headers' needs tighter wording because the observed behavior may reflect origin-versus-edge inconsistency, challenge-path variance, or selective header injection by CDN/WAF. The final report should distinguish browser path, bot path, and origin path explicitly.",
+        "The image failure statistic based on naturalWidth===0 after scroll may overstate user-visible breakage; some assets may be deferred in hidden sliders, swapped responsively, or intentionally not instantiated until interaction. Keep it as a performance or implementation smell unless visually confirmed as broken content.",
+        "No IPv6 and no CAA are not strong standalone risk indicators for most organizations. They are worthwhile maturity improvements, but they should not be weighted near issues like broken navigation, missing HSTS/CSP, or public user enumeration.",
+        "Absence of /llms.txt should not be framed as a critical SEO defect. It is optional and still non-standard in many environments; the real issue is machine-endpoint blocking and weak crawl accessibility, not the missing file itself."
+      ],
+      "missed_or_elevated_risks": [
+        "Validate canonicalization discipline across www/non-www, trailing slash, parameterized URLs, PDF assets, and subdomains. Given the fragmented ecosystem, duplicate-content and authority dilution risk is likely higher than currently emphasized.",
+        "Check indexability and renderability of core money pages with JS disabled and with bot-like fetch characteristics. The current anti-bot/interstitial setup may be suppressing not just AI agents but ordinary SEO diagnostics, social unfurlers, and some search retrieval paths.",
+        "Audit cookie consent and third-party tags against GDPR/ePrivacy requirements, especially if analytics or marketing tags load before consent. The banner size issue is noted, but regulatory sequencing and consent logging risk may be more important.",
+        "Assess media and font delivery strategy: font loading, CLS sources, image dimension declarations, next-gen fallbacks, and cache headers. The reported HTML bloat suggests broader front-end inefficiency that could materially hurt Core Web Vitals.",
+        "Review governance risk from fragmented subdomains and external platforms (Luma, PDF resources, program hubs): inconsistent analytics, broken attribution, inaccessible flows, and inability to maintain unified schema, navigation, and consent controls."
+      ],
+      "redesign_must_haves": [
+        "Create a true multi-page information architecture with dedicated HTML landing pages for core audiences and programs, a clear homepage H1/value proposition above the fold, persistent primary CTAs, and removal of raw WordPress query URLs from navigation.",
+        "Build to WCAG 2.2 AA by default: semantic landmarks, one logical H1, correct heading hierarchy, skip link, labeled forms, accessible menus/dialogs/carousels, language tagging for multilingual content, and tested contrast-safe design tokens.",
+        "Implement a modern secure delivery baseline: HSTS, CSP with nonce/hash strategy, X-Content-Type-Options, Referrer-Policy, frame-ancestors or X-Frame-Options, hardened Permissions-Policy, stricter DMARC/SPF/DKIM, REST surface review, and XML-RPC disablement if unnecessary.",
+        "Ship an SEO/GEO-ready technical foundation: crawlable robots.txt and sitemap.xml without challenge pages, canonical/hreflang strategy, Organization/WebSite/Event/EducationalOrganization schema, stable metadata/OG assets, and indexable HTML replacements for raw PDFs where strategic.",
+        "Unify the ecosystem under a governed design system and platform model: shared navigation, analytics, consent, schema, accessibility components, and content governance across subdomains and external program surfaces, with performance budgets and Core Web Vitals acceptance criteria."
+      ]
+    }
+  },
+  {
+    "model": "x-ai/grok-4.7",
+    "ok": true,
+    "usage": {
+      "prompt_tokens": 3230,
+      "completion_tokens": 6505,
+      "total_tokens": 9735,
+      "cost": 0.043762,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 1152,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.043762,
+        "upstream_inference_prompt_cost": 0.004732,
+        "upstream_inference_completions_cost": 0.03903
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5294,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "result": {
+      "model_verdict_summary": "The passive evidence supports a real quality failure: broken primary-nav journeys, multiple WCAG 2.2 AA defects, a weak email-auth posture, and origin responses without baseline security headers. The security score of 34 and the catastrophic crawler-block claim overreach what was actually shown; hygiene gaps were weighted like incidents. Prioritize broken IA, accessible names/contrast, header and DMARC hardening, and crawler-UA verification before treating IPv6, IE shims, security.txt, or llms.txt as redesign drivers.",
+      "calibrated_scores": {
+        "design_branding": 49,
+        "compatibility": 46,
+        "accessibility": 37,
+        "security": 51,
+        "seo_geo": 42,
+        "overall": 45
+      },
+      "confirmed_critical_findings": [
+        "Primary navigation publishes two HTTP 404s (?page_id=438 Scaling Up and ?page_id=442 Soft Landing Program), which breaks journeys, wastes crawl budget, and signals an unmanaged WordPress IA.",
+        "Accessibility evidence is concrete and score-justifying: no nav landmark or skip link, empty headings, empty links/buttons, unlabeled inputs, and several text pairs far below 4.5:1, especially mint and gray on white.",
+        "Verified origin responses omit HSTS, CSP, X-Content-Type-Options, framing protection, Referrer-Policy, and Permissions-Policy; headers only on the bot interstitial do not protect the WordPress document.",
+        "DMARC p=none with no rua, plus SPF ~all, does not enforce anti-spoofing for this domain.",
+        "Public /wp-json/wp/v2/users (HTTP 200) and plugin namespace disclosure, including duplicator/v1, advertise usernames and a historically sensitive backup plugin.",
+        "No homepage JSON-LD despite Rank Math, html lang=en versus og:locale=pt_PT, no hreflang, and /pt/ collapsing to English leave entity, locale, and indexation signals contradictory."
+      ],
+      "nuances_or_pushback": [
+        "Security at 34/100 treats missing hardening headers as if the site were compromised. No public breach, no weak-TLS or mixed-content evidence, and a WAF/JS challenge in front argue for a hardening gap nearer the low 50s, not an incident score.",
+        "rel=noopener on target=_blank is largely obsolete in current browsers (implicit noopener). Same-origin SRI on cache-busted first-party bundles is low value; reserve that finding for third-party script URLs.",
+        "naturalWidth===0 on 28 images after scroll is not proof of failure. Hidden carousel slides, lazy-load that never intersects, and zero-size wrappers produce the same signal; confirm with network status codes.",
+        "No IPv6, IE8 shims, missing CAA, missing security.txt, and missing llms.txt are hygiene, not primary defects. A curl-like client receiving HTTP 200 challenge HTML for robots.txt does not prove Googlebot, Bingbot, or major AI crawlers are blocked. #FFF on #2E71FF at 4.27:1 is a marginal normal-text fail, not severe if that copy is large text."
+      ],
+      "missed_or_elevated_risks": [
+        "Passively check known Duplicator artifact paths (installer.php, dup-installer, public backup archives) and whether xmlrpc.php is actually enabled or only linked from head.",
+        "Review Set-Cookie flags (Secure, HttpOnly, SameSite) and whether analytics or marketing tags fire before consent; the mobile banner also needs a focus-order and contrast check, not only a viewport-coverage note.",
+        "Re-fetch robots.txt, sitemap.xml, and key landings with Googlebot, Bingbot, and major AI crawler user-agents, and record whether the challenge is HTTP 200 HTML versus 403/503. Confirm canonicals and whether startup and event URLs are orphaned.",
+        "Add field CWV (CrUX) and name the LCP element. The Times New Roman fallback is a font-loading failure with brand, LCP, and CLS impact, not only a CSS omission.",
+        "Inspect JOIN/apply and newsletter flows for admin-ajax exposure, open redirects, PII in query strings, and whether more than public author slugs is enumerable."
+      ],
+      "redesign_must_haves": [
+        "Above-the-fold system on desktop and mobile: one visible H1, a concrete value proposition, and a primary CTA; self-hosted webfont with a metric-matched fallback; color tokens proven at 4.5:1 for text and 3:1 for large text and UI.",
+        "Stable IA: retire raw ?page_id= URLs, fix or remove the 404 programs, give each program an indexable HTML page (Why Lisbon must not be a raw PDF), and use one nav pattern across hubs. Cookie UI must not cover roughly half of a 375px viewport.",
+        "WCAG 2.2 AA baseline: skip link, nav and main landmarks, no empty headings or controls, a programmatic label on every input, lang on Portuguese fragments, visible focus, and a coherent heading outline.",
+        "Origin security baseline, not only the WAF interstitial: HSTS, CSP including frame-ancestors, nosniff, Referrer-Policy, and Permissions-Policy; DMARC at least quarantine with rua; disable xmlrpc; restrict REST user enumeration; remove Duplicator from production.",
+        "SEO/GEO foundation: Organization, WebSite, and Event or EducationalOrganization JSON-LD; consistent lang, og:locale, and hreflang; dedicated startup and event sitemaps; a WAF exception so robots.txt and sitemaps are static 200s for verified crawlers; a performance budget that eliminates WPBakery-scale HTML."
+      ]
+    }
+  }
+]

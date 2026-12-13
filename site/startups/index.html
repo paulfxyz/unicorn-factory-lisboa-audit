@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Startups Directory | Unicorn Factory Lisboa Redesign Proposal</title>
+  <meta name="description" content="Fast, searchable, accessible directory of Unicorn Factory Lisboa startups — replacing the 1.25 MB raw HTML page.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://factory.paulfleury.com/startups/">
+  <link rel="alternate" hreflang="en" href="https://factory.paulfleury.com/startups/">
+  <link rel="alternate" hreflang="pt-PT" href="https://factory.paulfleury.com/startups/?lang=pt">
+  <link rel="alternate" hreflang="x-default" href="https://factory.paulfleury.com/startups/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Unicorn Factory Lisboa — Redesign Proposal">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="pt_PT">
+  <meta property="og:title" content="Startups Directory | Unicorn Factory Lisboa Redesign Proposal">
+  <meta property="og:description" content="Fast, searchable, accessible directory of Unicorn Factory Lisboa startups — replacing the 1.25 MB raw HTML page.">
+  <meta property="og:url" content="https://factory.paulfleury.com/startups/">
+  <meta property="og:image" content="https://factory.paulfleury.com/assets/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Unicorn Factory Lisboa public audit and redesign proposal preview">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Startups Directory | Unicorn Factory Lisboa Redesign Proposal">
+  <meta name="twitter:description" content="Fast, searchable, accessible directory of Unicorn Factory Lisboa startups — replacing the 1.25 MB raw HTML page.">
+  <meta name="twitter:image" content="https://factory.paulfleury.com/assets/og-card.png">
+
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@700,800&f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/styles.css">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "Paul Fleury — Unicorn Factory Lisboa Redesign Proposal",
+      "url": "https://factory.paulfleury.com",
+      "logo": "https://factory.paulfleury.com/assets/og-card.png",
+      "sameAs": [
+        "https://github.com/paulfxyz/unicorn-factory-lisboa-redesign",
+        "https://paulfleury.com"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Lisbon",
+        "addressCountry": "PT"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://factory.paulfleury.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Startups Directory",
+          "item": "https://factory.paulfleury.com/startups/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="proposal-bar" role="region" aria-label="Proposal notice">
+    <div class="container proposal-bar__inner">
+      <span><strong>Unofficial Public Audit &amp; Redesign Proposal (v1.1)</strong> for unicornfactorylisboa.com · Built by <a href="https://paulfleury.com" rel="noopener">Paul Fleury</a></span>
+      <span><a href="/audit/">Read 4-Model Audit (43.3/100)</a> · <a href="https://github.com/paulfxyz/unicorn-factory-lisboa-redesign" rel="noopener">GitHub Repo (MIT)</a></span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="Unicorn Factory Lisboa redesign home">
+        <span class="brand__mark" aria-hidden="true">U</span>
+        <span>
+          unicorn factory
+          <span class="brand__sub">Lisboa · Proposal v1.1</span>
+        </span>
+      </a>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="/programs/" data-i18n="nav_programs">Programs</a></li>
+          <li><a href="/hubs/" data-i18n="nav_hubs">Innovation Hubs</a></li>
+          <li><a href="/startups/" data-i18n="nav_startups" aria-current="page">Startups</a></li>
+          <li><a href="/why-lisbon/" data-i18n="nav_lisbon">Why Lisbon?</a></li>
+          <li><a href="/events/" data-i18n="nav_events">Events</a></li>
+          <li><a href="/audit/" data-i18n="nav_audit">Audit & Scores</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" data-lang-toggle aria-pressed="false" aria-label="Mudar idioma para Português">PT</button>
+        <button type="button" class="icon-btn" data-theme-toggle aria-pressed="false" aria-label="Switch color theme">DARK</button>
+        <button type="button" class="icon-btn menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">MENU</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <section class="page-hero">
+      <div class="container">
+        <ol class="breadcrumbs"><li><a href="/">Home</a></li><li aria-hidden="true">/</li><li aria-current="page">Startups</li></ol>
+        <h1>Startups Directory</h1>
+        <p class="lead">The live site's <code>/startups/</code> page ships <strong>1.25 MB of raw HTML</strong> in one unpaginated dump. This lightweight directory loads in under 20 KB with instant accessible filtering.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" role="search" aria-label="Filter startups directory">
+          <label for="startup-search" class="sr-only">Search startups by name, sector, or country</label>
+          <input id="startup-search" class="input-field" type="search" placeholder="Search startups, sectors, or countries (e.g. Cybersecurity, AI, CleanTech)…">
+
+          <label for="startup-sector" class="sr-only">Filter by sector</label>
+          <select id="startup-sector" class="select-field">
+            <option value="all">All Sectors</option>
+            <option value="ai">AI &amp; Machine Learning</option>
+            <option value="cybersecurity">Cybersecurity</option>
+            <option value="cleantech">CleanTech &amp; Energy</option>
+            <option value="fintech">Fintech &amp; HealthTech</option>
+            <option value="robotics">Manufacturing &amp; Robotics</option>
+            <option value="food">Food Tech</option>
+          </select>
+        </div>
+
+        <p id="startup-count" class="mono muted" style="font-size:var(--text-xs);margin-bottom:var(--space-5);" aria-live="polite">
+          Showing 12 of 12 featured startups
+        </p>
+
+        <div class="grid-3">
+          <article class="card" data-startup-card data-sector="Cybersecurity, DevOps" data-search="Codacy Portugal Cybersecurity, DevOps Scaling Up Automated code review for quality, security vulnerabilities, and test coverage across dozens of programming languages.">
+            <div class="tag-row"><span class="tag tag--blue">Scaling Up</span><span class="tag">Portugal</span></div>
+            <h2>Codacy</h2>
+            <p class="mono" style="font-size:var(--text-xs);color:var(--accent);font-weight:700;">Cybersecurity, DevOps</p>
+            <p class="muted" style="font-size:var(--text-sm);">Automated code review for quality, security vulnerabilities, and test coverage across dozens of programming languages.</p>
+          </article>
+          <article class="card" data-startup-card data-sector="Cybersecurity" data-search="Jscrambler Portugal Cybersecurity Scaling Up Client-side JavaScript protection and web data exfiltration defense for enterprise web applications.">
+            <div class="tag-row"><span class="tag tag--blue">Scaling Up</span><span class="tag">Portugal</span></div>
+            <h2>Jscrambler</h2>
+            <p class="mono" style="font-size:var(--text-xs);color:var(--accent);font-weight:700;">Cybersecurity</p>
+            <p class="muted" style="font-size:var(--text-sm);">Client-side JavaScript protection and web data exfiltration defense for enterprise web applications.</p>
+          </article>
+          <article class="card" data-startup-card data-sector="AI, Machine Learning" data-search="Defined.AI Portugal AI, Machine Learning Incubation Ethical AI training data marketplace and speech/NLP data platform serving Fortune 500 teams.">
+            <div class="tag-row"><span class="tag tag--blue">Incubation</span><span class="tag">Portugal</span></div>
+            <h2>Defined.AI</h2>
+            <p class="mono" style="font-size:var(--text-xs);color:var(--accent);font-weight:700;">AI, Machine Learning</p>
+            <p class="muted" style="font-size:var(--text-sm);">Ethical AI training data marketplace and speech/NLP data platform serving Fortune 500 teams.</p>
+          </article>
+          <article class="card" data-startup-card data-sector="Cybersecurity" data-search="ORNA Canada / Lisbon Cybersecurity Scaling Up Turn-key cyber incident management hub with AI-enhanced playbooks and 200+ security integrations.">
+            <div class="tag-row"><span class="tag tag--blue">Scaling Up</span><span class="tag">Canada / Lisbon</span></div>
+            <h2>ORNA</h2>
+            <p class="mono" style="font-size:var(--text-xs);color:var(--accent);font-weight:700;">Cybersecurity</p>
+            <p class="muted" style="font-size:var(--text-sm);">Turn-key cyber incident management hub with AI-enhanced playbooks and 200+ security integrations.</p>
+          </article>
+          <article class="card" data-startup-card data-sector="AI, Big Data" data-search="DareData Engineering Portugal AI, Big Data Incubation Applied AI and data engineering consultancy turning enterprise datasets into production ML systems.">
+            <div class="tag-row"><span class="tag tag--blue">Incubation</span><span class="tag">Portugal</span></div>
+            <h2>DareData Engineering</h2>
+            <p class="mono" style="font-size:var(--text-xs);color:var(--accent);font-weight:700;">AI, Big Data</p>
+            <p class="muted" style="font-size:var(--text-sm);">Applied AI and data engineering consultancy turning enterprise datasets into production ML systems.</p>
+          </article>
+          <article class="card" data-startup-card data-sector="Manufacturing, Robotics" data-search="3D Spark Germany / Lisbon Manufacturing, Robotics Incubation Software platform streamlining industrial manufacturing procurement, 3D printing, and CNC quoting.">
+            <div class="tag-row"><span class="tag tag--blue">Incubation</span><span class="tag">Germany / Lisbon</span></div>
+            <h2>3D Spark</h2>
+            <p class="mono" style="font-size:var(--text-xs);color:var(--accent);font-weight:700;">Manufacturing, Robotics</p>
+            <p class="muted" style="font-size:var(--text-sm);">Software platform streamlining industrial manufacturing procurement, 3D printing, and CNC quoting.</p>
+          </article>
+          <article class="card" data-startup-card data-sector="Work Tech, SaaS" data-search="AcceleratorApp United Kingdom Work Tech, SaaS Incubation End-to-end operating system for startup incubators, accelerators, and venture programs.">
+            <div class="tag-row"><span class="tag tag--blue">Incubation</span><span class="tag">United Kingdom</span></div>
+            <h2>AcceleratorApp</h2>
+            <p class="mono" style="font-size:var(--text-xs);color:var(--accent);font-weight:700;">Work Tech, SaaS</p>
+            <p class="muted" style="font-size:var(--text-sm);">End-to-end operating system for startup incubators, accelerators, and venture programs.</p>
+          </article>
+          <article class="card" data-startup-card data-sector="SportsTech, Hardware" data-search="Bhout Portugal SportsTech, Hardware Incubation Connected smart boxing bag combining computer vision, sensors, and gamified fitness analytics.">
+            <div class="tag-row"><span class="tag tag--blue">Incubation</span><span class="tag">Portugal</span></div>
+            <h2>Bhout</h2>
+            <p class="mono" style="font-size:var(--text-xs);color:var(--accent);font-weight:700;">SportsTech, Hardware</p>
+            <p class="muted" style="font-size:var(--text-sm);">Connected smart boxing bag combining computer vision, sensors, and gamified fitness analytics.</p>
+          </article>
+          <article class="card" data-startup-card data-sector="Fintech, HealthTech" data-search="Care2Pay Portugal Fintech, HealthTech Incubation Flexible healthcare payment and billing infrastructure bridging patients and clinics.">
+            <div class="tag-row"><span class="tag tag--blue">Incubation</span><span class="tag">Portugal</span></div>
+            <h2>Care2Pay</h2>
+            <p class="mono" style="font-size:var(--text-xs);color:var(--accent);font-weight:700;">Fintech, HealthTech</p>
+            <p class="muted" style="font-size:var(--text-sm);">Flexible healthcare payment and billing infrastructure bridging patients and clinics.</p>
+          </article>
+          <article class="card" data-startup-card data-sector="Food Tech, Robotics" data-search="BRAINR Portugal Food Tech, Robotics Incubation Cloud-native Manufacturing Execution System (MES) built specifically for food industry plants.">
+            <div class="tag-row"><span class="tag tag--blue">Incubation</span><span class="tag">Portugal</span></div>
+            <h2>BRAINR</h2>
+            <p class="mono" style="font-size:var(--text-xs);color:var(--accent);font-weight:700;">Food Tech, Robotics</p>
+            <p class="muted" style="font-size:var(--text-sm);">Cloud-native Manufacturing Execution System (MES) built specifically for food industry plants.</p>
+          </article>
+          <article class="card" data-startup-card data-sector="HRtech, AI" data-search="Catena Brazil / Lisbon HRtech, AI Incubation Automated recruitment operations platform helping high-growth startups hire faster.">
+            <div class="tag-row"><span class="tag tag--blue">Incubation</span><span class="tag">Brazil / Lisbon</span></div>
+            <h2>Catena</h2>
+            <p class="mono" style="font-size:var(--text-xs);color:var(--accent);font-weight:700;">HRtech, AI</p>
+            <p class="muted" style="font-size:var(--text-sm);">Automated recruitment operations platform helping high-growth startups hire faster.</p>
+          </article>
+          <article class="card" data-startup-card data-sector="CleanTech, Energy" data-search="Emissium Portugal CleanTech, Energy Incubation Real-time carbon intensity tracking and grid-decarbonization intelligence for enterprise energy buyers.">
+            <div class="tag-row"><span class="tag tag--blue">Incubation</span><span class="tag">Portugal</span></div>
+            <h2>Emissium</h2>
+            <p class="mono" style="font-size:var(--text-xs);color:var(--accent);font-weight:700;">CleanTech, Energy</p>
+            <p class="muted" style="font-size:var(--text-sm);">Real-time carbon intensity tracking and grid-decarbonization intelligence for enterprise energy buyers.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a class="brand" href="/" aria-label="Unicorn Factory Lisboa home">
+            <span class="brand__mark" aria-hidden="true">U</span>
+            <span>unicorn factory <span class="brand__sub">Lisboa · Proposal v1.1</span></span>
+          </a>
+          <p class="muted" style="margin-top:var(--space-4);font-size:var(--text-sm);max-width:38ch;">
+            An independent, open-source architectural redesign demonstrating WCAG 2.2 AA accessibility, zero-tracker performance, full HTTP security headers, and AI/SEO readiness.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Ecosystem</h3>
+          <ul>
+            <li><a href="/programs/">Active &amp; Thematic Programs</a></li>
+            <li><a href="/hubs/">6 Innovation Hubs</a></li>
+            <li><a href="/startups/">Startups Directory</a></li>
+            <li><a href="/why-lisbon/">Why Lisbon?</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Community</h3>
+          <ul>
+            <li><a href="/events/">Events &amp; Education</a></li>
+            <li><a href="/audit/">5-Pillar Public Audit</a></li>
+            <li><a href="/llms.txt">llms.txt (AI Index)</a></li>
+            <li><a href="/sitemap.xml">XML Sitemap</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Open Source</h3>
+          <ul>
+            <li><a href="https://github.com/paulfxyz/unicorn-factory-lisboa-redesign" rel="noopener">GitHub Repository</a></li>
+            <li><a href="/.well-known/security.txt">security.txt</a></li>
+            <li><a href="https://unicornfactorylisboa.com/" rel="noopener">Official Live Site</a></li>
+            <li><a href="https://paulfleury.com" rel="noopener">Paul Fleury Portfolio</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Independent proposal hosted at factory.paulfleury.com · Not officially affiliated with Unicorn Factory Lisboa or Câmara Municipal de Lisboa.</span>
+        <span class="mono">v1.1 · Zero cookies · Zero trackers · WCAG 2.2 AA · MIT License</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/app.js" defer></script>
+</body>
+</html>

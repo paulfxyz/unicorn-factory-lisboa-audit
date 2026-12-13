@@ -1,0 +1,94 @@
+[
+  {
+    "model": "anthropic/claude-opus-4.8",
+    "ok": true,
+    "result": {
+      "v1_0_assessment": "A genuinely strong foundation: tight security headers, calibrated WCAG-AA color tokens, zero trackers, and clean-URL rewrites show real craft. However, the bilingual switcher has an i18n integrity bug (HTML ships lang=\"en\" but no persistence or SSR'd PT content), there's a dark-mode FOUC risk from JS-only theming, external fonts lack SRI/preload-swap guarantees, and clean URLs are undermined by .html links and no canonical dedup.",
+      "v1_0_score_out_of_100": 82,
+      "v1_1_fixes": [
+        {
+          "priority": "P0",
+          "area": "SEO/GEO",
+          "issue": "Nav and JSON-LD link to /programs.html etc., but canonical/clean-URL rewrite serves both /programs and /programs.html, creating duplicate-content indexation and inconsistent internal linking.",
+          "fix": "Add a 301 in .htaccess to force extensionless URLs: `RewriteCond %{THE_REQUEST} \\s/+([^.]+)\\.html[\\s?] [NC]` then `RewriteRule ^ /%1 [R=301,L]`. Update all in-HTML links and JSON-LD `url` fields to drop `.html` (e.g. href=\"/programs\"), and keep a per-page <link rel=\"canonical\"> pointing to the extensionless URL."
+        },
+        {
+          "priority": "P0",
+          "area": "Compatibility",
+          "issue": "Theme is applied only by app.js after parse, causing a dark-mode flash-of-wrong-theme (FOUC) on first paint; theme choice is also not persisted across pages/reloads (in-memory only).",
+          "fix": "Add a tiny render-blocking inline script in <head> BEFORE styles.css: `<script>try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>`. This requires adding `script-src 'self' 'unsafe-inline'` OR a nonce to CSP; prefer `'nonce-XXXX'` on the inline script. Then persist in app.js via `localStorage.setItem('theme',t)` inside applyTheme."
+        },
+        {
+          "priority": "P1",
+          "area": "Accessibility",
+          "issue": "Language switch only swaps visible text via data-i18n and sets root lang, but does not update <title>, meta description, og:locale, aria-labels of untagged content, or persist choice; aria-current is missing on the active nav item, and the mobile drawer cannot be closed with Escape.",
+          "fix": "In app.js: persist lang to localStorage and re-apply on load; on toggle also update document.title and the og:locale meta. Add `aria-current=\"page\"` to the nav link matching location.pathname. Add Escape handling: `document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('is-open')){nav.classList.remove('is-open');menuBtn.setAttribute('aria-expanded','false');menuBtn.textContent='MENU';menuBtn.focus();}});`"
+        },
+        {
+          "priority": "P1",
+          "area": "SEO/GEO",
+          "issue": "Bilingual EN/PT is claimed (og:locale:alternate pt_PT, inLanguage [en,pt]) but there are no hreflang alternates and no BreadcrumbList JSON-LD, weakening GEO/AI-answer eligibility and multilingual discovery.",
+          "fix": "Add in <head>: `<link rel=\"alternate\" hreflang=\"en\" href=\"https://factory.paulfleury.com/\"><link rel=\"alternate\" hreflang=\"pt\" href=\"https://factory.paulfleury.com/?lang=pt\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://factory.paulfleury.com/\">`. Add a BreadcrumbList JSON-LD node to the @graph on each inner page (position 1 Home, position 2 current page) so AI/search surfaces hierarchy."
+        },
+        {
+          "priority": "P1",
+          "area": "Security",
+          "issue": "External fonts from fontshare/googleapis have no Subresource Integrity, and CSP allows 'unsafe-inline' for style-src; inline style attributes injected by the path wizard also require unsafe-inline, broadening XSS surface.",
+          "fix": "Self-host the font CSS + WOFF2 under /assets/fonts/ to drop the three third-party style/font origins from CSP entirely (removes preconnect latency too). Then tighten CSP to `style-src 'self'` and `font-src 'self'`. Refactor the wizard in app.js to toggle CSS classes instead of injecting inline `style=\"...\"` strings so 'unsafe-inline' for styles can be fully removed."
+        },
+        {
+          "priority": "P2",
+          "area": "Accessibility",
+          "issue": "data-i18n only rewrites textContent, so interactive/dynamic content (path wizard output, startup count 'Showing X of Y', audit filters) stays English after switching to PT, and the hero <h1> is split across spans which can produce awkward screen-reader phrasing.",
+          "fix": "Extend the i18n dictionaries to cover wizard titles/descriptions/CTAs, the `Showing %d of %d featured startups` string (use a token like {visible}/{total}), and audit labels; re-run filterStartups()/re-render wizard on lang change. For the h1, add `aria-label` on the <h1> with the full sentence so assistive tech reads one coherent heading while keeping the styled spans visually."
+        }
+      ]
+    }
+  },
+  {
+    "model": "openai/gpt-5.4",
+    "ok": true,
+    "result": {
+      "v1_0_assessment": "v1.0 is a strong static build with thoughtful security headers, clean semantics, and a clear accessibility/performance intent, but several implementation details still undercut that polish in production. The biggest gaps are a malformed reduced-motion rule, incomplete language/accessibility state handling, CSP/font loading tradeoffs, and inconsistent canonical/i18n URL signals that should be tightened before calling v1.1 ship-ready.",
+      "v1_0_score_out_of_100": 84,
+      "v1_1_fixes": [
+        {
+          "priority": "P0",
+          "area": "Accessibility",
+          "issue": "Language switching is not validly reflected to assistive tech because JS sets root.setAttribute('lang', lang) on <html>, but the document starts with <html lang=\"en\"> and the JS only changes a data attribute; there is also no hreflang/alternate setup for EN/PT.",
+          "fix": "Change the toggle to update the real document language and announce state: replace root.setAttribute('lang', lang) with document.documentElement.lang = lang; also toggle button aria-pressed and visible label consistently. Add <link rel=\"alternate\" hreflang=\"en\" href=\"https://factory.paulfleury.com/\">, <link rel=\"alternate\" hreflang=\"pt-PT\" href=\"https://factory.paulfleury.com/?lang=pt\">, and <link rel=\"alternate\" hreflang=\"x-default\" href=\"https://factory.paulfleury.com/\"> on pages until true PT URLs exist."
+        },
+        {
+          "priority": "P0",
+          "area": "Compatibility",
+          "issue": "The reduced-motion CSS is broken because scroll-behavior is declared inside the universal selector block, where it does not apply, and the .sr-only rule is missing its closing semicolon/brace in the excerpt, risking stylesheet parse breakage.",
+          "fix": "Replace the motion block with: @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto;} *,*::before,*::after{animation-duration:0.01ms!important;animation-iteration-count:1!important;transition-duration:0.01ms!important;} } and ensure .sr-only closes as border:0; }. Run the stylesheet through a validator before release."
+        },
+        {
+          "priority": "P0",
+          "area": "Security",
+          "issue": "CSP is decent but still weaker than necessary for a static site because style-src allows 'unsafe-inline', no object-src is set, and external font providers add third-party dependency/privacy and availability risk.",
+          "fix": "Self-host all fonts and remove Google Fonts/Fontshare requests. Then tighten .htaccess CSP to: Header always set Content-Security-Policy \"default-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; manifest-src 'self'; upgrade-insecure-requests\". Also add Header always set Cross-Origin-Resource-Policy \"same-origin\" and Header always set X-Permitted-Cross-Domain-Policies \"none\"."
+        },
+        {
+          "priority": "P1",
+          "area": "Accessibility",
+          "issue": "Mobile nav and interactive controls lack keyboard-complete behavior: menu cannot close with Escape, focus is not managed when drawer opens, and active-page state is not exposed with aria-current.",
+          "fix": "In app.js, on menu open move focus to the first nav link, trap focus within the nav while open, close on Escape and on outside click, and return focus to the menu button on close. Add aria-current=\"page\" to the current nav link server-side on each page, e.g. <a href=\"/audit\" aria-current=\"page\">Audit & Scores</a>."
+        },
+        {
+          "priority": "P1",
+          "area": "SEO/GEO",
+          "issue": "URL strategy is inconsistent: navigation uses .html URLs while rewrite rules expose extensionless paths, but canonical is root-only in the excerpt and there is no explicit policy for one canonical form across all pages.",
+          "fix": "Standardize on extensionless canonicals everywhere. Update internal links from /programs.html to /programs etc., emit matching <link rel=\"canonical\" href=\"https://factory.paulfleury.com/programs\"> per page, and hard-redirect direct .html requests to clean URLs in .htaccess with: RewriteCond %{THE_REQUEST} \\s/+(.+)\\.html[\\s?] [NC] RewriteRule ^ %1 [R=301,L]. Keep the existing internal rewrite for extensionless-to-file resolution."
+        },
+        {
+          "priority": "P2",
+          "area": "SEO/GEO",
+          "issue": "Structured data is too generic for a multi-page public proposal and misses navigational/context signals like breadcrumbs; Organization naming also risks ambiguity with the real brand.",
+          "fix": "Rename schema entity to clearly indicate independence, e.g. \"Paul Fleury \u2014 Unicorn Factory Lisboa Redesign Proposal\". Add BreadcrumbList JSON-LD on every interior page and a WebPage node with inLanguage matching the current page. Example breadcrumb graph for /audit: Home > Audit & Scores, with item URLs using clean extensionless canonicals."
+        }
+      ]
+    }
+  }
+]

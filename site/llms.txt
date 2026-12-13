@@ -1,0 +1,16 @@
+# Unicorn Factory Lisboa — Public Audit & Redesign Proposal (v1.1)
+
+> Independent, open-source 5-pillar web audit of https://unicornfactorylisboa.com/ (cross-checked by 4 frontier AI models) and a live 7-page WCAG 2.2 AA redesign proposal hosted at https://factory.paulfleury.com/.
+
+## Key Pages
+- [Home](https://factory.paulfleury.com/): Above-the-fold ecosystem overview, KPIs, Active Programs, and interactive Find My Path wizard.
+- [Programs](https://factory.paulfleury.com/programs/): Incubation, Global ScalingUp, Mission Carbon 0, From Start to Table, Soft Landing, and Thematic tracks.
+- [Innovation Hubs](https://factory.paulfleury.com/hubs/): Beato Innovation District, AIhub, Greenhub, Healthhub, Engineers Hub, and Gaminghub.
+- [Startups Directory](https://factory.paulfleury.com/startups/): Lightweight searchable startup directory (<20 KB HTML vs. 1.25 MB live).
+- [Why Lisbon?](https://factory.paulfleury.com/why-lisbon/): Indexable HTML replacement for the live site's raw PDF nav link.
+- [Events & Education](https://factory.paulfleury.com/events/): Upcoming demo days with Event JSON-LD and university pipeline.
+- [5-Pillar Public Audit](https://factory.paulfleury.com/audit/): Full 4-model scorecard (43.3/100) and 23 verified findings with v1.1 remediation.
+
+## Source & License
+- GitHub Repository: https://github.com/paulfxyz/unicorn-factory-lisboa-redesign
+- License: MIT
