@@ -1,0 +1,47 @@
+{
+ "fixes": [
+  {
+   "id": 1820,
+   "fixed": "Organization, WebSite, Event, FAQPage, Service, Place, ItemList and BreadcrumbList data, where applicable.",
+   "why": "Clearer phrasing."
+  },
+  {
+   "id": 1825,
+   "fixed": "lang='en' is paired with og:locale pt_PT; there are no hreflang tags and /pt/ redirects to English.",
+   "why": "Fixes comma splice."
+  },
+  {
+   "id": 1826,
+   "fixed": "Matching lang and og:locale values, plus hreflang pairs, including x-default.",
+   "why": "Improves parallel structure."
+  },
+  {
+   "id": 1832,
+   "fixed": "A 1200×630 PNG card per language with descriptive alt text.",
+   "why": "Uses the standard accessibility term."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 1693,
+  "completion_tokens": 1195,
+  "total_tokens": 2888,
+  "cost": 0.018571,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 1690,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.018571,
+   "upstream_inference_prompt_cost": 0.004231,
+   "upstream_inference_completions_cost": 0.01434
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1034,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ }
+}

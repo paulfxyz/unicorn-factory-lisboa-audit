@@ -5,7 +5,7 @@
   "menu": "Menu",
   "close": "Fechar",
   "settings": "Definições de visualização",
-  "apply": "Aplicar",
+  "apply": "Candidatar",
   "lang_switch": "PT",
   "lang_switch_label": "Ler em português",
   "pill_prefix": "Próximo prazo",
@@ -21,7 +21,7 @@
   "hubs": "Hubs",
   "startups": "Startups",
   "events": "Eventos",
-  "education": "Formação",
+  "education": "Educação",
   "about": "Sobre",
   "audit": "A auditoria"
  },
@@ -100,7 +100,7 @@
   "b_net_f": "Empresas, mentores, investidores",
   "b_net_w": "Todos os hubs",
   "b_mfs_f": "Workshop · 8–12 anos",
-  "b_mfs_s": "21–22 de dez.",
+  "b_mfs_s": "21–22 de dezembro",
   "b_iss_f": "Escola de verão · 14–18 anos",
   "b_iss_w": "Lisboa, Porto e mais",
   "b_iss_s": "Pré-inscrição",
@@ -189,7 +189,7 @@
  },
  "home": {
   "title": "Unicorn Factory Lisboa — É só um mito até acontecer",
-  "desc": "A plataforma de startups da Câmara Municipal de Lisboa: incubação desde 90 € por mês sem ficar com capital, um programa global de scaleup, seis hubs setoriais e 500 startups. Proposta de reformulação.",
+  "desc": "A plataforma de startups da Câmara Municipal de Lisboa: incubação a partir de 90 € por mês, sem participação no capital, um programa global de scaleup, seis hubs setoriais e 500 startups. Proposta de reformulação.",
   "h1_hidden": "Unicorn Factory Lisboa:",
   "h1": [
    "É só",
@@ -443,13 +443,13 @@
   "lead": "Um programa orientado para fundadores, que se adapta ao crescimento da startup, no centro do ecossistema de Lisboa. Participe online, de qualquer lugar. Sem empresa constituída.",
   "cta": "Candidate-se no portal oficial",
   "stage_h": "É a sua fase?",
-  "stage_p": "Escolha onde está. Dizemos-lhe sem rodeios se a incubação é a porta certa.",
+  "stage_p": "Indique em que fase está. Dizemos-lhe sem rodeios se a incubação é a porta certa.",
   "stages": {
    "idea": [
     "Ideia",
     "Tem um problema que vale a pena resolver e quer testá-lo com clientes reais.",
-    "Cedo demais, e não há mal",
-    "Teste primeiro a ideia. A Startup Academia, parte do Future Innovators, é gratuita, ao seu ritmo, com mentoria e procura de cofundador.",
+    "É cedo demais, mas não há mal",
+    "Teste primeiro a ideia. A Startup Academia, parte do Future Innovators, é gratuita, ao seu ritmo, com mentoria e procura de um cofundador.",
     "Abrir a Startup Academia"
    ],
    "preseed": [
@@ -461,7 +461,7 @@
    ],
    "seed": [
     "Post-seed",
-    "Ronda fechada ou receita a entrar, e é preciso crescer equipa e métricas.",
+    "Ronda fechada ou receita a entrar, e é altura de fazer crescer a equipa e as métricas.",
     "Sim, com foco em escala",
     "Foco: equipa sénior, crescimento da receita e preparação para a Series A. Veja também o Global ScalingUp.",
     "Candidate-se à incubação"
@@ -594,7 +594,7 @@
    ],
    [
     "Mercado",
-    "Grande ou em rápido crescimento, com espaço para internacionalizar."
+    "Grande ou em rápido crescimento, com espaço para se internacionalizar."
    ],
    [
     "Modelo",
@@ -606,7 +606,7 @@
   "steps": [
    [
     "Triagem",
-    "Depois do prazo, a equipa analisa todas as candidaturas quanto a adequação e maturidade."
+    "Depois do prazo, a equipa analisa todas as candidaturas quanto à adequação e maturidade."
    ],
    [
     "Dia do júri",
@@ -626,7 +626,7 @@
   "tips_h": "Torne-a forte",
   "tips": [
    "Seja específico sobre a tração. Números valem mais do que adjetivos.",
-   "Diga por que razão é agora e por que razão a sua equipa.",
+   "Explique por que razão é o momento certo e por que razão a sua equipa é a indicada.",
    "Diga o que espera do programa."
   ],
   "quotes": [
@@ -644,7 +644,7 @@
   "faq_h": "Respostas diretas",
   "faq": [
    [
-    "Ficam com capital?",
+    "Ficam com participação no capital?",
     "Não. A incubação é uma adesão paga: 90 € + IVA por mês e uma taxa de inscrição de 120 €."
    ],
    [
@@ -653,7 +653,7 @@
    ],
    [
     "Preciso de ter empresa constituída?",
-    "Não. Pode candidatar-se antes de constituir."
+    "Não. Pode candidatar-se antes de a constituir."
    ],
    [
     "Quanto tempo dura o compromisso?",
@@ -697,7 +697,7 @@
    "ai": [
     "AIhub",
     "Inteligência artificial",
-    "Para startups, empresas e investigadores de IA, machine learning e ciência de dados, com escritórios em Alvalade, workshops e eventos com empresas e universidades."
+    "Para startups, empresas e investigadores de IA, aprendizagem automática e ciência de dados, com escritórios em Alvalade, workshops e eventos com empresas e universidades."
    ],
    "health": [
     "healthhub",
@@ -707,7 +707,7 @@
    "green": [
     "greenhub",
     "Clima e circularidade",
-    "Climate tech, energia limpa, mobilidade, resíduos e economia circular, também no Rossio, com demo days junto de empresas parceiras."
+    "Tecnologia climática, energia limpa, mobilidade, resíduos e economia circular, também no Rossio, com Demo Days junto de empresas parceiras."
    ],
    "eng": [
     "Engineers Hub",
@@ -725,7 +725,7 @@
   "inside": [
    [
     "Comunidade e eventos",
-    "Eventos exclusivos para membros, workshops, showcases e um canal da comunidade."
+    "Eventos exclusivos para membros, workshops, apresentações e um canal da comunidade."
    ],
    [
     "Especialistas e formação",
@@ -733,7 +733,7 @@
    ],
    [
     "Indústria",
-    "Empresas parceiras, demo days e office hours."
+    "Empresas parceiras, Demo Days e office hours."
    ],
    [
     "Espaço de trabalho",
@@ -746,8 +746,8 @@
   "tier_a": "50 €",
   "tier_b_cap": "Catalyst, por mês + IVA",
   "tier_b": "100 €",
-  "tier_a_d": "Eventos para membros, workshops técnicos, Expert Circle, demo days, office hours com parceiros, benefícios e a newsletter do hub.",
-  "tier_b_d": "Tudo o que inclui o Immersion, mais cinco passes diários de coworking por mês e acesso ao espaço de eventos, caso a caso.",
+  "tier_a_d": "Eventos para membros, workshops técnicos, Expert Circle, Demo Days, office hours com parceiros, benefícios e o boletim informativo do hub.",
+  "tier_b_d": "Tudo o que inclui o Immersion, mais cinco dias de coworking por mês e acesso ao espaço de eventos, caso a caso.",
   "close_h": [
    "Uma adesão,",
    "seis portas"
@@ -775,13 +775,13 @@
   "active": "Ativa",
   "alumni": "Alumni",
   "reset": "Limpar filtros",
-  "more": "Mostrar mais 60",
+  "more": "Mostrar mais 60 resultados",
   "no_country": "País não indicado",
   "website": "Site",
   "sectors_h": "Maiores setores",
   "countries_h": "De onde vêm",
   "data_note": "Fonte: a API do diretório oficial, consultada em 13 de dezembro de 2026. Unificámos etiquetas duplicadas (USA e United States, Retail Tech e RetailTech, Mobility Tech e MobilityTech, Media Tech e MediaTech). 78 registos não indicam país no site oficial.",
-  "empty": "Sem resultados. Experimente uma palavra mais ampla ou limpe um filtro."
+  "empty": "Sem resultados. Experimente um termo mais abrangente ou limpe um filtro."
  },
  "bands": {
   "inc_crowd": [
@@ -816,7 +816,7 @@
   ],
   "audit_desktop": [
    "ev-desktop",
-   "Captura de ecrã da página inicial oficial a 1440 por 810 píxeis: formas abstratas coloridas, um logótipo ao centro e um banner de cookies",
+   "Captura de ecrã da página inicial oficial a 1440 × 810 píxeis: formas abstratas coloridas, um logótipo ao centro e um banner de cookies",
    "A página inicial oficial a 1440 × 810, captada a 13 de dezembro de 2026: formas e um logótipo, sem título, sem ação e com um banner de consentimento."
   ],
   "audit_mobile": [
@@ -832,12 +832,12 @@
  },
  "events": {
   "title": "Eventos em dezembro de 2026 — Unicorn Factory Lisboa",
-  "desc": "Demo days, almoços da comunidade e workshops na Unicorn Factory Lisboa este mês, com contagens decrescentes em tempo real e ficheiros de calendário.",
+  "desc": "Demo Days, almoços da comunidade e workshops na Unicorn Factory Lisboa este mês, com contagens decrescentes em tempo real e ficheiros de calendário.",
   "h1": [
    "Em palco",
    "este mês"
   ],
-  "lead": "Demo days, almoços da comunidade e workshops nos hubs. As inscrições são feitas na Luma; acrescentamos uma contagem decrescente e um ficheiro de calendário.",
+  "lead": "Demo Days, almoços da comunidade e workshops nos hubs. As inscrições são feitas na Luma; acrescentamos uma contagem decrescente e um ficheiro de calendário.",
   "cta": "Ver programa",
   "next": "A seguir",
   "starts_in": "Começa daqui a",
@@ -852,7 +852,7 @@
   "ev": {
    "bloom": [
     "Bloom Your Biz Demo Day",
-    "Demo day · impacto social",
+    "Demo Day · impacto social",
     "Uma tarde com a próxima geração de fundadores de impacto social, depois de um percurso intensivo de aprendizagem."
    ],
    "health": [
@@ -862,7 +862,7 @@
    ],
    "circular": [
     "LX Circular Demo Day",
-    "Demo day online · economia circular",
+    "Demo Day online · economia circular",
     "A segunda edição do LX Circular e as startups que estão a moldar uma cidade mais circular. (Indicado oficialmente como \"LX Circular I\", embora seja a segunda edição.)"
    ],
    "atelier": [
@@ -1049,7 +1049,7 @@
    ],
    [
     "Internacional",
-    "Apoio à instalação de equipas que chegam, hubs parceiros e summits para as que partem."
+    "Apoio à instalação de equipas que chegam, a hubs parceiros e a summits para as que partem."
    ]
   ],
   "contact_h": "A quem escrever",
@@ -1147,7 +1147,7 @@
    ],
    [
     "Low",
-    "O cartão da escola de verão de 2027 ainda indica \"… and more 2026\". A secção \"Our Awards\" mostra um título vazio."
+    "O cartão da Summer School 2027 ainda indica «… and more 2026». A secção «Our Awards» mostra um título vazio."
    ]
   ],
   "findings_h": "Todos os problemas",
@@ -1166,7 +1166,7 @@
    ],
    [
     "URLs legíveis e funcionais",
-    "Caminhos limpos, como /incubation/ e /pt/incubacao/. Sem ligações ?page_id nem erros 404 no menu."
+    "Caminhos limpos, como /incubation/ e /pt/incubacao/. Sem ligações com ?page_id nem erros 404 no menu."
    ],
    [
     "Acessível de origem",
@@ -1174,7 +1174,7 @@
    ],
    [
     "Blindado",
-    "Uma Content Security Policy rigorosa, sem scripts nem fontes de terceiros, além dos cabeçalhos HSTS, frame, referrer e permissions, e um ficheiro security.txt."
+    "Uma Content Security Policy rigorosa, sem scripts nem fontes de terceiros, além dos cabeçalhos HSTS, X-Frame-Options, Referrer-Policy e Permissions-Policy, e um ficheiro security.txt."
    ],
    [
     "Legível por máquinas",
@@ -1182,7 +1182,7 @@
    ],
    [
     "Leve",
-    "Fontes alojadas no próprio site, sem framework, sem rastreio. Os pesos medidos estão no GitHub."
+    "Fontes alojadas no próprio site, sem framework, sem rastreio. Os tamanhos medidos estão no GitHub."
    ]
   ],
   "method_h": "Como auditámos",

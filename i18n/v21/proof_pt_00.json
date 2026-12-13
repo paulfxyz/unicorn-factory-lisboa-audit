@@ -1,0 +1,112 @@
+{
+ "fixes": [
+  {
+   "id": 1,
+   "fixed": "A plataforma de startups da Câmara Municipal de Lisboa: incubação a partir de 90 € por mês, sem participação no capital, um programa global de scaleup, seis hubs setoriais e 500 startups. Proposta de reformulação.",
+   "why": "Formulação mais natural e clara."
+  },
+  {
+   "id": 6,
+   "fixed": "Por Paul Fleury — não é o site oficial da Unicorn Factory Lisboa.",
+   "why": "Maiúscula inicial."
+  },
+  {
+   "id": 21,
+   "fixed": "EN — Ler em inglês",
+   "why": "Tradução para português."
+  },
+  {
+   "id": 43,
+   "fixed": "Painel: Alt+A · Ler: Alt+R · Seguinte: Alt+N · Anterior: Alt+B · Título: Alt+H · Descrever: Alt+D",
+   "why": "Instruções mais claras."
+  },
+  {
+   "id": 45,
+   "fixed": "Nenhuma opção ativa",
+   "why": "Rótulo mais claro."
+  },
+  {
+   "id": 145,
+   "fixed": "Este site também funciona com o seu leitor de ecrã (VoiceOver, NVDA, JAWS, TalkBack): marcos, ligação para aceder diretamente ao conteúdo, títulos reais, controlos identificados e sem armadilhas de teclado.",
+   "why": "Formulação mais natural."
+  },
+  {
+   "id": 156,
+   "fixed": "domingo, 13 de dezembro",
+   "why": "Formato de data."
+  },
+  {
+   "id": 167,
+   "fixed": "Entre os 10 principais hubs de startups na Europa, Financial Times 2024",
+   "why": "Evita anglicismo desnecessário."
+  },
+  {
+   "id": 172,
+   "fixed": "Quatro portas, consoante a fase. Cada uma dá acesso direto à página com preços, datas e ligação para candidatura.",
+   "why": "«Ligação» em vez de «link»."
+  },
+  {
+   "id": 190,
+   "fixed": "Tenho 8 ou mais anos, ou sou docente",
+   "why": "Formulação mais clara."
+  },
+  {
+   "id": 196,
+   "fixed": "Mostrar opções para:",
+   "why": "Rótulo de filtro mais claro."
+  },
+  {
+   "id": 205,
+   "fixed": "Prazo: domingo, 13 de dezembro, às 23:59 (hora de Lisboa)",
+   "why": "Formato de data."
+  },
+  {
+   "id": 210,
+   "fixed": "terça-feira, 15 de dezembro",
+   "why": "Formato de data."
+  },
+  {
+   "id": 211,
+   "fixed": "Prazo: terça-feira, 15 de dezembro, às 23:59 (hora de Lisboa)",
+   "why": "Formato de data."
+  },
+  {
+   "id": 215,
+   "fixed": "domingo, 10 de janeiro",
+   "why": "Formato de data."
+  },
+  {
+   "id": 216,
+   "fixed": "Prazo: domingo, 10 de janeiro, às 23:59 (hora de Lisboa)",
+   "why": "Formato de data."
+  },
+  {
+   "id": 234,
+   "fixed": "21–22 de dezembro",
+   "why": "Formato de data."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 5492,
+  "completion_tokens": 3812,
+  "total_tokens": 9304,
+  "cost": 0.0594725,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 5489,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0594725,
+   "upstream_inference_prompt_cost": 0.0137285,
+   "upstream_inference_completions_cost": 0.045744
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3233,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ }
+}

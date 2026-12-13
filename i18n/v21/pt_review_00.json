@@ -1,0 +1,167 @@
+{
+ "fixes": [
+  {
+   "id": "3",
+   "pt": "por Paul Fleury — não é o site oficial da Unicorn Factory Lisboa.",
+   "why": "Corrige a construção frásica e mantém o aviso claro."
+  },
+  {
+   "id": "13",
+   "pt": "Inglês",
+   "why": "Nome do idioma em português."
+  },
+  {
+   "id": "15",
+   "pt": "Ver candidaturas abertas",
+   "why": "Formulação mais natural e específica para oportunidades de candidatura."
+  },
+  {
+   "id": "20",
+   "pt": "Painel Alt+A · Alt+R ler · Alt+N seguinte · Alt+B anterior · Alt+H cabeçalho · Alt+D descrever",
+   "why": "«Cabeçalho» é o termo adequado para headings em contexto de acessibilidade."
+  },
+  {
+   "id": "27",
+   "pt": "Perfis com um toque",
+   "why": "Falta a preposição; formulação idiomática."
+  },
+  {
+   "id": "32",
+   "pt": "Cognição e aprendizagem",
+   "why": "Formulação mais natural para esta categoria de acessibilidade."
+  },
+  {
+   "id": "56",
+   "pt": "Não está a ler.",
+   "why": "Estado mais natural e claro para a leitura em voz alta."
+  },
+  {
+   "id": "57",
+   "pt": "O seu navegador não consegue ler em voz alta. O seu próprio leitor de ecrã funcionará neste site: usa marcos, títulos e controlos identificados em todo o lado.",
+   "why": "Melhora a concordância temporal e substitui o literal «etiquetados» por terminologia mais natural."
+  },
+  {
+   "id": "58",
+   "pt": "Ler em voz alta o que está sob o cursor ou em foco",
+   "why": "Corrige a construção incompleta e torna a etiqueta clara."
+  },
+  {
+   "id": "63",
+   "pt": "Lê o título da página quando esta é carregada e anuncia cada definição alterada.",
+   "why": "Elimina a ambiguidade de «ao carregar» e traduz «announces»."
+  },
+  {
+   "id": "68",
+   "pt": "Tipo de letra de fácil leitura",
+   "why": "Formulação mais idiomática."
+  },
+  {
+   "id": "72",
+   "pt": "Maior espaçamento entre linhas",
+   "why": "«Taller lines» refere-se ao espaçamento/altura de linha, não à altura física das linhas."
+  },
+  {
+   "id": "79",
+   "pt": "Protanopia (cegueira ao vermelho)",
+   "why": "Descrição mais correta e clara da condição."
+  },
+  {
+   "id": "80",
+   "pt": "Deuteranopia (cegueira ao verde)",
+   "why": "Descrição mais correta e clara da condição."
+  },
+  {
+   "id": "81",
+   "pt": "Tritanopia (cegueira ao azul)",
+   "why": "Descrição mais correta e clara da condição."
+  },
+  {
+   "id": "84",
+   "pt": "Seguir as definições do dispositivo",
+   "why": "Esclarece que se seguem as preferências de tema do dispositivo."
+  },
+  {
+   "id": "89",
+   "pt": "Escala de cinzentos",
+   "why": "Termo habitual para «greyscale»."
+  },
+  {
+   "id": "107",
+   "pt": "Congela a faixa de logótipos, as transições e o deslocamento suave.",
+   "why": "«Marquee» é uma faixa contínua, não um carrossel."
+  },
+  {
+   "id": "118",
+   "pt": "Este site também funciona com o seu leitor de ecrã (VoiceOver, NVDA, JAWS, TalkBack): marcos, ligação para avançar diretamente para o conteúdo, títulos reais, controlos identificados e sem armadilhas de teclado.",
+   "why": "«Ligação para saltar» é literal e pouco claro; melhora também a terminologia dos controlos."
+  },
+  {
+   "id": "120",
+   "pt": "Guardado apenas neste dispositivo. Sem cookies, sem rastreio.",
+   "why": "«Rastreio» é a forma mais natural em pt-PT neste contexto."
+  },
+  {
+   "id": "121",
+   "pt": "Os silos da Unicorn Factory Lisboa no Beato, com uma enorme faixa cor-de-rosa de «unicórnio»",
+   "why": "Evita a construção pouco natural «pintados com um cartaz»."
+  },
+  {
+   "id": "124",
+   "pt": "até se tornar realidade.",
+   "why": "Completa naturalmente o fragmento com a frase anterior, sem tratamento por «tu»."
+  },
+  {
+   "id": "125",
+   "pt": "Incubação a partir de 90 € por mês, sem ficar com capital, um programa global de scaleup e seis hubs setoriais, tudo gerido a partir de uma antiga padaria militar do século XIX, no Beato.",
+   "why": "Repõe o sentido de «run from» e melhora a pontuação."
+  },
+  {
+   "id": "130",
+   "pt": "Candidate-se através da F6S",
+   "why": "Preposição mais natural para uma plataforma de candidaturas."
+  },
+  {
+   "id": "136",
+   "pt": "participação no capital adquirida",
+   "why": "«Capital retido» não traduz corretamente «equity taken»."
+  },
+  {
+   "id": "143",
+   "pt": "Onde se enquadra?",
+   "why": "Evita o tratamento por «seu» e mantém o tom direto."
+  },
+  {
+   "id": "144",
+   "pt": "Quatro portas, consoante a fase. Cada uma dá acesso direto à página com preços, datas e link de candidatura.",
+   "why": "Evita o tratamento por «sua» e torna a chamada à ação mais natural."
+  },
+  {
+   "id": "148",
+   "pt": "Incubação a partir de 90 € por mês: mentores, 150 investidores, 20 parceiros empresariais. Candidate-se online, sem empresa constituída.",
+   "why": "«Candidate-se» é mais adequado do que «Adira» e explicita corretamente que não é necessária uma empresa."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 5182,
+  "completion_tokens": 3456,
+  "total_tokens": 8638,
+  "cost": 0.0544255,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 5179,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0544255,
+   "upstream_inference_prompt_cost": 0.0129535,
+   "upstream_inference_completions_cost": 0.041472
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2337,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ }
+}

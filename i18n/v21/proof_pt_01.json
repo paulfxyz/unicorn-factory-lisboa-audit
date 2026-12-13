@@ -1,0 +1,117 @@
+{
+ "fixes": [
+  {
+   "id": 281,
+   "fixed": "Gere todos os seus calendários e marque reuniões com IA por email e WhatsApp.",
+   "why": "Verbo e construção mais naturais."
+  },
+  {
+   "id": 283,
+   "fixed": "A Punctual é uma plataforma de funcionários autónomos de IA e uma API que automatiza operações transacionais.",
+   "why": "Melhora a clareza e a concordância."
+  },
+  {
+   "id": 286,
+   "fixed": "A uTripo é uma app de descoberta e reservas de viagens com feed de vídeo.",
+   "why": "Falta o artigo definido."
+  },
+  {
+   "id": 289,
+   "fixed": "«A dada altura, 33% dos nossos contactos vieram da UFL.»",
+   "why": "Aspas tipográficas em português."
+  },
+  {
+   "id": 293,
+   "fixed": "«Quando comecei a Lampsy, não tínhamos equipa, dinheiro nem tração. Pouco mais de um ano depois, ganhávamos concursos internacionais.»",
+   "why": "Aspas tipográficas em português."
+  },
+  {
+   "id": 297,
+   "fixed": "«O apoio e as oportunidades valeram muito mais do que investimos na incubação.»",
+   "why": "Aspas tipográficas em português."
+  },
+  {
+   "id": 301,
+   "fixed": "Ainda este mês",
+   "why": "Formulação mais natural."
+  },
+  {
+   "id": 305,
+   "fixed": "Demo Day · impacto social",
+   "why": "Capitalização consistente do nome do evento."
+  },
+  {
+   "id": 317,
+   "fixed": "Demo Day online · economia circular",
+   "why": "Capitalização consistente do nome do evento."
+  },
+  {
+   "id": 340,
+   "fixed": "Fotografias © Unicorn Factory Lisboa e Beato Innovation District (fotografias de Carla Pires, Laís Pereira, André Vieira e Andreia Mayer); fotografias de arquivo da Manutenção Militar cedidas pelo Beato Innovation District. Os logótipos dos parceiros, programas e prémios © pertencem aos respetivos titulares. Estes elementos são reproduzidos apenas para ilustrar esta proposta não solicitada. O nome e o logótipo da Unicorn Factory Lisboa são marcas dos respetivos titulares, aqui apresentados apenas para efeitos de avaliação.",
+   "why": "Texto em inglês numa página em português."
+  },
+  {
+   "id": 342,
+   "fixed": "Versão em inglês",
+   "why": "Rótulo em português."
+  },
+  {
+   "id": 422,
+   "fixed": "«Dos nossos atuais investidores aos melhores mentores, conhecemo-los através do programa. Foi um ponto de viragem.»",
+   "why": "Aspas tipográficas em português."
+  },
+  {
+   "id": 429,
+   "fixed": "Programa de incubação da Unicorn Factory Lisboa: 90 € + IVA por mês, 120 € de inscrição, 0% do capital, online a partir de qualquer lugar. Quatro ciclos por ano, critérios de seleção, simulador de custos.",
+   "why": "Espaçamento monetário consistente."
+  },
+  {
+   "id": 430,
+   "fixed": "Incubação a 90 € por mês, sem ficar com capital — Unicorn Factory Lisboa",
+   "why": "Espaçamento monetário consistente."
+  },
+  {
+   "id": 450,
+   "fixed": "Indique em que fase está. Dizemos-lhe sem rodeios se a incubação é a porta certa.",
+   "why": "Formulação mais natural."
+  },
+  {
+   "id": 455,
+   "fixed": "Ronda fechada ou receita a entrar, e é altura de fazer crescer a equipa e as métricas.",
+   "why": "Construção mais natural em português."
+  },
+  {
+   "id": 461,
+   "fixed": "É cedo demais, mas não há mal",
+   "why": "Formulação mais natural."
+  },
+  {
+   "id": 462,
+   "fixed": "Teste primeiro a ideia. A Startup Academia, parte do Future Innovators, é gratuita, ao seu ritmo, com mentoria e procura de um cofundador.",
+   "why": "Falta o artigo definido."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 5721,
+  "completion_tokens": 3032,
+  "total_tokens": 8753,
+  "cost": 0.050685,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 5718,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.050685,
+   "upstream_inference_prompt_cost": 0.014301,
+   "upstream_inference_completions_cost": 0.036384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2290,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ }
+}

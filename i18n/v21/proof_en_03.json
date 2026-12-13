@@ -1,0 +1,102 @@
+{
+ "fixes": [
+  {
+   "id": 783,
+   "fixed": "Augmented reality (AR)-based indoor navigation and workflow management for your location.",
+   "why": "Capitalisation and hyphenation."
+  },
+  {
+   "id": 787,
+   "fixed": "Building +1.000 affordable houses in 5 years, with an AI-native app + agents",
+   "why": "Article, capitalisation and hyphenation."
+  },
+  {
+   "id": 801,
+   "fixed": "Urban fulfilment for quick commerce and e-commerce, with fast, eco-friendly delivery",
+   "why": "British spelling."
+  },
+  {
+   "id": 809,
+   "fixed": "Engineering a curative CAR-T immunotherapy for a major unmet need in childhood and adult leukaemia.",
+   "why": "British spelling."
+  },
+  {
+   "id": 829,
+   "fixed": "E-commerce shipping and fulfilment for 8,000+ merchants in Latin America",
+   "why": "British spelling."
+  },
+  {
+   "id": 856,
+   "fixed": "Software to optimise growth and track production of medical cannabis",
+   "why": "British spelling."
+  },
+  {
+   "id": 866,
+   "fixed": "Combining advanced manufacturing and machine learning to revolutionise the biotech industry.",
+   "why": "British spelling."
+  },
+  {
+   "id": 874,
+   "fixed": "Digital mental health care through a proprietary video system and personalised resources",
+   "why": "British spelling."
+  },
+  {
+   "id": 915,
+   "fixed": "Private AI that turns corporate documents into instant, secure knowledge — GDPR-compliant.",
+   "why": "Hyphenation."
+  },
+  {
+   "id": 928,
+   "fixed": "Patented AI that creates animated, customisable 3D digital humans at a fraction of the cost",
+   "why": "British spelling."
+  },
+  {
+   "id": 941,
+   "fixed": "We help companies to improve their decision processes through AI.",
+   "why": "Typo."
+  },
+  {
+   "id": 945,
+   "fixed": "We help fashion brands to personalise their online shopping experience.",
+   "why": "Typo and British spelling."
+  },
+  {
+   "id": 962,
+   "fixed": "Decentralised ID that verifies skills and credentials for migrant and global talent",
+   "why": "British spelling."
+  },
+  {
+   "id": 979,
+   "fixed": "Track, analyse and improve your ROI across fantasy sports leagues and platforms",
+   "why": "British spelling."
+  },
+  {
+   "id": 1021,
+   "fixed": "Cosmetics manufacturing lab. We formulate and produce for 550+ brands across Mexico, USA and Canada.",
+   "why": "Incorrect wording and missing spaces."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 5968,
+  "completion_tokens": 2552,
+  "total_tokens": 8520,
+  "cost": 0.0455425,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 5965,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0455425,
+   "upstream_inference_prompt_cost": 0.0149185,
+   "upstream_inference_completions_cost": 0.030624
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2101,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ }
+}

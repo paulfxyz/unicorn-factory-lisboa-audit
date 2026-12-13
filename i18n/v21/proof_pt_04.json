@@ -1,0 +1,177 @@
+{
+ "fixes": [
+  {
+   "id": 1041,
+   "fixed": "Entregas e devoluções de encomendas na comunidade, usando espaço local subaproveitado.",
+   "why": "Preposição mais natural."
+  },
+  {
+   "id": 1045,
+   "fixed": "Ferramenta de prospeção com IA que escreve e envia e-mails B2B personalizados.",
+   "why": "Evita anglicismo desnecessário."
+  },
+  {
+   "id": 1061,
+   "fixed": "Plataforma integrada para criar e vender cursos online na web e em dispositivos móveis.",
+   "why": "Evita anglicismo desnecessário."
+  },
+  {
+   "id": 1072,
+   "fixed": "A forma mais rápida e simples de adicionar identidade às suas aplicações, com os utilizadores a controlar os seus dados.",
+   "why": "Evita anglicismo desnecessário."
+  },
+  {
+   "id": 1074,
+   "fixed": "Cuidados de saúde domiciliários a pedido, com profissionais certificados, em tempo real.",
+   "why": "Evita anglicismo desnecessário."
+  },
+  {
+   "id": 1096,
+   "fixed": "IA e fotónica para construir uma biblioteca de biomarcadores e acelerar tratamentos personalizados.",
+   "why": "Construção frásica corrigida."
+  },
+  {
+   "id": 1105,
+   "fixed": "Aprendizagem automática para problemas difíceis em matemática, física e química.",
+   "why": "Evita anglicismo desnecessário."
+  },
+  {
+   "id": 1135,
+   "fixed": "✨Os nossos agentes de IA transformam dados públicos da web e de aplicações em informação de mercado pronta a usar na tomada de decisões, à escala.",
+   "why": "Formulação mais natural e clara."
+  },
+  {
+   "id": 1141,
+   "fixed": "Solução digital para escolas, com gestão académica, faturação e envolvimento das famílias.",
+   "why": "Evita anglicismo desnecessário."
+  },
+  {
+   "id": 1143,
+   "fixed": "A plataforma de reuniões com IA soberana: videochamadas seguras alojadas na UE, com transcrição multilingue e proteção contra deepfakes.",
+   "why": "Preposição mais correta."
+  },
+  {
+   "id": 1152,
+   "fixed": "A força de trabalho de IA para autoarmazenamento.",
+   "why": "Evita anglicismo desnecessário."
+  },
+  {
+   "id": 1154,
+   "fixed": "A principal rede portuguesa de partilha de carregadores portáteis, com mais de 220 estações e sem necessidade de aplicação.",
+   "why": "Evita anglicismos desnecessários."
+  },
+  {
+   "id": 1163,
+   "fixed": "Recolha e entrega de bagagem a pedido para viajantes.",
+   "why": "Evita anglicismo desnecessário."
+  },
+  {
+   "id": 1166,
+   "fixed": "Entregas rápidas de supermercado e comércio eletrónico, com soluções de marca branca e logística.",
+   "why": "Evita anglicismos desnecessários."
+  },
+  {
+   "id": 1193,
+   "fixed": "Aquisição de utilizadores móveis e tecnologia publicitária para os maiores editores de aplicações do mundo.",
+   "why": "Evita anglicismos desnecessários."
+  },
+  {
+   "id": 1196,
+   "fixed": "Estúdio de animação de serviço completo que cria conteúdos para todos os meios.",
+   "why": "Evita anglicismo desnecessário."
+  },
+  {
+   "id": 1197,
+   "fixed": "Aplicação de autodescoberta que combina astrologia, psicologia e atenção plena.",
+   "why": "Evita anglicismos desnecessários."
+  },
+  {
+   "id": 1205,
+   "fixed": "Músicos de sessão profissionais que gravam a sua música em direto, por transmissão online.",
+   "why": "Formulação mais natural."
+  },
+  {
+   "id": 1210,
+   "fixed": "Financiamento de veículos elétricos com opção de compra que transforma motoristas de TVDE em proprietários de veículos.",
+   "why": "Evita anglicismo desnecessário."
+  },
+  {
+   "id": 1215,
+   "fixed": "Camada de IA para integridade e previsão do posicionamento GPS de alta precisão.",
+   "why": "Formulação mais clara."
+  },
+  {
+   "id": 1226,
+   "fixed": "A camada de desempenho para a economia dos criadores.",
+   "why": "Evita anglicismo desnecessário."
+  },
+  {
+   "id": 1247,
+   "fixed": "Reinventar a infraestrutura de bases de dados para a nuvem.",
+   "why": "Evita anglicismo desnecessário."
+  },
+  {
+   "id": 1251,
+   "fixed": "Ajuda os jogos para dispositivos móveis a obter mais receitas publicitárias, acrescentando procura ao seu sistema de licitação.",
+   "why": "Evita calque e anglicismo."
+  },
+  {
+   "id": 1259,
+   "fixed": "Plataforma de IA que mapeia as competências da sua equipa e colmata as lacunas de que a sua estratégia precisa.",
+   "why": "Verbo mais natural em português."
+  },
+  {
+   "id": 1273,
+   "fixed": "Plataforma de bem-estar mental com IA que ajuda a encontrar a terapia ou experiência terapêutica adequada.",
+   "why": "Evita calque literal."
+  },
+  {
+   "id": 1277,
+   "fixed": "Análise de imagem com IA para inspeção visual e monitorização rápidas e precisas.",
+   "why": "Melhora a coordenação da frase."
+  },
+  {
+   "id": 1280,
+   "fixed": "Refeições prontas 100% à base de plantas, congeladas de imediato e entregues à sua porta.",
+   "why": "Formulação mais natural."
+  },
+  {
+   "id": 1285,
+   "fixed": "A plataforma completa de IA baseada em agentes para vendas online multicanal.",
+   "why": "Evita anglicismo desnecessário."
+  },
+  {
+   "id": 1287,
+   "fixed": "Plataforma na nuvem para organizar conhecimento regulatório e acelerar o trabalho de conformidade.",
+   "why": "Evita anglicismo desnecessário."
+  },
+  {
+   "id": 1297,
+   "fixed": "Solução integrada de gamificação com IA para captar, reter e envolver clientes.",
+   "why": "Evita anglicismo desnecessário."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 7179,
+  "completion_tokens": 3694,
+  "total_tokens": 10873,
+  "cost": 0.062274,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 7176,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.062274,
+   "upstream_inference_prompt_cost": 0.017946,
+   "upstream_inference_completions_cost": 0.044328
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2549,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ }
+}

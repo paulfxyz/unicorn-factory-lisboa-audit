@@ -1,0 +1,182 @@
+{
+ "fixes": [
+  {
+   "id": 1301,
+   "fixed": "Comida natural para gatos, de qualidade para consumo humano, entregue à sua porta",
+   "why": "Expressão mais natural."
+  },
+  {
+   "id": 1309,
+   "fixed": "Otimização de rotas com IA para logística e serviços no terreno, reduzindo custos e emissões",
+   "why": "Tradução mais natural."
+  },
+  {
+   "id": 1312,
+   "fixed": "A Ragtag é o sítio onde as pessoas vêm fazer surf e o software que as escolas de surf usam.",
+   "why": "Vírgula indevida."
+  },
+  {
+   "id": 1315,
+   "fixed": "Superapp financeira para empreendedores da Europa mediterrânica",
+   "why": "Grafia adaptada."
+  },
+  {
+   "id": 1316,
+   "fixed": "Inteligência de marketing que diz aos fundadores o que mudou, por que importa e o que fazer a seguir.",
+   "why": "Uso correto de «por que»."
+  },
+  {
+   "id": 1326,
+   "fixed": "Triagem da caixa de entrada com IA, criada para investidores. Avalia cada pitch e redige cada resposta.",
+   "why": "Contração necessária."
+  },
+  {
+   "id": 1333,
+   "fixed": "Consultora de TI que desenvolve software personalizado para web, dispositivos móveis, comércio eletrónico e negócios",
+   "why": "Anglicismo substituído."
+  },
+  {
+   "id": 1346,
+   "fixed": "Plataforma para hotéis e restaurantes comprarem e venderem equipamento em segunda mão",
+   "why": "Anglicismo substituído."
+  },
+  {
+   "id": 1347,
+   "fixed": "Computação confidencial na nuvem que mantém os dados encriptados enquanto são processados",
+   "why": "Anglicismo substituído."
+  },
+  {
+   "id": 1363,
+   "fixed": "Avaliações de competências e informações com IA para recrutar, desenvolver e promover talento",
+   "why": "Anglicismo substituído."
+  },
+  {
+   "id": 1366,
+   "fixed": "Plataforma B2B de compras e serviços que traz eficiência a compradores e vendedores",
+   "why": "Anglicismo substituído."
+  },
+  {
+   "id": 1380,
+   "fixed": "Um ID digital para contactos instantâneos e ecológicos e gestão de eventos",
+   "why": "Anglicismo substituído."
+  },
+  {
+   "id": 1403,
+   "fixed": "Análise de dados e IA para reduzir o risco de lesões e os riscos relacionados com o desempenho e as transferências no desporto",
+   "why": "Construção corrigida."
+  },
+  {
+   "id": 1418,
+   "fixed": "Agentes de voz com IA que atendem as chamadas de doentes de clínicas privadas",
+   "why": "Terminologia de pt-PT."
+  },
+  {
+   "id": 1431,
+   "fixed": "App social que põe duas pessoas em contacto para se conhecerem ao pequeno-almoço",
+   "why": "Formulação mais natural."
+  },
+  {
+   "id": 1436,
+   "fixed": "Definição de preços com IA, simplificada",
+   "why": "Anglicismo substituído."
+  },
+  {
+   "id": 1440,
+   "fixed": "TKNIQ transforma qualquer telemóvel num treinador de IA de elite para jovens atletas — criado por um treinador com 20 anos de experiência.",
+   "why": "Frase incompleta."
+  },
+  {
+   "id": 1444,
+   "fixed": "A primeira plataforma europeia de NFT com custódia e multichain",
+   "why": "Anglicismo substituído."
+  },
+  {
+   "id": 1448,
+   "fixed": "Motor de metapesquisa para visitas guiadas e atividades de viagem",
+   "why": "Anglicismo substituído."
+  },
+  {
+   "id": 1454,
+   "fixed": "Plataforma para descobrir e reservar visitas guiadas, atividades e bilhetes em Portugal",
+   "why": "Anglicismo substituído."
+  },
+  {
+   "id": 1456,
+   "fixed": "Plataforma B2B de agricultura com rastreabilidade por contratos inteligentes e financiamento comercial",
+   "why": "Anglicismos substituídos."
+  },
+  {
+   "id": 1471,
+   "fixed": "Substitui chamadas telefónicas feitas por pessoas, para indústrias tradicionais",
+   "why": "Formulação mais natural."
+  },
+  {
+   "id": 1472,
+   "fixed": "Liga estudantes universitários em Portugal a trabalhos temporários, a tempo parcial e estágios",
+   "why": "Anglicismo substituído."
+  },
+  {
+   "id": 1482,
+   "fixed": "Operações em piloto automático. A camada operacional para edifícios de alta pressão: pessoas, agentes e robôs como um só.",
+   "why": "Anglicismo substituído."
+  },
+  {
+   "id": 1495,
+   "fixed": "Um companheiro para os anos de transição para a maternidade, que combina uma app diária com um kit de práticas sensoriais.",
+   "why": "Formulação mais natural."
+  },
+  {
+   "id": 1518,
+   "fixed": "Cenários de simulação com IA que avaliam e desenvolvem competências interpessoais no trabalho",
+   "why": "Anglicismo substituído."
+  },
+  {
+   "id": 1521,
+   "fixed": "Análise com IA das interações com clientes que gera informações ao nível individual",
+   "why": "Anglicismo substituído."
+  },
+  {
+   "id": 1533,
+   "fixed": "Cursos práticos que ligam as paixões dos alunos do ensino básico e secundário a carreiras digitais do futuro",
+   "why": "Formulação mais natural."
+  },
+  {
+   "id": 1537,
+   "fixed": "A Yooddle transforma momentos reais em conteúdo de marca, envolvimento, informações e crescimento do negócio.",
+   "why": "Anglicismo substituído."
+  },
+  {
+   "id": 1551,
+   "fixed": "Sem resultados. Experimente um termo mais abrangente ou limpe um filtro.",
+   "why": "Texto de interface mais natural."
+  },
+  {
+   "id": 1552,
+   "fixed": "Mostrar mais 60 resultados",
+   "why": "Rótulo mais claro para leitores de ecrã."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 7007,
+  "completion_tokens": 3514,
+  "total_tokens": 10521,
+  "cost": 0.059684,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 7004,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.059684,
+   "upstream_inference_prompt_cost": 0.017516,
+   "upstream_inference_completions_cost": 0.042168
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2411,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "fixes": [
+  {
+   "id": 1574,
+   "fixed": "Demo Days, almoços da comunidade e workshops na Unicorn Factory Lisboa este mês, com contagens decrescentes em tempo real e ficheiros de calendário.",
+   "why": "Capitalização consistente do nome do formato."
+  },
+  {
+   "id": 1576,
+   "fixed": "Demo Days, almoços da comunidade e workshops nos hubs. As inscrições são feitas na Luma; acrescentamos uma contagem decrescente e um ficheiro de calendário.",
+   "why": "Capitalização consistente do nome do formato."
+  },
+  {
+   "id": 1681,
+   "fixed": "Apoio à instalação de equipas que chegam, a hubs parceiros e a summits para as que partem.",
+   "why": "Melhora o paralelismo da enumeração."
+  },
+  {
+   "id": 1726,
+   "fixed": "Captura de ecrã da página inicial oficial a 1440 × 810 píxeis: formas abstratas coloridas, um logótipo ao centro e um banner de cookies",
+   "why": "Símbolo tipográfico correto para dimensões."
+  },
+  {
+   "id": 1751,
+   "fixed": "Tabela de problemas, com deslocação horizontal em ecrãs pequenos",
+   "why": "Formulação mais clara para etiqueta descritiva."
+  },
+  {
+   "id": 1770,
+   "fixed": "Carregamento lento no computador: 479 ms até ao primeiro byte, 4,4 s até ficar interativo, 6,6 s até ao carregamento.",
+   "why": "Evita anglicismo desnecessário."
+  },
+  {
+   "id": 1773,
+   "fixed": "O diretório completo de 500 empresas é gerado no servidor e filtrado no navegador; o peso das páginas é publicado no GitHub.",
+   "why": "Evita anglicismo desnecessário."
+  },
+  {
+   "id": 1780,
+   "fixed": "Os scripts de compatibilidade para IE8 e IE9 (html5shiv, respond.js) continuam a ser carregados, com uma metaetiqueta X-UA-Compatible mal escrita.",
+   "why": "Evita anglicismo desnecessário."
+  },
+  {
+   "id": 1781,
+   "fixed": "Sem scripts de compatibilidade antigos; HTML moderno com melhoria progressiva.",
+   "why": "Evita anglicismo desnecessário."
+  },
+  {
+   "id": 1784,
+   "fixed": "Pilha tecnológica pesada: WordPress, WPBakery e LiteSpeed, com 15 scripts, 6 folhas de estilo e jQuery.",
+   "why": "Evita anglicismo desnecessário."
+  },
+  {
+   "id": 1795,
+   "fixed": "Todos os campos têm uma etiqueta visível associada ao respetivo campo.",
+   "why": "Evita anglicismo desnecessário."
+  },
+  {
+   "id": 1800,
+   "fixed": "Aparece texto em português em páginas com lang='en', sem atributo lang.",
+   "why": "Formulação gramatical mais natural."
+  },
+  {
+   "id": 1801,
+   "fixed": "Cada idioma tem as suas páginas com o atributo lang correto, e o seletor de idioma tem o seu próprio lang.",
+   "why": "Maior clareza técnica."
+  },
+  {
+   "id": 1806,
+   "fixed": "Risco de falsificação de e-mail: o DMARC está em p=none sem endereço de relatórios, e o SPF falha de forma suave (~all).",
+   "why": "Termo consistente com o restante conteúdo."
+  },
+  {
+   "id": 1818,
+   "fixed": "Nenhum dos 15 scripts usa Subresource Integrity, e 18 ligações com target=_blank não têm rel=noopener.",
+   "why": "Formulação técnica mais correta."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 7222,
+  "completion_tokens": 2252,
+  "total_tokens": 9474,
+  "cost": 0.0450775,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 7219,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0450775,
+   "upstream_inference_prompt_cost": 0.0180535,
+   "upstream_inference_completions_cost": 0.027024
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1552,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ }
+}

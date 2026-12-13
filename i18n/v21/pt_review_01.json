@@ -1,0 +1,117 @@
+{
+ "fixes": [
+  {
+   "id": "151",
+   "pt": "Já captei investimento e quero expandir internacionalmente",
+   "why": "«Ir global» é pouco natural em pt-PT."
+  },
+  {
+   "id": "156",
+   "pt": "Lance um piloto, patrocine um desafio, integre um júri ou junte-se a um hub setorial como parceiro.",
+   "why": "«Lançar um piloto» é a formulação idiomática."
+  },
+  {
+   "id": "162",
+   "pt": "Prazos atualizados em tempo real",
+   "why": "Transmite claramente que os prazos são atualizados em direto."
+  },
+  {
+   "id": "180",
+   "pt": "As empresas lançam pilotos com startups incubadas, os fundos integram júris e as universidades encaminham fundadores. Uma seleção dos parceiros listados no site oficial:",
+   "why": "«Encaminham fundadores» é mais natural neste contexto do que «enviam»."
+  },
+  {
+   "id": "181",
+   "pt": "Pausar animação dos logótipos",
+   "why": "Rótulo mais claro para leitores de ecrã."
+  },
+  {
+   "id": "182",
+   "pt": "Reproduzir animação dos logótipos",
+   "why": "Rótulo mais claro para leitores de ecrã."
+  },
+  {
+   "id": "203",
+   "pt": "260 startups atualmente no programa",
+   "why": "Ordem de palavras mais natural."
+  },
+  {
+   "id": "204",
+   "pt": "Pesquisar as 500 startups",
+   "why": "Evita ambiguidade sobre o que é pesquisado."
+  },
+  {
+   "id": "206",
+   "pt": "Nas suas palavras",
+   "why": "Expressão idiomática para «In their words»."
+  },
+  {
+   "id": "214",
+   "pt": "Demo Days, almoços da comunidade e workshops. A maioria é gratuita; as inscrições são feitas na Luma.",
+   "why": "Formulação mais natural e completa."
+  },
+  {
+   "id": "225",
+   "pt": "Quatro admissões para incubação por ano, candidaturas setoriais todo o ano e seis hubs com adesão a qualquer momento.",
+   "why": "Evita os calques pouco naturais «entradas de incubação» e «aceitam membros todos os dias»."
+  },
+  {
+   "id": "226",
+   "pt": "A plataforma de startups da Câmara Municipal de Lisboa, redesenhada como proposta aberta. Incubação a partir de 90 € por mês, um programa global para scaleups, seis hubs setoriais e 500 startups.",
+   "why": "«A partir de» corresponde melhor a «from» e «para scaleups» corrige a construção."
+  },
+  {
+   "id": "252",
+   "pt": "Mission Carbon 0",
+   "why": "O nome do programa deve manter-se inalterado."
+  },
+  {
+   "id": "273",
+   "pt": "Mensalidade",
+   "why": "«Adesão» não designa claramente o valor mensal."
+  },
+  {
+   "id": "276",
+   "pt": "120 € de inscrição վճamento único",
+   "why": "Indica corretamente que se trata de um pagamento único."
+  },
+  {
+   "id": "287",
+   "pt": "O que inclui",
+   "why": "Formulação mais natural e impessoal para esta secção."
+  },
+  {
+   "id": "292",
+   "pt": "Quatro períodos de admissão por ano",
+   "why": "«Entradas» é um calque pouco natural para «intakes»."
+  },
+  {
+   "id": "293",
+   "pt": "A edição de inverno fechou a 1 de dezembro. O próximo período de candidaturas está destacado.",
+   "why": "Evita a construção pouco fluida «a próxima a que se candidatar»."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 5512,
+  "completion_tokens": 3109,
+  "total_tokens": 8621,
+  "cost": 0.0510865,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 5509,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0510865,
+   "upstream_inference_prompt_cost": 0.0137785,
+   "upstream_inference_completions_cost": 0.037308
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2414,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ }
+}

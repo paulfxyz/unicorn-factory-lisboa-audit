@@ -1,0 +1,62 @@
+{
+ "fixes": [
+  {
+   "id": 541,
+   "fixed": "After the deadline, the team reviews every application for fit and readiness.",
+   "why": "Missing comma after introductory phrase."
+  },
+  {
+   "id": 545,
+   "fixed": "€120 one-off, then €90 + VAT a month for at least 12 months.",
+   "why": "Clearer wording."
+  },
+  {
+   "id": 579,
+   "fixed": "The main district: an open-innovation campus in the old army bakery, shared daily by founders, freelancers, startups, scaleups, big companies and the neighbourhood.",
+   "why": "Hyphenate compound modifier."
+  },
+  {
+   "id": 608,
+   "fixed": "Both have a minimum term of 12 months, with a €120 enrolment fee. Incubation and Scaling Up participants get Immersion free while their program runs.",
+   "why": "Correct grammar and improve clarity."
+  },
+  {
+   "id": 750,
+   "fixed": "We help protect against external natural disasters, such as fire and floods, with early detection.",
+   "why": "Correct grammar and capitalisation."
+  },
+  {
+   "id": 762,
+   "fixed": "ALStudio.ai, your AI creative OS for scalable, consistent content production.",
+   "why": "Remove stray space and correct capitalisation."
+  },
+  {
+   "id": 768,
+   "fixed": "AI operations platform that monitors, fixes and optimises EV charging networks 24/7",
+   "why": "Use British English spelling."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 5210,
+  "completion_tokens": 786,
+  "total_tokens": 5996,
+  "cost": 0.0224555,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 5207,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0224555,
+   "upstream_inference_prompt_cost": 0.0130235,
+   "upstream_inference_completions_cost": 0.009432
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 516,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ }
+}

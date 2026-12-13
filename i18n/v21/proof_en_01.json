@@ -1,0 +1,57 @@
+{
+ "fixes": [
+  {
+   "id": 276,
+   "fixed": "AI is here. Find where to place your people.",
+   "why": "Missing infinitive makes the sentence awkward."
+  },
+  {
+   "id": 302,
+   "fixed": "Demo days, community lunches and workshops. Most are free; registration is on Luma.",
+   "why": "More natural phrasing."
+  },
+  {
+   "id": 324,
+   "fixed": "Four incubation intakes a year, sector calls all year round and six hubs that accept members any day.",
+   "why": "Clearer wording."
+  },
+  {
+   "id": 338,
+   "fixed": "An independent, unsolicited redesign proposal by Paul Fleury. Not affiliated with or endorsed by Unicorn Factory Lisboa or the City of Lisbon. Program facts, prices and dates are taken from unicornfactorylisboa.com on 13 December 2026; always confirm on the official site before applying.",
+   "why": "Uses the required terminology."
+  },
+  {
+   "id": 371,
+   "fixed": "Sector programs built with industry partners around real challenges, each with its own timeline and selection process.",
+   "why": "Missing noun."
+  },
+  {
+   "id": 450,
+   "fixed": "You've raised a round or you're generating revenue and need to grow your team and your metrics.",
+   "why": "Improves grammatical clarity."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 5227,
+  "completion_tokens": 759,
+  "total_tokens": 5986,
+  "cost": 0.022174,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 5224,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.022174,
+   "upstream_inference_prompt_cost": 0.013066,
+   "upstream_inference_completions_cost": 0.009108
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 516,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ }
+}

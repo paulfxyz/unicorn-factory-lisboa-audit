@@ -1,0 +1,132 @@
+{
+ "fixes": [
+  {
+   "id": 780,
+   "fixed": "A primeira equipa de desportos eletrónicos certificada como neutra em carbono, bicampeã europeia de FIFA",
+   "why": "Termo em português."
+  },
+  {
+   "id": 781,
+   "fixed": "CleanTech, Desportos eletrónicos, Videojogos · Portugal",
+   "why": "Termo em português."
+  },
+  {
+   "id": 782,
+   "fixed": "Plataforma de go-to-market com IA que encontra oportunidades de venda B2B com sinais próprios",
+   "why": "Formulação mais natural."
+  },
+  {
+   "id": 831,
+   "fixed": "Envios e logística de comércio eletrónico para mais de 8000 comerciantes na América Latina",
+   "why": "Termo em português."
+  },
+  {
+   "id": 835,
+   "fixed": "Inteligência de retalho que combina auditores no terreno e aprendizagem automática para evitar roturas de stock",
+   "why": "Termo em português."
+  },
+  {
+   "id": 837,
+   "fixed": "Assistentes de IA para apoio ao cliente e envolvimento em marcas B2C e comércio eletrónico",
+   "why": "Termo em português."
+  },
+  {
+   "id": 868,
+   "fixed": "Combina fabrico avançado e aprendizagem automática para revolucionar a indústria biotecnológica.",
+   "why": "Termo em português."
+  },
+  {
+   "id": 874,
+   "fixed": "Uma app e um único início de sessão para mensagens, compras, viagens e banca, com privacidade incluída",
+   "why": "Termo em português."
+  },
+  {
+   "id": 884,
+   "fixed": "Segmentação de públicos e personalização com IA que ajudam as marcas de comércio eletrónico a crescer",
+   "why": "Termo em português."
+  },
+  {
+   "id": 891,
+   "fixed": "Compilador e PaaS nativos de LLM para geração de aplicações de produção",
+   "why": "Termo em português."
+  },
+  {
+   "id": 916,
+   "fixed": "Software para criar visitas virtuais imersivas e narrativas envolventes",
+   "why": "Termo em português."
+  },
+  {
+   "id": 925,
+   "fixed": "Plataforma de dados para inteligência artificial e aprendizagem automática.",
+   "why": "Termo em português."
+  },
+  {
+   "id": 939,
+   "fixed": "Serviço de lavandaria doméstica a pedido, marcado através de app ou site.",
+   "why": "Termo em português."
+  },
+  {
+   "id": 953,
+   "fixed": "Plataforma de código aberto para executar IA generativa de forma privada, localmente ou nas próprias instalações.",
+   "why": "Termos em português."
+  },
+  {
+   "id": 970,
+   "fixed": "Sites concebidos prioritariamente para IA, criados para conquistar clientes através do ChatGPT, Gemini e da pesquisa moderna.",
+   "why": "Formulação mais natural."
+  },
+  {
+   "id": 987,
+   "fixed": "Neurotecnologia vestível que mede e melhora a forma e o desempenho cerebral.",
+   "why": "Termo em português."
+  },
+  {
+   "id": 999,
+   "fixed": "Capital de maneio com base em titularização para empresas em crescimento.",
+   "why": "Brazilianismo."
+  },
+  {
+   "id": 1008,
+   "fixed": "Soluções de fluxos de trabalho acessíveis e tudo-em-um.",
+   "why": "Termo em português."
+  },
+  {
+   "id": 1014,
+   "fixed": "Promoção de conteúdos com IA que automatiza clipes curtos e artigos.",
+   "why": "Ortografia em português."
+  },
+  {
+   "id": 1017,
+   "fixed": "Plataforma de jogos instantâneos que leva jogos a milhares de milhões de jogadores, sem necessidade de transferência.",
+   "why": "Termo em português."
+  },
+  {
+   "id": 1031,
+   "fixed": "Criamos a camada de orquestração que impulsiona agências de viagens.",
+   "why": "Formulação mais natural."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 6849,
+  "completion_tokens": 3301,
+  "total_tokens": 10150,
+  "cost": 0.056733,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 6846,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.056733,
+   "upstream_inference_prompt_cost": 0.017121,
+   "upstream_inference_completions_cost": 0.039612
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2588,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ }
+}

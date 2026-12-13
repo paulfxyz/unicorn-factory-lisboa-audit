@@ -1,0 +1,102 @@
+{
+ "fixes": [
+  {
+   "id": 540,
+   "fixed": "Grande ou em rápido crescimento, com espaço para se internacionalizar.",
+   "why": "Regência verbal."
+  },
+  {
+   "id": 546,
+   "fixed": "Depois do prazo, a equipa analisa todas as candidaturas quanto à adequação e maturidade.",
+   "why": "Crase obrigatória."
+  },
+  {
+   "id": 557,
+   "fixed": "Explique por que razão é o momento certo e por que razão a sua equipa é a indicada.",
+   "why": "Frase incompleta."
+  },
+  {
+   "id": 562,
+   "fixed": "Ficam com participação no capital?",
+   "why": "Formulação mais clara."
+  },
+  {
+   "id": 567,
+   "fixed": "Não. Pode candidatar-se antes de a constituir.",
+   "why": "Falta o pronome referente à empresa."
+  },
+  {
+   "id": 589,
+   "fixed": "Para startups, empresas e investigadores de IA, aprendizagem automática e ciência de dados, com escritórios em Alvalade, workshops e eventos com empresas e universidades.",
+   "why": "Anglicismo dispensável."
+  },
+  {
+   "id": 595,
+   "fixed": "Tecnologia climática, energia limpa, mobilidade, resíduos e economia circular, também no Rossio, com Demo Days junto de empresas parceiras.",
+   "why": "Anglicismo traduzido e capitalização consistente."
+  },
+  {
+   "id": 605,
+   "fixed": "Eventos exclusivos para membros, workshops, apresentações e um canal da comunidade.",
+   "why": "Anglicismo dispensável."
+  },
+  {
+   "id": 615,
+   "fixed": "Eventos para membros, workshops técnicos, Expert Circle, Demo Days, office hours com parceiros, benefícios e o boletim informativo do hub.",
+   "why": "Capitalização consistente e anglicismo dispensável."
+  },
+  {
+   "id": 618,
+   "fixed": "Tudo o que inclui o Immersion, mais cinco dias de coworking por mês e acesso ao espaço de eventos, caso a caso.",
+   "why": "Anglicismo dispensável."
+  },
+  {
+   "id": 727,
+   "fixed": "Visitar o site",
+   "why": "Rótulo de ligação mais claro."
+  },
+  {
+   "id": 735,
+   "fixed": "Um agente quantitativo de IA que permite aos investidores criar, testar e automatizar as suas estratégias.",
+   "why": "Construção frásica incorreta."
+  },
+  {
+   "id": 756,
+   "fixed": "Uma câmara com IA concebida para criadores de conteúdos e para a fotografia moderna",
+   "why": "Uso preferencial em pt-PT."
+  },
+  {
+   "id": 758,
+   "fixed": "Marca portuguesa de saúde e longevidade para a saúde intestinal, energia e desempenho.",
+   "why": "Anglicismo dispensável."
+  },
+  {
+   "id": 772,
+   "fixed": "O AnalyzeWare automatiza a análise de negócio e fornece informações estratégicas com IA em minutos.",
+   "why": "Anglicismo dispensável."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 5702,
+  "completion_tokens": 3429,
+  "total_tokens": 9131,
+  "cost": 0.0554015,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 5699,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0554015,
+   "upstream_inference_prompt_cost": 0.0142535,
+   "upstream_inference_completions_cost": 0.041148
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2894,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ }
+}

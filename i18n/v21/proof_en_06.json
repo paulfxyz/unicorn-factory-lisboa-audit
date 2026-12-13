@@ -1,0 +1,57 @@
+{
+ "fixes": [
+  {
+   "id": 1571,
+   "fixed": "Source: the official directory API, accessed on 13 December 2026. We merged duplicate labels (USA and United States, Retail Tech and RetailTech, Mobility Tech and MobilityTech, Media Tech and MediaTech). 78 entries list no country on the official site.",
+   "why": "More idiomatic source wording."
+  },
+  {
+   "id": 1586,
+   "fixed": "Christmas Atelier: My First Startup",
+   "why": "Remove unclear leading punctuation from label."
+  },
+  {
+   "id": 1691,
+   "fixed": "Visits and learning expeditions",
+   "why": "Remove unclear leading punctuation from label."
+  },
+  {
+   "id": 1694,
+   "fixed": "Host an event",
+   "why": "Remove unclear leading punctuation from label."
+  },
+  {
+   "id": 1696,
+   "fixed": "Workspace",
+   "why": "Remove unclear leading punctuation from label."
+  },
+  {
+   "id": 1699,
+   "fixed": "Join the network",
+   "why": "Remove unclear leading punctuation from label."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 6498,
+  "completion_tokens": 1511,
+  "total_tokens": 8009,
+  "cost": 0.0343755,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 6495,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0343755,
+   "upstream_inference_prompt_cost": 0.0162435,
+   "upstream_inference_completions_cost": 0.018132
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1317,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ }
+}

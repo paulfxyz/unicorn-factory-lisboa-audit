@@ -229,7 +229,7 @@
    "sev": "high",
    "pillar": "5_seo_geo",
    "finding": "No JSON-LD on the home page despite an SEO plugin being installed.",
-   "fix": "Organization, WebSite, Event, FAQPage, Service, Place, ItemList and BreadcrumbList data where they apply."
+   "fix": "Organization, WebSite, Event, FAQPage, Service, Place, ItemList and BreadcrumbList data, where applicable."
   },
   {
    "id": "G2",
@@ -249,8 +249,8 @@
    "id": "G4",
    "sev": "high",
    "pillar": "5_seo_geo",
-   "finding": "lang='en' is paired with og:locale pt_PT, there are no hreflang tags and /pt/ redirects to English.",
-   "fix": "Matching lang, og:locale and hreflang pairs, including x-default."
+   "finding": "lang='en' is paired with og:locale pt_PT; there are no hreflang tags and /pt/ redirects to English.",
+   "fix": "Matching lang and og:locale values, plus hreflang pairs, including x-default."
   },
   {
    "id": "G5",
@@ -271,7 +271,7 @@
    "sev": "low",
    "pillar": "5_seo_geo",
    "finding": "The social image alt is 'Homepage' and the image is WebP only.",
-   "fix": "A 1200×630 PNG card per language with a descriptive alt."
+   "fix": "A 1200×630 PNG card per language with descriptive alt text."
   },
   {
    "id": "C1",
@@ -363,7 +363,7 @@
    "id": "D5",
    "sev": "high",
    "pillar": "1_design_branding",
-   "finding": "O menu expõe URLs em bruto do WordPress (?page_id=438, ?page_id=442) e lista 'Scaling Up' duas vezes.",
+   "finding": "O menu expõe URLs em bruto do WordPress (?page_id=438, ?page_id=442) e lista «Scaling Up» duas vezes.",
    "fix": "Endereços legíveis em dois idiomas e uma única entrada por destino."
   },
   {
@@ -384,7 +384,7 @@
    "id": "P1",
    "sev": "high",
    "pillar": "2_compatibility",
-   "finding": "Carregamento lento em desktop: 479 ms até ao primeiro byte, 4,4 s até ficar interativo, 6,6 s até ao carregamento.",
+   "finding": "Carregamento lento no computador: 479 ms até ao primeiro byte, 4,4 s até ficar interativo, 6,6 s até ao carregamento.",
    "fix": "HTML estático, sem framework, uma folha de estilos e um script diferido."
   },
   {
@@ -392,7 +392,7 @@
    "sev": "high",
    "pillar": "2_compatibility",
    "finding": "HTML pesado: 195 KB na página inicial e 1,25 MB em /startups/.",
-   "fix": "O diretório completo de 500 empresas é renderizado no servidor e filtrado no navegador; o peso das páginas é publicado no GitHub."
+   "fix": "O diretório completo de 500 empresas é gerado no servidor e filtrado no navegador; o peso das páginas é publicado no GitHub."
   },
   {
    "id": "P3",
@@ -405,7 +405,7 @@
    "id": "P4",
    "sev": "critical",
    "pillar": "2_compatibility",
-   "finding": "Duas ligações do menu principal devolvem 404: 'Scaling Up' e 'Soft Landing Program'.",
+   "finding": "Duas ligações do menu principal devolvem 404: «Scaling Up» e 'Soft Landing Program'.",
    "fix": "Todas as ligações do menu são verificadas na compilação."
   },
   {
@@ -419,8 +419,8 @@
    "id": "P6",
    "sev": "low",
    "pillar": "2_compatibility",
-   "finding": "Os shims para IE8 e IE9 (html5shiv, respond.js) continuam a ser carregados, com uma metaetiqueta X-UA-Compatible mal escrita.",
-   "fix": "Sem shims antigos; HTML moderno com melhoria progressiva."
+   "finding": "Os scripts de compatibilidade para IE8 e IE9 (html5shiv, respond.js) continuam a ser carregados, com uma metaetiqueta X-UA-Compatible mal escrita.",
+   "fix": "Sem scripts de compatibilidade antigos; HTML moderno com melhoria progressiva."
   },
   {
    "id": "P7",
@@ -433,7 +433,7 @@
    "id": "P8",
    "sev": "medium",
    "pillar": "2_compatibility",
-   "finding": "Stack pesada: WordPress, WPBakery e LiteSpeed, com 15 scripts, 6 folhas de estilo e jQuery.",
+   "finding": "Pilha tecnológica pesada: WordPress, WPBakery e LiteSpeed, com 15 scripts, 6 folhas de estilo e jQuery.",
    "fix": "Dois pequenos scripts próprios e uma folha de estilos."
   },
   {
@@ -469,7 +469,7 @@
    "sev": "high",
    "pillar": "3_accessibility",
    "finding": "Três dos cinco campos de formulário visíveis não têm etiqueta.",
-   "fix": "Todos os campos têm uma etiqueta visível associada ao respetivo input."
+   "fix": "Todos os campos têm uma etiqueta visível associada ao respetivo campo."
   },
   {
    "id": "A6",
@@ -489,8 +489,8 @@
    "id": "A8",
    "sev": "medium",
    "pillar": "3_accessibility",
-   "finding": "Aparece texto em português dentro de páginas lang='en', sem atributo lang.",
-   "fix": "Cada idioma tem as suas páginas com o lang correto, e o seletor de idioma tem o seu próprio lang."
+   "finding": "Aparece texto em português em páginas com lang='en', sem atributo lang.",
+   "fix": "Cada idioma tem as suas páginas com o atributo lang correto, e o seletor de idioma tem o seu próprio lang."
   },
   {
    "id": "S1",
@@ -510,7 +510,7 @@
    "id": "S3",
    "sev": "high",
    "pillar": "4_security_passive",
-   "finding": "Risco de falsificação de email: o DMARC está em p=none sem endereço de relatórios, e o SPF falha de forma suave (~all).",
+   "finding": "Risco de falsificação de e-mail: o DMARC está em p=none sem endereço de relatórios, e o SPF falha de forma suave (~all).",
    "fix": "Recomendado: DMARC em quarantine e depois reject, com relatórios rua, e SPF -all."
   },
   {
@@ -552,7 +552,7 @@
    "id": "S9",
    "sev": "low",
    "pillar": "4_security_passive",
-   "finding": "Nenhum dos 15 scripts usa Subresource Integrity, e 18 ligações target=_blank não têm rel=noopener.",
+   "finding": "Nenhum dos 15 scripts usa Subresource Integrity, e 18 ligações com target=_blank não têm rel=noopener.",
    "fix": "Sem scripts de terceiros; as ligações externas abrem no mesmo separador."
   },
   {
@@ -560,7 +560,7 @@
    "sev": "high",
    "pillar": "5_seo_geo",
    "finding": "Sem JSON-LD na página inicial, apesar de haver um plugin de SEO instalado.",
-   "fix": "Dados Organization, WebSite, Event, FAQPage, Service, Place, ItemList e BreadcrumbList onde se aplicam."
+   "fix": "Dados estruturados Organization, WebSite, Event, FAQPage, Service, Place, ItemList e BreadcrumbList onde se aplicam."
   },
   {
    "id": "G2",
@@ -574,7 +574,7 @@
    "sev": "critical",
    "pillar": "5_seo_geo",
    "finding": "Um desafio anti-bot responde a clientes sem JavaScript com uma página \"One moment, please\" de 12 KB, até para robots.txt e sitemap.xml, escondendo o site dos motores de pesquisa com IA e das pré-visualizações de ligações.",
-   "fix": "Páginas estáticas simples para todos os clientes. Nota: a proteção anti-bot da própria SiteGround também tem de ser desligada para o domínio desta proposta."
+   "fix": "Páginas estáticas simples para todos os clientes. Nota: a proteção antibot da própria SiteGround também tem de ser desativada para o domínio desta proposta."
   },
   {
    "id": "G4",
@@ -601,7 +601,7 @@
    "id": "G7",
    "sev": "low",
    "pillar": "5_seo_geo",
-   "finding": "O alt da imagem social é \"Homepage\" e a imagem só está disponível em WebP.",
+   "finding": "O texto alternativo da imagem social é «Homepage» e a imagem só está disponível em WebP.",
    "fix": "Um cartão PNG de 1200×630 por idioma, com alt descritivo."
   },
   {
@@ -622,7 +622,7 @@
    "id": "C3",
    "sev": "high",
    "pillar": "6_content",
-   "finding": "A Incubação mostra 'Applications open until 1 December 2026' a 13 de dezembro.",
+   "finding": "A Incubação mostra «Applications open until 1 December 2026» a 13 de dezembro.",
    "fix": "Os prazos são datas nos dados, por isso as candidaturas expiradas aparecem riscadas e são movidas automaticamente."
   },
   {
@@ -651,13 +651,13 @@
    "sev": "medium",
    "pillar": "6_content",
    "finding": "A segunda edição da LX Circular é anunciada como 'LX Circular I Demo Day'.",
-   "fix": "O evento tem o nome do que realmente é, com a discrepância assinalada."
+   "fix": "O evento tem o nome que corresponde ao que realmente é, com a discrepância assinalada."
   },
   {
    "id": "C8",
    "sev": "low",
    "pillar": "6_content",
-   "finding": "O cartão da Summer School 2027 diz \"… and more 2026\" e a secção \"Os nossos prémios\" é um título vazio.",
+   "finding": "O cartão da Summer School 2027 diz «… and more 2026» e a secção «Our Awards» é um título vazio.",
    "fix": "Datas geradas a partir dos dados; sem secções vazias."
   }
  ]

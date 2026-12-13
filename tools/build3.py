@@ -10,22 +10,28 @@ import build as b
 from build import e, url, absu, LOGO, BOARD, THEMATIC, HUBS, EVENTS, EVKEY, STARTUPS, FINDINGS, AUDIT, fmt_date, seg, ico, norm, osm, APPLY_INC, REPO, BASE, BUILD_DATE, LOC, LANGS, C, SLUG, ORDER
 
 VERSION = "2.1"
-L = C["en"]; M = L["meta"]
+LANG = "en"; L = C["en"]; M = L["meta"]
 MEDIA = os.path.join(ROOT, "media")
 PSZ = json.load(open(os.path.join(MEDIA, "ufl", "sizes.json")))
 from PIL import Image
 LSZ = {f[:-5]: Image.open(os.path.join(MEDIA, "logos", f)).size for f in os.listdir(os.path.join(MEDIA, "logos")) if f.endswith(".webp")}
+
+CREDITS = "Photos © Unicorn Factory Lisboa and Beato Innovation District (photographers Carla Pires, Laís Pereira, André Vieira, Andreia Mayer); archive photos of the Manutenção Militar courtesy of the Beato Innovation District. Partner, program and award logos © their owners. All are reproduced only to illustrate this unsolicited proposal."
 
 def h(b_): return hashlib.sha256(b_).hexdigest()[:10]
 SRC = {k: open(os.path.join(ROOT, "src", k), "rb").read() for k in ("styles3.css", "app3.js", "boot3.js")}
 HASH = {k: h(v) for k, v in SRC.items()}
 
 # ---------- media helpers ----------
+LCP = None
 def pic(name, alt, cls="", sizes="100vw", eager=False):
     w, hh = PSZ[name]; w9 = min(960, w); h9 = round(hh * w9 / w)
     load = 'fetchpriority="high"' if eager else 'loading="lazy"'
     c = f' class="{cls}"' if cls else ""
-    return f'<img{c} src="/assets/img/ufl/{name}-1920.webp" srcset="/assets/img/ufl/{name}-960.webp {w9}w, /assets/img/ufl/{name}-1920.webp {w}w" sizes="{sizes}" width="{w}" height="{hh}" alt="{e(alt)}" {load} decoding="async">'
+    ss = ", ".join(f"/assets/img/ufl/{name}-{v}.webp {v}w" for v in (640, 960, 1280) if v < w) + f", /assets/img/ufl/{name}-1920.webp {w}w"
+    global LCP
+    if eager: LCP = (ss, sizes)
+    return f'<img{c} src="/assets/img/ufl/{name}-1920.webp" srcset="{ss}" sizes="{sizes}" width="{w}" height="{hh}" alt="{e(alt)}" {load} decoding="async">'
 
 def logo(name, alt, cls="lg"):
     w, hh = LSZ[name]
@@ -51,7 +57,7 @@ PARTNERS = [  # (file, name)
 ]
 AWARDS = [
     ("78d84a991c4b9f4e47f473afe1f5eb25c8fdcabc-320x268", "European Capital of Innovation Awards 2023", "Lisbon, European Capital of Innovation 2023"),
-    ("d30a589d941ae60973ea5c4697212076d5b89026-320x172", "Financial Times, Europe's Leading Start-Up Hubs 2024, Top 10 in Europe", "Top 10 start-up hubs in Europe, Financial Times 2024"),
+    ("d30a589d941ae60973ea5c4697212076d5b89026-320x172", "Financial Times, Europe's Leading Start-Up Hubs 2024, Top 10 in Europe", "Top 10 startup hubs in Europe, Financial Times 2024"),
     ("be15b301e8613f83a6709f326f4565cc9fc5340d-320x320", "Startup Ecosystem Rising Star award", "Startup Ecosystem Rising Star"),
     ("logo-eepa2025-scaled-320x320", "European Enterprise Promotion Awards 2025", "European Enterprise Promotion Awards 2025"),
 ]
@@ -64,31 +70,55 @@ HUBPIC = {"beato": ("street", "Hub Criativo do Beato: the old army bakery's silo
           "gaming": ("gaming", "gaminghub mural with game characters")}
 PROGLOGO = {"Global ScalingUp": "prog-gsu", "Mission Carbon 0": "prog-mc0", "From Start to Table": "prog-fstt"}
 
+def cname(c): return b.COUNTRY_PT.get(c, c) if LANG == "pt" else c
+def iname(i): return b.IND_PT.get(i, i) if LANG == "pt" else i
+def blurb(st): return b.BLURB_PT.get(st["s"], st.get("b") or "") if LANG == "pt" else (st.get("b") or "")
+def evloc(loc): return L["ev_loc"].get(loc, loc) if LANG == "pt" else loc
+def haddr(key, addr): return L["hub_addr"].get(key, addr) if addr else None
+def hpartners(key, partners): return L["hub_partners"].get(key, partners)
+JSX = {"a_link": "Link", "a_button": "Button", "a_heading": "Heading level {n}", "a_image": "Image", "a_field": "Field", "a_on": "on", "a_off": "off",
+ "r_pause_l": "Pause reading (Alt+R)", "r_play_l": "Read the page aloud (Alt+R)", "r_done": "Finished reading the page.", "r_stopped": "Reading stopped.",
+ "r_at": "Reading {i} of {n}.", "r_paused": "Paused at {i} of {n}. Press play to continue.", "r_idle": "Not reading.",
+ "r_describe": "This page is {t}. It has {n} sections: {s}. There are {l} links. Press Alt R to read the page, Alt H to jump between headings, Alt A for accessibility options.",
+ "a_count": "{n} active", "a_one": "1 active", "a_none": "none active", "r_pause_b": "Pause", "r_play_b": "Read page", "a_ison": "{x} on", "a_isoff": "{x} off",
+ "a_size": "Text size {n} percent", "a_pre_on": "{x} profile on", "a_pre_off": "{x} profile off", "a_reset": "All accessibility settings reset",
+ "r_select": "Select some text on the page first, then press this button.", "r_voice": "This is the selected voice.", "r_rate": "Reading speed changed.",
+ "r_vol": "Volume {n} percent.", "r_page": "Page: {t}. Press Alt R to read it aloud.", "r_default": "Device default"}
+def OTHER(): return "pt" if LANG == "en" else "en"
+STR_PT = json.load(open(os.path.join(HERE, "strings3_pt.json"), encoding="utf-8")) if os.path.exists(os.path.join(HERE, "strings3_pt.json")) else {}
+def T(s):
+    """Hard-coded v2.1 copy: English source, Portuguese from tools/strings3_pt.json."""
+    return STR_PT.get(s, s) if LANG == "pt" else s
+def lang_link(page):
+    o = OTHER()
+    lab = "EN, read in English" if o == "en" else "PT, ler em português"
+    return f'<a class="lang" href="{url(o, page)}" hreflang="{LOC[o]}" lang="{LOC[o]}" aria-label="{lab}">{o.upper()}</a>'
+
 # ---------- chrome ----------
 GEAR = b.GEAR
 NAV = ["programs", "incubation", "hubs", "startups", "events", "education", "about"]
 
 def head(page, title, desc, ld):
-    hre = "".join(f'<link rel="alternate" hreflang="{LOC[l]}" href="{absu(l, page)}">' for l in LANGS) + f'<link rel="alternate" hreflang="x-default" href="{absu("en", page)}">'
-    i18n = json.dumps(L["js"], ensure_ascii=False)
+    hre = "".join(f'<link rel="alternate" hreflang="{LOC[l]}" href="{absu(l, page)}">' for l in LANGS) + f'<link rel="alternate" hreflang="x-default" href="{absu(LANG, page)}">'
+    i18n = json.dumps({**L["js"], **{k: T(v) for k, v in JSX.items()}}, ensure_ascii=False)
     dl = json.dumps([{"name": x[1], "end": x[4]} for x in BOARD if x[4]], ensure_ascii=False)
-    lds = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in b.proposal_ld("en", page, title, desc, ld))
+    lds = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in b.proposal_ld(LANG, page, title, desc, ld))
     return f'''<!doctype html>
-<html lang="en" data-theme="system" data-size="0" data-motion="auto" data-contrast="normal">
+<html lang="{LOC[LANG]}" data-theme="system" data-size="0" data-motion="auto" data-contrast="normal">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
-<link rel="canonical" href="{absu("en", page)}">
+<link rel="canonical" href="{absu(LANG, page)}">
 {hre}
 <meta name="theme-color" content="#0d0d0d">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{e(M["site"])}">
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
-<meta property="og:url" content="{absu("en", page)}">
-<meta property="og:locale" content="en_GB"><meta property="og:locale:alternate" content="pt_PT">
+<meta property="og:url" content="{absu(LANG, page)}">
+<meta property="og:locale" content="{"pt_PT" if LANG == "pt" else "en_GB"}"><meta property="og:locale:alternate" content="{"en_GB" if LANG == "pt" else "pt_PT"}">
 <meta property="og:image" content="{BASE}/assets/img/og.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Unicorn Factory Lisboa redesign proposal">
@@ -98,6 +128,7 @@ def head(page, title, desc, ld):
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+{f'<link rel="preload" as="image" imagesrcset="{LCP[0]}" imagesizes="{LCP[1]}" fetchpriority="high">' if LCP else ""}
 <link rel="stylesheet" href="/assets/v3/styles.css?v={HASH["styles3.css"]}">
 <script src="/assets/v3/boot.js?v={HASH["boot3.js"]}"></script>
 <script src="/assets/v3/app.js?v={HASH["app3.js"]}" defer></script>
@@ -107,18 +138,19 @@ def head(page, title, desc, ld):
 </head>'''
 
 def header(page):
-    navs = "".join(f'<li><a href="{url("en", p)}"{" aria-current=\"page\"" if p == page else ""}>{e(L["nav"][p])}</a></li>' for p in NAV)
+    navs = "".join(f'<li><a href="{url(LANG, p)}"{" aria-current=\"page\"" if p == page else ""}>{e(L["nav"][p])}</a></li>' for p in NAV)
     return f'''<body class="pg-{page}">
 <a class="skip" href="#main">{e(M["skip"])}</a>
-<div class="notice" role="region" aria-label="About this site"><p><b>Independent redesign proposal</b><span class="nd"> by Paul Fleury, not the official Unicorn Factory Lisboa site.</span> <a href="{url("en", "audit")}">Read the audit</a> · <a href="https://unicornfactorylisboa.com/">Official site ↗</a></p><button class="x" type="button" aria-label="{e(M["proposal_close"])}">×</button></div>
+<div class="notice" role="region" aria-label="About this site"><p><b>Independent redesign proposal</b><span class="nd"> by Paul Fleury, not the official Unicorn Factory Lisboa site.</span> <a href="{url(LANG, "audit")}">Read the audit</a> · <a href="https://unicornfactorylisboa.com/">Official site ↗</a></p><button class="x" type="button" aria-label="{e(M["proposal_close"])}">×</button></div>
 <header class="hdr">
-<a class="logo" href="{url("en", "home")}" aria-label="Unicorn Factory Lisboa, {e(L["nav"]["home"])}">{LOGO}</a>
+<a class="logo" href="{url(LANG, "home")}" aria-label="Unicorn Factory Lisboa, {e(L["nav"]["home"])}">{LOGO}</a>
 <nav class="nav" aria-label="Main"><ul>{navs}</ul></nav>
 <div class="hdr-r">
-<a class="lang" href="{url("pt", page)}" hreflang="pt-PT" lang="pt-PT" aria-label="PT, ler em português">PT</a>
+<a class="ver" href="/v2{url(LANG, page)}" aria-label="{e(T("Switch to the vibrant 2.0 design"))}"><span class="ver-l">{e(T("Vibrant"))} </span>2.0</a>
+{lang_link(page)}
 <button class="ib" type="button" data-open-settings aria-haspopup="dialog" aria-expanded="false" aria-controls="settings" aria-label="{e(M["settings"])}">{GEAR}</button>
 <button class="ib menu-b" type="button" data-open-menu aria-haspopup="dialog" aria-expanded="false" aria-controls="menu"><span class="bars" aria-hidden="true"></span><span class="vh">{e(M["menu"])}</span></button>
-<a class="btn btn-pink btn-sm" href="{url("en", "programs")}#open">{e(M["apply"])}</a>
+<a class="btn btn-pink btn-sm" href="{url(LANG, "programs")}#open">{e(M["apply"])}</a>
 </div>
 </header>
 {menu(page)}{settings3(page)}'''
@@ -211,7 +243,7 @@ def a11y3():
 <filter id="cb-tritan"><feColorMatrix type="matrix" values="0.95 0.05 0 0 0 0 0.433 0.567 0 0 0 0.475 0.525 0 0 0 0 0 1 0"/></filter>
 <filter id="cb-achro"><feColorMatrix type="matrix" values="0.299 0.587 0.114 0 0 0.299 0.587 0.114 0 0 0.299 0.587 0.114 0 0 0 0 0 1 0"/></filter></defs></svg>
 <dialog class="a11y" id="a11y" aria-labelledby="a11y-h">
-<header><span class="ic">{ico("person")}</span><div><h2 id="a11y-h">Accessibility</h2><p>{len(A11Y_KEYS) + 4} options · <span data-a11y-count>none active</span></p></div><button class="x" type="button" data-close aria-label="Close accessibility options">×</button></header>
+<header><span class="ic">{ico("person")}</span><div><h2 id="a11y-h">Accessibility</h2><p>{e(T("{n} options").replace("{n}", str(len(A11Y_KEYS) + 4)))} · <span data-a11y-count>{e(T("none active"))}</span></p></div><button class="x" type="button" data-close aria-label="Close accessibility options">×</button></header>
 <div class="in">
 <label class="find" for="a11y-find"><span class="vh">Find an option</span><input id="a11y-find" type="search" placeholder="Find an option, e.g. contrast" autocomplete="off"></label>
 <section class="ag" aria-labelledby="a11y-pre"><h3 class="lab" id="a11y-pre">One-tap profiles</h3><div class="pre">{pres}</div></section>
@@ -224,24 +256,26 @@ def a11y3():
 </dialog>'''
 
 def settings3(page):
-    S = C["en"]["settings"]
-    langs = f'<a class="btn btn-ink btn-sm" href="{url("en", page)}" aria-current="true">English</a><a class="btn btn-line btn-sm" href="{url("pt", page)}" hreflang="pt-PT" lang="pt-PT">Português</a>'
+    S = C[LANG]["settings"]
+    langs = "".join(f'<a class="btn {"btn-ink" if l == LANG else "btn-line"} btn-sm" href="{url(l, page)}" hreflang="{LOC[l]}" lang="{LOC[l]}"{" aria-current=\"true\"" if l == LANG else ""}>{"English" if l == "en" else "Português"}</a>' for l in LANGS)
+    langs += f'</div></fieldset><fieldset><legend>{e(T("Design"))}</legend><div class="row"><a class="btn btn-ink btn-sm" href="{url(LANG, page)}" aria-current="true">2.1</a><a class="btn btn-line btn-sm" href="/v2{url(LANG, page)}">{e(T("2.0, vibrant"))}</a>'
     return f'''<dialog class="settings" id="settings" aria-labelledby="settings-h">
 <header><h2 id="settings-h">{e(S["title"])}</h2><button class="x" type="button" data-close aria-label="{e(M["close"])}">×</button></header>
 <form>
 <fieldset><legend>{e(S["language"])}</legend><div class="row">{langs}</div></fieldset>
 {seg("theme", [("light", S["light"]), ("dark", S["dark"]), ("system", S["system"])], S["theme"])}
-<p class="t-sm">{e(S["note"])} More options, including audio reading, are in the accessibility panel (bottom left, Alt+A). <span id="settings-live" role="status" aria-live="polite"></span></p>
+<p class="t-sm">{e(S["note"])} {e(T("More options, including audio reading, are in the accessibility panel (bottom left, Alt+A)."))} <span id="settings-live" role="status" aria-live="polite"></span></p>
 </form>
 </dialog>''' + a11y3()
 
 
 def menu(page):
-    items = "".join(f'<li><a href="{url("en", p)}"{" aria-current=\"page\"" if p == page else ""}>{e(L["nav"][p])}</a></li>' for p in ["home"] + NAV + ["audit"])
+    items = "".join(f'<li><a href="{url(LANG, p)}"{" aria-current=\"page\"" if p == page else ""}>{e(L["nav"][p])}</a></li>' for p in ["home"] + NAV + ["audit"])
     return f'''<dialog class="menu" id="menu" aria-label="{e(M["menu"])}">
-<div class="menu-top"><a class="logo" href="{url("en", "home")}" aria-label="Unicorn Factory Lisboa">{LOGO}</a><button class="x" type="button" data-close aria-label="{e(M["close"])}">×</button></div>
+<div class="menu-top"><a class="logo" href="{url(LANG, "home")}" aria-label="Unicorn Factory Lisboa">{LOGO}</a><button class="x" type="button" data-close aria-label="{e(M["close"])}">×</button></div>
 <nav aria-label="{e(M["menu"])}"><ol>{items}</ol></nav>
-<p><a class="btn btn-pink" href="{url("en", "programs")}#open">See what's open {ARW}</a></p>
+<p class="menu-alt"><a href="{url(OTHER(), page)}" hreflang="{LOC[OTHER()]}" lang="{LOC[OTHER()]}">{"English" if LANG == "pt" else "Português"}</a> · <a href="/v2{url(LANG, page)}">{e(T("Vibrant design 2.0"))}</a></p>
+<p><a class="btn btn-pink" href="{url(LANG, "programs")}#open">See what's open {ARW}</a></p>
 </dialog>'''
 
 FOOT_COLS = [
@@ -249,26 +283,26 @@ FOOT_COLS = [
     ("Explore", [("startups", "Startup directory"), ("events", "Events"), ("about", "About and contacts"), ("audit", "The audit")]),
 ]
 def footer(page):
-    cols = "".join(f'<div><h2>{e(t)}</h2><ul>' + "".join(f'<li><a href="{url("en", p)}">{e(n)}</a></li>' for p, n in items) + "</ul></div>" for t, items in FOOT_COLS)
+    cols = "".join(f'<div><h2>{e(t)}</h2><ul>' + "".join(f'<li><a href="{url(LANG, p)}">{e(n)}</a></li>' for p, n in items) + "</ul></div>" for t, items in FOOT_COLS)
     return f'''<footer class="foot" id="footer">
 <div class="wrap foot-top">
-<div class="foot-brand"><a class="logo" href="{url("en", "home")}" aria-label="Unicorn Factory Lisboa">{LOGO}</a><p>The City of Lisbon's startup platform, redesigned as an open proposal. Incubation from €90 a month, a global scaleup program, six sector hubs and 500 startups.</p>
+<div class="foot-brand"><a class="logo" href="{url(LANG, "home")}" aria-label="Unicorn Factory Lisboa">{LOGO}</a><p>The City of Lisbon's startup platform, redesigned as an open proposal. Incubation from €90 a month, a global scaleup program, six sector hubs and 500 startups.</p>
 <p class="soc"><a href="https://unicornfactorylisboa.com/">Official site ↗</a> <a href="https://luma.com/user/unicornflisboa">Luma ↗</a> <a href="{REPO}">GitHub ↗</a></p></div>
 {cols}
 <div><h2>{e(L["footer"]["contact"])}</h2><ul><li><a href="mailto:hello@unicornfactorylisboa.com">hello@unicornfactorylisboa.com</a></li><li><a href="mailto:education@unicornfactorylisboa.com">education@unicornfactorylisboa.com</a></li><li><a href="{osm("Av. Infante Dom Henrique 143, 1950-406 Lisboa")}">Av. Infante Dom Henrique 143<br>1950-406 Lisboa ↗</a></li></ul></div>
 </div>
 <div class="wrap foot-legal">
 <p>{e(L["footer"]["disclaimer"])}</p>
-<p>Photos © Unicorn Factory Lisboa and Beato Innovation District (photographers Carla Pires, Laís Pereira, André Vieira, Andreia Mayer); archive photos of the Manutenção Militar courtesy of the Beato Innovation District. Partner, program and award logos © their owners. All are reproduced only to illustrate this unsolicited proposal. {e(L["footer"]["trademark"])}</p>
-<p>v{VERSION} · Built 13 December 2026 · <a href="{url("pt", page)}" hreflang="pt-PT" lang="pt-PT">Versão portuguesa (v2)</a> · <a href="{REPO}">Source on GitHub</a></p>
+<p>{e(T(CREDITS))} {e(L["footer"]["trademark"])}</p>
+<p>v{VERSION} · {e(T("Built 13 December 2026"))} · <a href="{url(OTHER(), page)}" hreflang="{LOC[OTHER()]}" lang="{LOC[OTHER()]}">{"Versão em inglês" if LANG == "pt" else "Versão portuguesa"}</a> · <a href="/v2{url(LANG, page)}">{e(T("Vibrant design 2.0"))}</a> · <a href="{REPO}">{e(T("Source on GitHub"))}</a></p>
 </div>
 </footer>
 </body>
 </html>'''
 
 def page(pg, title, desc, body, ld=()):
-    crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": absu("en", "home")}]}
-    if pg != "home": crumbs["itemListElement"].append({"@type": "ListItem", "position": 2, "name": L["nav"][pg], "item": absu("en", pg)})
+    crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": absu(LANG, "home")}]}
+    if pg != "home": crumbs["itemListElement"].append({"@type": "ListItem", "position": 2, "name": L["nav"][pg], "item": absu(LANG, pg)})
     return head(pg, title, desc, list(ld) + [crumbs]) + header(pg) + f'<main id="main">{body}</main>' + footer(pg)
 
 # ---------- components ----------
@@ -292,7 +326,7 @@ def deadline_card(name, fmt, where, end, link, fit):
     closed = datetime.datetime.fromisoformat(end) < datetime.datetime.fromisoformat(BUILD_DATE + "T00:00:00+00:00")
     return f'''<li class="dcard fit-item{" closed" if closed else ""}" data-fit="{fit}">{lgh}
 <h3><a href="{e(link)}">{e(name)}<span class="vh">, apply (opens the program site)</span></a></h3><p class="fmt">{e(fmt)}</p><p class="where">{e(where)}</p>
-<p class="cd" data-deadline="{end}"><span class="dot" aria-hidden="true"></span><span class="left">{e(fmt_date(end, "en"))}</span></p><p class="closes">Closes {e(fmt_date(end, "en"))}, 23:59 Lisbon</p>
+<p class="cd" data-deadline="{end}"><span class="dot" aria-hidden="true"></span><span class="left">{e(fmt_date(end, LANG))}</span></p><p class="closes">{e(T("Closes {d}, 23:59 Lisbon time").replace("{d}", fmt_date(end, LANG)))}</p>
 <span class="go" aria-hidden="true">Apply ↗</span></li>'''
 
 def open_board(show_filter=True, compact=False):
@@ -341,48 +375,48 @@ def awards_row():
 
 def quote_card(q, who, role, photo=None):
     ph = pic(photo, f"{who} speaking on stage", sizes="(max-width: 760px) 30vw, 160px") if photo else f'<span class="mono" aria-hidden="true">{e(who[:1])}</span>'
-    return f'<figure class="qcard"><blockquote><p>“{e(q)}”</p></blockquote><figcaption>{ph}<span><b>{e(who)}</b><br>{e(role)}</span></figcaption></figure>'
+    return f'<figure class="qcard"><blockquote><p>{"«" if LANG == "pt" else "“"}{e(q)}{"»" if LANG == "pt" else "”"}</p></blockquote><figcaption>{ph}<span><b>{e(who)}</b><br>{e(role)}</span></figcaption></figure>'
 
 def cta_band(h2, p, cta, href, photo, alt, ext=False):
     return f'''<section class="ctaband" aria-labelledby="cta-h"><div class="cb-bg">{pic(photo, alt, sizes="100vw")}</div><div class="wrap cb-in"><h2 id="cta-h">{e(h2)}</h2><p>{e(p)}</p><div class="ctas">{btn(cta, href, "btn-pink", ext)}</div></div></section>'''
 
 def org_ld():
-    return b.org_ld("en")
+    return b.org_ld(LANG)
 
 # ---------- pages ----------
 def p_home():
     H = L["home"]
     gsu = BOARD[0]
-    nextcard = f'''<aside class="hero-card" aria-labelledby="hc-h"><p class="eyebrow">Next deadline</p><h2 id="hc-h">{logo("prog-gsu", "Global ScalingUp", "lg lg-inv")}</h2><p class="cd" data-deadline="{gsu[4]}"><span class="dot" aria-hidden="true"></span><span class="left">{e(fmt_date(gsu[4], "en"))}</span></p><p class="t-sm">Six months, four ecosystems: Europe, MENA, the US and Brazil.</p><a class="btn btn-pink btn-sm" href="{gsu[7]}">Apply on F6S {EXT}</a></aside>'''
+    nextcard = f'''<aside class="hero-card" aria-labelledby="hc-h"><p class="eyebrow">Next deadline</p><h2 id="hc-h">{logo("prog-gsu", "Global ScalingUp", "lg lg-inv")}</h2><p class="cd" data-deadline="{gsu[4]}"><span class="dot" aria-hidden="true"></span><span class="left">{e(fmt_date(gsu[4], LANG))}</span></p><p class="t-sm">Six months, four ecosystems: Europe, MENA, the US and Brazil.</p><a class="btn btn-pink btn-sm" href="{gsu[7]}">Apply on F6S {EXT}</a></aside>'''
     hr = hero("The City of Lisbon's startup platform", 'It’s only a myth<br><span class="hl">until you make it.</span>',
               "Incubation from €90 a month with no equity, a global scaleup program and six sector hubs, run from a 19th-century army bakery in Beato.",
-              btn("See what's open", "#open", "btn-pink") + btn("Is incubation for me?", url("en", "incubation") + "#stage", "btn-glass"),
+              btn("See what's open", "#open", "btn-pink") + btn("Is incubation for me?", url(LANG, "incubation") + "#stage", "btn-glass"),
               "silos", "The Unicorn Factory Lisboa silos in Beato, painted with a giant pink 'unicorn' banner", "hero-home", nextcard)
     st = stats_bar([("+1,000", "startups supported since 2012"), ("+€1B", "raised by those startups"), ("+6,000", "jobs created"), ("+40", "nationalities"), ("0%", "equity taken")])
     aud = [("Founder", "I have an idea or an MVP", "Incubation from €90 a month: mentors, 150 investors, 20 corporate partners. Join online, no company needed.", "incubation", "cowork", "Founders working at laptops in the Beato coworking hall"),
            ("Scaleup", "I've raised and want to go global", "Global ScalingUp: one cohort across four ecosystems for six months, plus thematic calls with industry.", "programs", "awards", "The stage of the Unicorn Factory Lisboa Entrepreneurship Awards 2025"),
            ("Corporate or investor", "I want to work with startups", "Run a pilot, sponsor a challenge, sit on a jury or join a sector hub as a partner.", "hubs", "greenhub", "A crowd at the greenhub launch, listening to a speaker"),
            ("Student or school", "I'm 8 to 18+, or I teach", "My First Startup, the Innovation Summer School, Future Innovators and a program for teachers.", "education", "future", "A wall in Beato painted with the words 'The future is here'")]
-    cards = "".join(f'<li class="acard">{pic(ph, alt, sizes="(max-width: 760px) 100vw, 25vw")}<div><p class="eyebrow">{e(k)}</p><h3><a href="{url("en", pg)}">{e(t)}</a></h3><p>{e(p)}</p><span class="go" aria-hidden="true">{e(L["nav"][pg])} →</span></div></li>' for k, t, p, pg, ph, alt in aud)
+    cards = "".join(f'<li class="acard">{pic(ph, alt, sizes="(max-width: 760px) 100vw, 25vw")}<div><p class="eyebrow">{e(k)}</p><h3><a href="{url(LANG, pg)}">{e(t)}</a></h3><p>{e(p)}</p><span class="go" aria-hidden="true">{e(L["nav"][pg])} →</span></div></li>' for k, t, p, pg, ph, alt in aud)
     who = f'<section class="sec" aria-labelledby="who-h"><div class="wrap">{sec_head("who-h", "Start here", "Where do you fit?", "Four doors, depending on where you are. Each one goes straight to the page with prices, dates and the application link.")}<ul class="acards">{cards}</ul></div></section>'
     # history
     hist = f'''<section class="sec hist" aria-labelledby="hi-h"><div class="wrap hist-in">
 <div class="hist-ph"><figure class="ph-a">{pic("bakery1917", "Archive photo, 1917: workers inside the Manutenção Militar bread factory", sizes="(max-width: 760px) 100vw, 30vw")}<figcaption>1917 · The army bread factory</figcaption></figure>
 <figure class="ph-b">{pic("fire", "Today: sparks fly over a crowd at a night event in the same halls", sizes="(max-width: 760px) 100vw, 30vw")}<figcaption>Today · The same halls, full of founders</figcaption></figure></div>
-<div class="hist-txt"><p class="eyebrow">Since 1897</p><h2 id="hi-h">The factory still works</h2><p>{e(H["t_text"])}</p><p>{btn("Read the story", url("en", "about"), "btn-ink")}</p></div>
+<div class="hist-txt"><p class="eyebrow">Since 1897</p><h2 id="hi-h">The factory still works</h2><p>{e(H["t_text"])}</p><p>{btn("Read the story", url(LANG, "about"), "btn-ink")}</p></div>
 </div></section>'''
     # hubs
     hl = L["hubs"]["list"]
     hcards = ""
     for key, col, ph, addr, partners, site in HUBS:
         name, tag, p = hl[key]; lg, tone = HUBLOGO[key]; hp, halt = HUBPIC[key]
-        hcards += f'<li class="hcard">{pic(hp, halt, sizes="(max-width: 760px) 100vw, 33vw")}<div><span class="hl-logo {tone}">{logo(lg, "")}</span><h3><a href="{url("en", "hubs")}#hub-{key}">{e(name)}</a></h3><p>{e(tag)}</p></div></li>'
-    hubs = f'<section class="sec sec-ink" aria-labelledby="hb-h"><div class="wrap">{sec_head("hb-h", "Six hubs, one membership", "Pick your industry floor", "Sector communities from Rossio to Alvalade. Join one from €50 a month and you get the initiatives of all six.", btn("All hubs", url("en", "hubs"), "btn-line-w btn-sm"))}<ul class="hcards">{hcards}</ul></div></section>'
+        hcards += f'<li class="hcard">{pic(hp, halt, sizes="(max-width: 760px) 100vw, 33vw")}<div><span class="hl-logo {tone}">{logo(lg, "")}</span><h3><a href="{url(LANG, "hubs")}#hub-{key}">{e(name)}</a></h3><p>{e(tag)}</p></div></li>'
+    hubs = f'<section class="sec sec-ink" aria-labelledby="hb-h"><div class="wrap">{sec_head("hb-h", "Six hubs, one membership", "Pick your industry floor", "Sector communities from Rossio to Alvalade. Join one from €50 a month and you get the initiatives of all six.", btn("All hubs", url(LANG, "hubs"), "btn-line-w btn-sm"))}<ul class="hcards">{hcards}</ul></div></section>'
     # startups
     act = [s for s in STARTUPS if s["e"] == "ativa" and s.get("l") and s.get("b")]
     pick = act[::max(1, len(act) // 12)][:12]
-    sl = "".join(f'<li><img src="{e(s["l"])}" alt="" width="64" height="64" loading="lazy" decoding="async" referrerpolicy="no-referrer"><div><b>{e(s["n"])}</b><span>{e(s["b"])}</span></div></li>' for s in pick)
-    starts = f'<section class="sec" aria-labelledby="mf-h"><div class="wrap">{sec_head("mf-h", "Made in the factory", "260 startups in the program right now", H["made_p"], btn("Search all 500", url("en", "startups"), "btn-ink btn-sm"))}<ul class="scards">{sl}</ul></div></section>'
+    sl = "".join(f'<li><img src="{e(s["l"])}" alt="" width="64" height="64" loading="lazy" decoding="async" referrerpolicy="no-referrer"><div><b>{e(s["n"])}</b><span>{e(blurb(s))}</span></div></li>' for s in pick)
+    starts = f'<section class="sec" aria-labelledby="mf-h"><div class="wrap">{sec_head("mf-h", "Made in the factory", "260 startups in the program right now", H["made_p"], btn("Search all 500", url(LANG, "startups"), "btn-ink btn-sm"))}<ul class="scards">{sl}</ul></div></section>'
     # quotes
     I = L["incubation"]; q1, q2 = I["quotes"]
     quotes = f'<section class="sec sec-cream" aria-labelledby="qt-h"><div class="wrap">{sec_head("qt-h", "Founders", "In their words")}<div class="qcards">{quote_card(H["quote"], H["quote_who"], H["quote_role"], "goncalo")}{quote_card(q1[0], q1[1], q1[2], "vicente")}{quote_card(q2[0], q2[1], q2[2])}</div></div></section>'
@@ -392,9 +426,9 @@ def p_home():
     up = [x for x in evs if datetime.datetime.fromisoformat(x["ends_at"]) >= now][:3]
     V = L["events"]
     ec = "".join(event_card(x) for x in up)
-    events = f'<section class="sec" aria-labelledby="ev-h"><div class="wrap">{sec_head("ev-h", "On stage", "Coming up this month", "Demo days, community lunches and workshops. Most are free; registration runs on Luma.", btn("All events", url("en", "events"), "btn-ink btn-sm"))}<ul class="ecards">{ec}</ul></div></section>'
-    cta = cta_band("Your startup, our city", "Four incubation intakes a year, sector calls all year round and six hubs that take members any day.", "See what's open", url("en", "programs") + "#open", "street", "The Beato silos at the end of a cobbled street")
-    web = {"@context": "https://schema.org", "@type": "WebSite", "name": M["site"], "url": absu("en", "home"), "inLanguage": "en"}
+    events = f'<section class="sec" aria-labelledby="ev-h"><div class="wrap">{sec_head("ev-h", "On stage", "Coming up this month", "Demo days, community lunches and workshops. Most are free; registration is on Luma.", btn("All events", url(LANG, "events"), "btn-ink btn-sm"))}<ul class="ecards">{ec}</ul></div></section>'
+    cta = cta_band("Your startup, our city", "Four incubation intakes a year, sector calls all year round and six hubs that accept members any day.", "See what's open", url(LANG, "programs") + "#open", "street", "The Beato silos at the end of a cobbled street")
+    web = {"@context": "https://schema.org", "@type": "WebSite", "name": M["site"], "url": absu(LANG, "home"), "inLanguage": LOC[LANG]}
     body = hr + st + awards_row() + who + open_board() + logo_wall() + hist + hubs + starts + quotes + events + cta
     return page("home", H["title"], H["desc"], body, [org_ld(), web])
 
@@ -404,7 +438,7 @@ def event_card(x, past=False):
     d = datetime.datetime.fromisoformat(x["starts_at"])
     act = "" if past else f'<div class="ec-act"><a class="btn btn-ink btn-sm" href="{x["url"]}">{e(V["register"])}<span class="vh">: {e(nm)}</span> {EXT}</a><button class="btn btn-line btn-sm" type="button" data-ics="{ics}">{e(V["ics"])}<span class="vh">: {e(nm)}</span></button></div>'
     return f'''<li class="ecard{" past" if past else ""}"><div class="ec-img"><img src="{e(x["image_url_pequena"])}" alt="" width="800" height="800" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="date"><b>{d.day}</b>{d:%b}</span></div>
-<div class="ec-body"><p class="eyebrow">{e(fmt)}</p><h3>{e(nm)}</h3><p class="meta">{e(fmt_date(x["starts_at"], "en", True))} · {e(loc)}</p><p>{e(ds)}</p>{act}</div></li>'''
+<div class="ec-body"><p class="eyebrow">{e(fmt)}</p><h3>{e(nm)}</h3><p class="meta">{e(fmt_date(x["starts_at"], LANG, True))} · {e(evloc(loc))}</p><p>{e(ds)}</p>{act}</div></li>'''
 
 def p_programs():
     P = L["programs"]
@@ -413,7 +447,7 @@ def p_programs():
     act = ""
     for i, k in enumerate(["gsu", "mc", "fstt"]):
         name, tag, p, partners, cta, href, _ = L["active"][k]; r = BOARD[i]
-        act += f'''<article class="pcard" aria-labelledby="pc-{k}"><div class="pc-logo">{logo(PROGLOGO[name], name)}</div><div class="pc-body"><p class="eyebrow">{e(tag)}</p><h3 id="pc-{k}">{e(name)}</h3><p>{e(p)}</p><dl><dt>{e(P["partners"])}</dt><dd>{e(partners)}</dd><dt>{e(P["closes"])}</dt><dd data-deadline="{r[4]}">{e(fmt_date(r[4], "en"))} · <span class="left">{e(fmt_date(r[4], "en"))}</span></dd></dl>{btn(cta, href, "btn-ink", True)}</div></article>'''
+        act += f'''<article class="pcard" aria-labelledby="pc-{k}"><div class="pc-logo">{logo(PROGLOGO[name], name)}</div><div class="pc-body"><p class="eyebrow">{e(tag)}</p><h3 id="pc-{k}">{e(name)}</h3><p>{e(p)}</p><dl><dt>{e(P["partners"])}</dt><dd>{e(partners)}</dd><dt>{e(P["closes"])}</dt><dd data-deadline="{r[4]}">{e(fmt_date(r[4], LANG))} · <span class="left">{e(fmt_date(r[4], LANG))}</span></dd></dl>{btn(cta, href, "btn-ink", True)}</div></article>'''
     active = f'<section class="sec sec-cream" aria-labelledby="ac-h"><div class="wrap">{sec_head("ac-h", "Closing soon", "The three open calls, in detail")}<div class="pcards">{act}</div></div></section>'
     ts = stats_bar([tuple(x) for x in P["thematic_stats"]], "stats-light")
     steps = "".join(f'<li><span class="n">{i+1}</span><h3>{e(a)}</h3><p>{e(c)}</p></li>' for i, (a, c) in enumerate(P["how"]))
@@ -422,12 +456,12 @@ def p_programs():
     past = ""
     for name, key, partners, status, href in THEMATIC:
         lab, cls = stt[status]
-        nm = f'<a href="{e(href)}">{e(name)}<span class="vh"> (program site)</span></a>' if href else e(name)
+        nm = f'<a href="{e(href)}">{e(name)}<span class="vh"> (program site)</span></a>' if href else e(L["thematic"].get(key + "_n", name))
         past += f'<li class="tcard"><span class="badge b-{cls}">{lab}</span><h3>{nm}</h3><p>{e(L["thematic"][key])}</p><p class="t-sm soft">{e(P["partners"])}: {e(partners)}</p></li>'
     pastsec = f'<section class="sec sec-cream" aria-labelledby="pe-h"><div class="wrap">{sec_head("pe-h", "Archive", "Every thematic program so far")}<ul class="tcards">{past}</ul></div></section>'
     q = f'<section class="sec" aria-labelledby="pq-h"><h2 id="pq-h" class="vh">A founder on From Start to Table</h2><div class="wrap narrow">{quote_card(P["fstt_quote"], P["fstt_who"], P["fstt_role"])}</div></section>'
     evs = [{"@context": "https://schema.org", "@type": "Event", "name": L["active"][k][0] + " — applications", "startDate": BUILD_DATE, "endDate": BOARD[i][4][:10], "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "location": {"@type": "VirtualLocation", "url": BOARD[i][7]}, "organizer": {"@type": "Organization", "name": "Unicorn Factory Lisboa", "url": "https://unicornfactorylisboa.com/"}} for i, k in enumerate(["gsu", "mc", "fstt"])]
-    cta = cta_band("Missed one? The next one's soon", P["close_p"], "See the hubs", url("en", "hubs"), "street", "The Beato silos at the end of a cobbled street")
+    cta = cta_band("Missed one? The next one's soon", P["close_p"], "See the hubs", url(LANG, "hubs"), "street", "The Beato silos at the end of a cobbled street")
     body = hr + open_board() + active + ts + how + pastsec + logo_wall("Programs are built with industry", "Partners") + q + cta
     return page("programs", P["title"], P["desc"], body, evs)
 
@@ -484,8 +518,8 @@ def p_hubs():
     rows = ""
     for i, (key, col, ph, addr, partners, site) in enumerate(HUBS):
         name, tag, p = Hh["list"][key]; lg, tone = HUBLOGO[key]; hp, halt = HUBPIC[key]
-        maplink = f'<a href="{osm(addr)}">{e(addr)} ↗<span class="vh"> (map)</span></a>' if addr else e(Hh["no_address"])
-        prt = f'<dt>{e(Hh["partners"])}</dt><dd>{e(partners)}</dd>' if key != "beato" else ""
+        maplink = f'<a href="{osm(addr)}">{e(haddr(key, addr))} ↗<span class="vh"> ({e(T("map"))})</span></a>' if addr else e(Hh["no_address"])
+        prt = f'<dt>{e(Hh["partners"])}</dt><dd>{e(hpartners(key, partners))}</dd>' if key != "beato" else ""
         rows += f'''<article class="hub{" flip" if i % 2 else ""}" id="hub-{key}" aria-labelledby="hub-{key}-h"><div class="hub-ph">{pic(hp, halt, sizes="(max-width: 760px) 100vw, 50vw")}</div>
 <div class="hub-txt"><span class="hl-logo {tone}">{logo(lg, "")}</span><p class="eyebrow">{e(tag)}</p><h3 id="hub-{key}-h">{e(name)}</h3><p>{e(p)}</p><dl><dt>{e(Hh["address"])}</dt><dd>{maplink}</dd>{prt}</dl>{btn(Hh["visit"], site, "btn-ink", True)}</div></article>'''
     hubs = f'<section class="sec" aria-labelledby="hl-h"><div class="wrap">{sec_head("hl-h", "The network", "Pick your industry floor")}<div class="hubs">{rows}</div></div></section>'
@@ -507,8 +541,8 @@ def p_startups():
     S = L["startups"]
     hr = hero("Startup directory", '500 companies<br><span class="hl">made in Lisbon.</span>', S["lead"], btn(S["cta"], "#dir-tools", "btn-pink"), "awards", "The stage of the Unicorn Factory Lisboa Entrepreneurship Awards 2025", "hero-sm")
     inds = collections.Counter(i for s in STARTUPS for i in s["i"]); ctry = collections.Counter(s["c"] for s in STARTUPS if s["c"])
-    iopt = "".join(f'<option value="{e(i.replace(" ", "_"))}">{e(i)} ({n})</option>' for i, n in sorted(inds.items(), key=lambda x: norm(x[0])))
-    copt = "".join(f'<option value="{e(c)}">{e(c)} ({n})</option>' for c, n in sorted(ctry.items()))
+    iopt = "".join(f'<option value="{e(i.replace(" ", "_"))}">{e(iname(i))} ({n})</option>' for i, n in sorted(inds.items(), key=lambda x: norm(iname(x[0]))))
+    copt = "".join(f'<option value="{e(c)}">{e(cname(c))} ({n})</option>' for c, n in sorted(ctry.items(), key=lambda x: norm(cname(x[0]))))
     tools_ = f'''<div class="dir-tools" id="dir-tools">
 <label for="q">{e(S["search"])}<input id="q" type="search" placeholder="{e(S["search_ph"])}" autocomplete="off" enterkeyhint="search"></label>
 <label for="fi">{e(S["industry"])}<select id="fi"><option value="">{e(S["any_industry"])}</option>{iopt}</select></label>
@@ -517,17 +551,17 @@ def p_startups():
 <div class="dir-count"><b id="dir-n" role="status" aria-live="polite">{e(L["js"]["companies"].replace("{n}", str(len(STARTUPS))))}</b><button class="btn btn-line btn-sm" type="button" id="dir-reset">{e(S["reset"])}</button></div>'''
     lis = ""
     for i, s in enumerate(sorted(STARTUPS, key=lambda x: x["n"].lower())):
-        bl = s.get("b") or ""
-        key = norm(" ".join([s["n"], bl, s["c"] or "", " ".join(s["i"])]))
+        bl = blurb(s)
+        key = norm(" ".join([s["n"], bl, s.get("b") or "", s["c"] or "", cname(s["c"]) if s["c"] else "", " ".join(s["i"]), " ".join(iname(x) for x in s["i"])]))
         lg = f'<img class="lg" src="{e(s["l"])}" alt="" width="56" height="56" loading="lazy" decoding="async" referrerpolicy="no-referrer">' if s.get("l") else f'<span class="mono" aria-hidden="true">{e(s["n"][:1].upper())}</span>'
         nm = f'<a href="{e(s["w"])}" rel="noopener nofollow">{e(s["n"])}<span class="vh"> ({e(S["website"])})</span></a>' if s.get("w") else e(s["n"])
         status = S["active"] if s["e"] == "ativa" else S["alumni"]
         hid = " hidden" if i >= 60 else ""
-        lis += f'<li data-k="{e(key)}" data-i="{e(" ".join(x.replace(" ", "_") for x in s["i"]))}" data-c="{e(s["c"] or "")}" data-s="{s["e"]}"{hid}><div class="sc-top">{lg}<span class="badge {"b-ok" if s["e"] == "ativa" else "b-off"}">{e(status)}</span></div><h3>{nm}</h3><p>{e(bl)}</p><p class="tg">{e(", ".join(s["i"]))} · {e(s["c"] or S["no_country"])}</p></li>'
+        lis += f'<li data-k="{e(key)}" data-i="{e(" ".join(x.replace(" ", "_") for x in s["i"]))}" data-c="{e(s["c"] or "")}" data-s="{s["e"]}"{hid}><div class="sc-top">{lg}<span class="badge {"b-ok" if s["e"] == "ativa" else "b-off"}">{e(status)}</span></div><h3>{nm}</h3><p>{e(bl)}</p><p class="tg">{e(", ".join(iname(x) for x in s["i"]))} · {e(cname(s["c"]) if s["c"] else S["no_country"])}</p></li>'
     top_i = inds.most_common(8); mx = top_i[0][1]
-    bars_i = "".join(f'<li><span>{e(i)}</span><span class="b" data-w="{round(n/mx*100)}"></span><span class="n">{n}</span></li>' for i, n in top_i)
+    bars_i = "".join(f'<li><span>{e(iname(i))}</span><span class="b" data-w="{round(n/mx*100)}"></span><span class="n">{n}</span></li>' for i, n in top_i)
     top_c = ctry.most_common(8); mxc = top_c[0][1]
-    bars_c = "".join(f'<li><span>{e(c)}</span><span class="b" data-w="{round(n/mxc*100)}"></span><span class="n">{n}</span></li>' for c, n in top_c)
+    bars_c = "".join(f'<li><span>{e(cname(c))}</span><span class="b" data-w="{round(n/mxc*100)}"></span><span class="n">{n}</span></li>' for c, n in top_c)
     st = stats_bar([("500", "companies listed"), ("260", "in the program now"), ("240", "alumni"), ("30", "countries")])
     dirsec = f'<section class="sec" aria-labelledby="dir-h"><div class="wrap">{sec_head("dir-h", "Directory", "Search every startup")}{tools_}<ul class="dir" id="dir">{lis}</ul><p class="empty" id="dir-empty" hidden>{e(S["empty"])}</p><p class="more"><button class="btn btn-ink" type="button" id="more">{e(S["more"])}</button></p></div></section>'
     stats = f'<section class="sec sec-cream" aria-labelledby="sx-h"><div class="wrap">{sec_head("sx-h", "The data", "Sectors and countries")}<div class="cols2"><div><h3>{e(S["sectors_h"])}</h3><ul class="bars">{bars_i}</ul></div><div><h3>{e(S["countries_h"])}</h3><ul class="bars">{bars_c}</ul></div></div><p class="t-sm soft">{e(S["data_note"])}</p></div></section>'
@@ -541,7 +575,7 @@ def p_events():
     up = [x for x in evs if datetime.datetime.fromisoformat(x["ends_at"]) >= now]; past = [x for x in evs if x not in up]
     nx = up[0]; k, loc = EVKEY[nx["url"]]; nm, fmt, ds = V["ev"][k]
     ics = e(json.dumps({"id": nx["id"], "s": nx["starts_at"], "e": nx["ends_at"], "n": nm, "l": loc, "u": nx["url"], "f": k}, ensure_ascii=False))
-    card = f'''<aside class="hero-card" aria-labelledby="nx-h"><p class="eyebrow">{e(V["next"])}</p><h2 id="nx-h">{e(nm)}</h2><p class="t-sm">{e(fmt_date(nx["starts_at"], "en", True))} · {e(loc)}</p><p class="cd"><span class="dot" aria-hidden="true"></span>{e(V["starts_in"])} <span data-until="{nx["starts_at"]}">—</span></p>
+    card = f'''<aside class="hero-card" aria-labelledby="nx-h"><p class="eyebrow">{e(V["next"])}</p><h2 id="nx-h">{e(nm)}</h2><p class="t-sm">{e(fmt_date(nx["starts_at"], LANG, True))} · {e(evloc(loc))}</p><p class="cd"><span class="dot" aria-hidden="true"></span>{e(V["starts_in"])} <span data-until="{nx["starts_at"]}">—</span></p>
 <div class="ec-act"><a class="btn btn-pink btn-sm" href="{nx["url"]}">{e(V["register"])} {EXT}</a><button class="btn btn-line-w btn-sm" type="button" data-ics="{ics}">{e(V["ics"])}</button></div></aside>'''
     hr = hero("Events", 'On stage<br><span class="hl">this month.</span>', V["lead"], btn(V["cta"], "#line", "btn-pink"), "fire", "Sparks fly at a night event inside the old bakery halls", "", card)
     upc = "".join(event_card(x) for x in up); pc = "".join(event_card(x, True) for x in past)
@@ -573,7 +607,7 @@ def p_education():
     unis = [("catolica-lisbon-2", "Católica Lisbon"), ("iseg-2", "ISEG"), ("nova-ims-2", "NOVA IMS"), ("nova-sbe-haddad-2", "Nova SBE Haddad Entrepreneurship Institute"), ("tecnico-ulisboa-2", "Técnico, Universidade de Lisboa"), ("eit-community-portugal-3", "EIT Community Portugal")]
     ul = "".join(f'<li>{logo(f, n)}</li>' for f, n in unis)
     uni = f'<section class="sec" aria-labelledby="un-h"><div class="wrap">{sec_head("un-h", "Academic partners", "With Lisbon's universities")}<ul class="lgrid">{ul}</ul></div></section>'
-    ld = {"@context": "https://schema.org", "@type": "EducationalOrganization", "name": "Unicorn Factory Lisboa — Education", "email": "education@unicornfactorylisboa.com", "url": absu("en", "education")}
+    ld = {"@context": "https://schema.org", "@type": "EducationalOrganization", "name": "Unicorn Factory Lisboa — Education", "email": "education@unicornfactorylisboa.com", "url": absu(LANG, "education")}
     cta = cta_band("Bring your school", D["close_p"], D["close_cta"], "mailto:education@unicornfactorylisboa.com", "cowork", "Founders working at laptops in the Beato coworking hall", True)
     return page("education", D["title"], D["desc"], hr + st + ages + hows + uni + cta, [ld])
 
@@ -597,63 +631,97 @@ def p_about():
 def p_audit():
     U = L["audit"]
     pill = AUDIT["pillars"]
-    score = f'<aside class="hero-card" aria-labelledby="sc-h"><p class="eyebrow" id="sc-h">{e(U["score_cap"])}</p><p class="big">43.3<small>/100</small></p><ul class="pills">' + "".join(f'<li><span>{e(U["pillar_names"][k])}</span><b>{v["primary_score_out_of_100"]}</b></li>' for k, v in pill.items()) + "</ul></aside>"
+    score = f'<aside class="hero-card" aria-labelledby="sc-h"><p class="eyebrow" id="sc-h">{e(U["score_cap"])}</p><p class="big">{"43,3" if LANG == "pt" else "43.3"}<small>/100</small></p><ul class="pills">' + "".join(f'<li><span>{e(U["pillar_names"][k])}</span><b>{v["primary_score_out_of_100"]}</b></li>' for k, v in pill.items()) + "</ul></aside>"
     hr = hero("The audit", '43 out<br><span class="hl">of 100.</span>', U["lead"], btn(U["cta"], "#findings", "btn-pink") + btn("Full repo on GitHub", REPO, "btn-glass", True), "silos", "The Unicorn Factory Lisboa silos in Beato", "", score)
     models = [("Gemini 4 Neon", 42), ("Claude Opus 4.8", 45), ("GPT-5.4", 41), ("Grok 4.7", 45)]
     mb = "".join(f'<li><span>{e(m)}</span><span class="b" data-w="{v}"></span><span class="n">{v}</span></li>' for m, v in models)
     msec = f'<section class="sec" aria-labelledby="md-h"><div class="wrap">{sec_head("md-h", "Method", U["models_h"], U["models_p"])}<div class="cols2"><ul class="bars">{mb}</ul><div><p>{e(U["method"])}</p><p class="t-sm soft">{e(U["no_breach"])}</p></div></div></div></section>'
     cf = "".join(f'<li><span class="sev sev-{s.lower()}">{e(L["sev"][s])}</span><p>{e(t)}</p></li>' for s, t in U["content"])
     content = f'<section class="sec sec-cream" aria-labelledby="cf-h"><div class="wrap">{sec_head("cf-h", "Content", "Found while rebuilding", U["content_p"])}<ul class="flist">{cf}</ul></div></section>'
-    trs = "".join(f'<tr><td class="id">{e(f["id"])}</td><td><span class="sev sev-{f["sev"]}">{e(L["sev"][f["sev"].capitalize()])}</span></td><td>{e(U["pillar_names"][f["pillar"]])}</td><td>{e(f["finding"])}</td><td>{e(f["fix"])}</td></tr>' for f in FINDINGS["en"])
-    sevc = collections.Counter(f["sev"] for f in FINDINGS["en"])
-    sst = stats_bar([(str(len(FINDINGS["en"])), "findings in total"), (str(sevc["critical"]), "critical"), (str(sevc["high"]), "high"), (str(sevc["medium"]), "medium"), (str(sevc["low"]), "low")], "stats-light")
+    trs = "".join(f'<tr><td class="id">{e(f["id"])}</td><td><span class="sev sev-{f["sev"]}">{e(L["sev"][f["sev"].capitalize()])}</span></td><td>{e(U["pillar_names"][f["pillar"]])}</td><td>{e(f["finding"])}</td><td>{e(f["fix"])}</td></tr>' for f in FINDINGS[LANG])
+    sevc = collections.Counter(f["sev"] for f in FINDINGS[LANG])
+    sst = stats_bar([(str(len(FINDINGS[LANG])), "findings in total"), (str(sevc["critical"]), "critical"), (str(sevc["high"]), "high"), (str(sevc["medium"]), "medium"), (str(sevc["low"]), "low")], "stats-light")
     table = f'''<section class="sec" id="findings" aria-labelledby="fd-h"><div class="wrap">{sec_head("fd-h", "Every finding", U["findings_h"])}<div class="tscroll" tabindex="0" role="region" aria-label="Findings table, scrolls sideways on small screens"><table class="ftable"><caption class="vh">{e(U["findings_h"])}</caption><thead><tr><th scope="col">{e(U["f_id"])}</th><th scope="col">{e(L["sev"]["label"])}</th><th scope="col">{e(U["f_pillar"])}</th><th scope="col">{e(U["f_finding"])}</th><th scope="col">{e(U["f_fix"])}</th></tr></thead><tbody>{trs}</tbody></table></div></div></section>'''
     fx = "".join(f'<li><span class="n">{i+1:02d}</span><h3>{e(a)}</h3><p>{e(c)}</p></li>' for i, (a, c) in enumerate(U["fixes"]))
     fixes = f'<section class="sec sec-ink" aria-labelledby="fx-h"><div class="wrap">{sec_head("fx-h", "This proposal", "What we changed")}<ul class="areas">{fx}</ul></div></section>'
     shots = f'''<section class="sec" aria-labelledby="sh-h"><div class="wrap">{sec_head("sh-h", "Evidence", "The official site today")}<div class="shots"><figure><img src="/assets/img/ev-desktop-1920.webp" srcset="/assets/img/ev-desktop-960.webp 960w, /assets/img/ev-desktop-1920.webp 1440w" sizes="(max-width: 760px) 100vw, 60vw" width="1440" height="810" alt="{e(L["bands"]["audit_desktop"][1])}" loading="lazy" decoding="async"><figcaption>{e(L["bands"]["audit_desktop"][2])}</figcaption></figure>
 <figure class="m"><img src="/assets/img/ev-mobile-960.webp" width="750" height="1624" alt="{e(L["bands"]["audit_mobile"][1])}" loading="lazy" decoding="async"><figcaption>{e(L["bands"]["audit_mobile"][2])}</figcaption></figure></div></div></section>'''
-    rep = {"@context": "https://schema.org", "@type": "Report", "name": U["title"], "about": "https://unicornfactorylisboa.com/", "author": {"@type": "Person", "name": "Paul Fleury", "url": "https://paulfleury.com/"}, "datePublished": BUILD_DATE, "inLanguage": "en"}
+    rep = {"@context": "https://schema.org", "@type": "Report", "name": U["title"], "about": "https://unicornfactorylisboa.com/", "author": {"@type": "Person", "name": "Paul Fleury", "url": "https://paulfleury.com/"}, "datePublished": BUILD_DATE, "inLanguage": LOC[LANG]}
     cta = cta_band("Every finding, open source", U["close_p"], U["close_cta"], REPO, "street", "The Beato silos at the end of a cobbled street", True)
     return page("audit", U["title"], U["desc"], hr + msec + shots + content + sst + table + fixes + cta, [rep])
 
 def p_404():
     N = L["nf"]
-    body = f'<section class="hero hero-sm nf" aria-labelledby="h1"><div class="hero-bg">{pic("silos-old", "Archive photo of the grain silos", eager=True)}</div><div class="wrap hero-in"><div class="hero-txt"><p class="eyebrow">404</p><h1 id="h1">Not <span class="hl">here.</span></h1><p class="lead">{e(N["p"])}</p><div class="ctas">{btn(N["cta"], url("en", "home"), "btn-pink")}</div></div></div></section>'
+    body = f'<section class="hero hero-sm nf" aria-labelledby="h1"><div class="hero-bg">{pic("silos-old", "Archive photo of the grain silos", eager=True)}</div><div class="wrap hero-in"><div class="hero-txt"><p class="eyebrow">404</p><h1 id="h1">Not <span class="hl">here.</span></h1><p class="lead">{e(N["p"])}</p><div class="ctas">{btn(N["cta"], url(LANG, "home"), "btn-pink")}</div></div></div></section>'
     return head("home", N["title"], N["p"], []).replace('<link rel="canonical"', '<meta name="robots" content="noindex"><link rel="canonical"') + header("home") + f'<main id="main">{body}</main>' + footer("home")
 
 PAGEFN = {"home": p_home, "programs": p_programs, "incubation": p_incubation, "hubs": p_hubs, "startups": p_startups, "events": p_events, "education": p_education, "about": p_about, "audit": p_audit}
 
+import html as _html
+_TXT = re.compile(r'(<(script|style)\b.*?</\2>)|>([^<]+)<', re.S)
+_ATT = re.compile(r'\b(alt|aria-label|placeholder|title|content|data-pause|data-play|data-read|data-stop)="([^"]*)"')
+def tr_html(h):
+    """Portuguese pages: swap any remaining hard-coded English text node or attribute for its reviewed translation."""
+    if LANG != "pt" or not STR_PT: return h
+    def txt(m):
+        if m.group(1): return m.group(1)
+        raw = m.group(3); core = _html.unescape(raw).strip()
+        if core in STR_PT:
+            lead = raw[:len(raw) - len(raw.lstrip())]; tail = raw[len(raw.rstrip()):]
+            return ">" + lead + _html.escape(STR_PT[core], quote=False) + tail + "<"
+        return m.group(0)
+    def att(m):
+        v = _html.unescape(m.group(2))
+        return f'{m.group(1)}="{_html.escape(STR_PT[v], quote=True)}"' if v in STR_PT else m.group(0)
+    return _ATT.sub(att, _TXT.sub(txt, h))
+
 def post(s):
+    s = tr_html(s)
     return re.sub(r'(?<=\d) (?=M?€|%)', '\u00a0', s)
 
+V2_SWITCH = {"en": ("2.1", "2.1, back to the new design"), "pt": ("2.1", "2.1, voltar ao novo design")}
+def v2ify(html, lang, pg):
+    """Turn a v2.0 page into the /v2/ archive copy: own assets, internal links kept inside /v2/, noindex, a switch back to 2.1."""
+    html = html.replace('href="/assets/styles.css', 'href="/assets/v2/styles.css').replace('src="/assets/app.js', 'src="/assets/v2/app.js').replace('src="/assets/boot.js', 'src="/assets/v2/boot.js')
+    paths = sorted({url(l, p_) for l in LANGS for p_ in ORDER}, key=len, reverse=True)
+    for u in paths:
+        html = re.sub(r'href="' + re.escape(u) + r'(?=["#?])', 'href="/v2' + u, html)
+    html = html.replace('<link rel="canonical"', '<meta name="robots" content="noindex"><link rel="canonical"', 1)
+    html = re.sub(r'(<a class="lang" href="[^"]*" hreflang="en" lang="en") aria-label="[^"]*">[A-Z]+</a>', r'\1 aria-label="EN, read in English">EN</a>', html)
+    html = re.sub(r'(<a class="lang" href="[^"]*" hreflang="pt-PT" lang="pt-PT") aria-label="[^"]*">[A-Z]+</a>', r'\1 aria-label="PT, ler em português">PT</a>', html)
+    txt, lab = V2_SWITCH[lang]
+    sw = f'<a class="ibtn" href="{url(lang, pg)}" aria-label="{lab}">{txt}</a>\n'
+    html = html.replace('<button class="ibtn" type="button" data-open-settings', sw + '<button class="ibtn" type="button" data-open-settings', 1)
+    return html
+
 def main():
-    # 1) build v2 (EN+PT) into a temp dir, keep its PT pages and assets as the frozen v2 snapshot
+    global LANG, L, M, LCP
     tmp = tempfile.mkdtemp()
     subprocess.run([sys.executable, os.path.join(HERE, "build.py"), tmp], check=True)
     if os.path.exists(OUT): shutil.rmtree(OUT)
     shutil.copytree(tmp, OUT)
-    for pg in ORDER:  # remove v2 English pages
-        p = os.path.join(OUT, url("en", pg).lstrip("/"), "index.html")
-        if os.path.exists(p): os.remove(p)
     A = os.path.join(OUT, "assets"); V2 = os.path.join(A, "v2"); os.makedirs(V2)
     for f in ("styles.css", "app.js", "boot.js"): shutil.copy(os.path.join(A, f), os.path.join(V2, f))  # originals stay for stale cached pages
-    for dp, dn, fn in os.walk(os.path.join(OUT, "pt")):
-        for f in fn:
-            if f.endswith(".html"):
-                p = os.path.join(dp, f); s = open(p, encoding="utf-8").read()
-                s = s.replace('href="/assets/styles.css', 'href="/assets/v2/styles.css').replace('src="/assets/app.js', 'src="/assets/v2/app.js').replace('src="/assets/boot.js', 'src="/assets/v2/boot.js')
-                open(p, "w", encoding="utf-8").write(s)
-    # 2) v3 assets
+    with open(os.path.join(V2, "styles.css"), "a", encoding="utf-8") as fh: fh.write("\n@media (max-width:820px){.lineup tr.row td.c2,.lineup tr.row td.c3,.lineup tr.row.closed,.lineup tr.row.closed a{color:inherit}}\n@media (max-width:400px){header .logo{width:110px}}@media (max-width:350px){header .logo{width:92px}}@media (max-width:480px){.steps .st .fig{overflow-wrap:anywhere}}\n")  # archive fix: AA contrast in coloured sections
+    # 1) the vibrant v2.0 design, kept at /v2/ (EN) and /v2/pt/ (PT)
+    for lang in LANGS:
+        for pg in ORDER:
+            src = os.path.join(tmp, url(lang, pg).lstrip("/"), "index.html")
+            dst = os.path.join(OUT, "v2", url(lang, pg).lstrip("/"), "index.html"); os.makedirs(os.path.dirname(dst), exist_ok=True)
+            open(dst, "w", encoding="utf-8").write(v2ify(open(src, encoding="utf-8").read(), lang, pg))
+    # 2) v2.1 assets
     V3 = os.path.join(A, "v3"); os.makedirs(V3)
     css = SRC["styles3.css"].decode() + "\n" + "".join(f'.b[data-w="{i}"]{{width:{i}%}}' for i in range(101))
     open(os.path.join(V3, "styles.css"), "w", encoding="utf-8").write(css)
     shutil.copy(os.path.join(ROOT, "src", "cursor.svg"), V3); open(os.path.join(V3, "app.js"), "wb").write(SRC["app3.js"]); open(os.path.join(V3, "boot.js"), "wb").write(SRC["boot3.js"])
-    # remove unused v2 media from the bundle except what PT pages still reference
-    # 3) English pages
-    for pg in ORDER:
-        p = os.path.join(OUT, url("en", pg).lstrip("/"), "index.html"); os.makedirs(os.path.dirname(p), exist_ok=True)
-        open(p, "w", encoding="utf-8").write(post(PAGEFN[pg]()))
-    open(os.path.join(OUT, "404.html"), "w", encoding="utf-8").write(post(p_404()))
+    # 3) v2.1 pages, both languages
+    for lang in LANGS:
+        LANG = lang; L = C[lang]; M = L["meta"]
+        for pg in ORDER:
+            p = os.path.join(OUT, url(lang, pg).lstrip("/"), "index.html"); os.makedirs(os.path.dirname(p), exist_ok=True)
+            LCP = None; open(p, "w", encoding="utf-8").write(post(PAGEFN[pg]()))
+        LCP = None; open(os.path.join(OUT, ("" if lang == "en" else "pt/") + "404.html"), "w", encoding="utf-8").write(post(p_404()))
+    LANG = "en"; L = C["en"]; M = L["meta"]
     shutil.rmtree(tmp)
     n = sum(len(fs) for _, _, fs in os.walk(OUT)); big = [(os.path.join(dp, f), os.path.getsize(os.path.join(dp, f))) for dp, _, fs in os.walk(OUT) for f in fs if os.path.getsize(os.path.join(dp, f)) > 1_900_000]
     print("built", OUT, n, "files", "oversize:", big)

@@ -1,0 +1,67 @@
+{
+ "fixes": [
+  {
+   "id": 1821,
+   "fixed": "Dados estruturados Organization, WebSite, Event, FAQPage, Service, Place, ItemList e BreadcrumbList onde se aplicam.",
+   "why": "Falta especificar que são dados estruturados."
+  },
+  {
+   "id": 1825,
+   "fixed": "Páginas estáticas simples para todos os clientes. Nota: a proteção antibot da própria SiteGround também tem de ser desativada para o domínio desta proposta.",
+   "why": "Formulação mais natural e grafia consistente."
+  },
+  {
+   "id": 1832,
+   "fixed": "O texto alternativo da imagem social é «Homepage» e a imagem só está disponível em WebP.",
+   "why": "Terminologia mais clara em português."
+  },
+  {
+   "id": 1848,
+   "fixed": "O evento tem o nome que corresponde ao que realmente é, com a discrepância assinalada.",
+   "why": "Formulação mais natural."
+  },
+  {
+   "id": 1856,
+   "fixed": "Caminhos limpos, como /incubation/ e /pt/incubacao/. Sem ligações com ?page_id nem erros 404 no menu.",
+   "why": "Construção mais clara."
+  },
+  {
+   "id": 1860,
+   "fixed": "Uma Content Security Policy rigorosa, sem scripts nem fontes de terceiros, além dos cabeçalhos HSTS, X-Frame-Options, Referrer-Policy e Permissions-Policy, e um ficheiro security.txt.",
+   "why": "Nomes corretos dos cabeçalhos de segurança."
+  },
+  {
+   "id": 1864,
+   "fixed": "Fontes alojadas no próprio site, sem framework, sem rastreio. Os tamanhos medidos estão no GitHub.",
+   "why": "“Tamanhos” é mais natural do que “pesos” neste contexto."
+  },
+  {
+   "id": 1870,
+   "fixed": "Fotografia de arquivo dos silos de cereais",
+   "why": "Formulação mais natural em português europeu."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 1953,
+  "completion_tokens": 1935,
+  "total_tokens": 3888,
+  "cost": 0.028101,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 1950,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.028101,
+   "upstream_inference_prompt_cost": 0.004881,
+   "upstream_inference_completions_cost": 0.02322
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1552,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ }
+}

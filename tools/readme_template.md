@@ -29,6 +29,7 @@
 - [Privacy and security](#privacy-and-security)
 - [Performance](#performance)
 - [Portuguese edition](#portuguese-edition)
+- [Mobile](#mobile)
 - [How the audit was run](#how-the-audit-was-run)
 - [All {{N}} findings](#all-{{N}}-findings)
 - [Repository layout](#repository-layout)
@@ -76,7 +77,7 @@ A nine-page static site at [factory.paulfleury.com](https://factory.paulfleury.c
 
 Program deadlines are logo cards with live countdowns instead of a table, every hub has its own logo, photo, address and partners, featured startups show their logos, events show their Luma posters, and the history section puts a 1917 photo of the army bread factory next to the same halls today. Headings are sentence case, body text is 18 px, cards have 18 px corners and buttons are pills. Text on pink and mint is always ink; text on photos always sits on a solid scrim.
 
-The Portuguese pages at `/pt/` are kept as the v2.0 snapshot for now, served with their own frozen stylesheet, while the English edition leads.
+Both languages now run on the 2.1 design. The earlier "loud and flat" 2.0 design stays available as an option: a **Vibrant 2.0** pill in the header (and a link in the menu, the footer and the display settings) opens the same page in the 2.0 design at [`/v2/`](https://factory.paulfleury.com/v2/) and [`/v2/pt/`](https://factory.paulfleury.com/v2/pt/), and a **2.1** button there brings you back. The archive uses its own frozen stylesheet, keeps its links inside `/v2/`, and is marked `noindex` so search engines only index the 2.1 pages.
 
 | Page | English | Português | What it fixes |
 |---|---|---|---|
@@ -159,6 +160,30 @@ Every page, menu, label, alt text, ARIA string, JavaScript message, the findings
 
 The prompts, drafts and review output are in [`i18n/`](i18n/) and the scripts in [`tools/translate_pt.py`](tools/translate_pt.py), [`tools/review_pt.py`](tools/review_pt.py) and [`tools/apply_pt.py`](tools/apply_pt.py).
 
+For 2.1, the Portuguese edition was rebuilt on the new design, with no frozen snapshot left:
+
+| Pass | Model (OpenRouter) | Scope | Result |
+|---|---|---|---|
+| English proofread | GPT-5.6 Terra | Every rendered English string, the findings and the startup one-liners | 76 suggestions, 62 applied plus 4 in the findings, the rest rejected as style changes to names or quotes |
+| New pt-PT strings | Claude Sonnet 5.5 | 436 new 2.1 strings: headings, cards, widget labels, ARIA text, JavaScript messages | Full draft with a pt-PT style guide |
+| Review against English | GPT-5.6 Terra | The same 436 strings, side by side with the source | 67 corrections applied, plus manual fixes for prices, dates and the deadline line |
+| Final pt-PT proofread | GPT-5.6 Terra | All 1,873 strings rendered on the Portuguese pages, old and new | 155 suggestions, about 130 applied (accents, Brazilianisms, «» quotes, an English photo credit, idiomatic fixes); rejected: changes that would break the date format, screen-reader labels or established terms such as "marketplace" |
+
+After the passes, a script scanned every Portuguese page, including `alt`, `aria-label`, `title` and `placeholder` attributes, for leftover English. What remains is intentional: program, hub and startup names, sector labels used as-is in Portugal, and quotations of the official site. Portuguese number formats are used throughout ("90 €", "+1000", "43,3"), and the header button reads "Candidatar". The scripts are [`tools/proof_en.py`](tools/proof_en.py), [`tools/translate3_pt.py`](tools/translate3_pt.py) and [`tools/proof_pt.py`](tools/proof_pt.py); every model reply is in [`i18n/v21/`](i18n/v21/).
+
+## Mobile
+
+Every page in both languages, plus the 2.0 archive, was audited in headless Chromium at 320, 360, 390, 414 and 768 px wide:
+
+| Check | Result |
+|---|---|
+| Horizontal overflow (23 pages × 5 widths) | 0 pages wider than the screen, after fixing the directory filters, the awards row, the key-figures bar, the findings list, long Portuguese buttons and the header at 320 px |
+| Touch targets | No target under 24 × 24 px (WCAG 2.2 AA); buttons, chips, the notice strip, footer links, hub address links and startup cards are 44 px or larger |
+| Header | Logo, language, display settings, menu and Apply fit from 320 px; the 2.0 pill moves into the menu below 420 px, and Apply moves into the menu below 380 px (430 px in Portuguese) |
+| Images | WebP at 640, 960, 1280 and 1920 px with `srcset` and `sizes`, so a phone downloads the 640 px file; the hero image is preloaded for a faster first paint |
+| Layout | Filter chips scroll sideways instead of wrapping into tall blocks, headlines scale down to 34 px, buttons wrap instead of overflowing, single-column cards |
+| Accessibility | axe-core: 0 violations on every English, Portuguese and 2.0 page at 1440 and 390 px (40 runs) |
+
 ## How the audit was run
 
 | Round | What | Models | Output |
@@ -197,7 +222,7 @@ Considered and not changed: the directory keeps all 500 companies in one page so
 
 ```
 site/        built website, deployed as-is (EN at /, PT-PT at /pt/)
-src/         styles3.css, app3.js, boot3.js (v2.1 English); styles.css, app.js, boot.js (v2.0, Portuguese snapshot)
+src/         styles3.css, app3.js, boot3.js (v2.1, both languages); styles.css, app.js, boot.js (v2.0, archived at /v2/)
 tools/       build3.py (v2.1 generator), build.py (v2.0 generator), content_en.py, content_pt.json, findings.json,
              translate_pt.py, review_pt.py, apply_pt.py, make_og.py, make_readme_graphics.py
 static/      .htaccess, robots.txt, llms.txt, security.txt, manifest, icons
@@ -213,7 +238,7 @@ evidence/    screenshots of the live site
 ## Build and deploy
 
 ```bash
-python3 tools/build3.py site       # v2.1: English pages + frozen v2.0 Portuguese snapshot, sitemap and assets
+python3 tools/build3.py site       # v2.1 in English and Portuguese, the v2.0 archive at /v2/, sitemap and assets
 python3 tools/make_og.py           # Open Graph cards (EN + PT)
 python3 tools/make_readme_graphics.py
 ```
@@ -225,9 +250,9 @@ The build needs Python 3.10+ and Pillow for the graphics; the site itself has no
 
 ## Image credits
 
-The v2.1 English pages use photographs of Unicorn Factory Lisboa and the Beato Innovation District, © Unicorn Factory Lisboa and Beato Innovation District (photographers Carla Pires, Laís Pereira, André Vieira and Andreia Mayer), and archive photographs of the Manutenção Militar published by the Beato Innovation District. Partner, program, hub and award logos are © their owners. All are reproduced only to illustrate this unsolicited proposal and will be removed on request.
+The v2.1 pages use photographs of Unicorn Factory Lisboa and the Beato Innovation District, © Unicorn Factory Lisboa and Beato Innovation District (photographers Carla Pires, Laís Pereira, André Vieira and Andreia Mayer), and archive photographs of the Manutenção Militar published by the Beato Innovation District. Partner, program, hub and award logos are © their owners. All are reproduced only to illustrate this unsolicited proposal and will be removed on request.
 
-The v2.0 Portuguese pages use photographs and footage from Wikimedia Commons under the licences below:
+The archived v2.0 pages at `/v2/` use photographs and footage from Wikimedia Commons under the licences below:
 
 | File | Source | Author | Licence |
 |---|---|---|---|
@@ -238,6 +263,7 @@ Unicorn Factory Lisboa logo © Câmara Municipal de Lisboa, used to illustrate t
 ## Changelog
 
 - **2.1** (13 Dec 2026) English edition redesigned as a global startup hub after benchmarking Station F, Hub71, Plug and Play, Factory Berlin, MaRS and Founders Factory: photo heroes with scrims, key-figures bars, audience doors, deadline cards with program logos and live countdowns, a 42-logo partner marquee, recognition row, hub cards with hub logos, featured startups with logos, event cards with posters, founder photos, history then-and-now, structured footer, visible navigation. Accessibility widget expanded to 30 options with a full audio page reader, read-on-hover and focus, page description, voice choice, keyboard shortcuts, 10 profiles, colour-blind filters, magnifier, reading mask, simple reading mode and more. The proposal notice is now a small dismissible strip that never covers content. axe-core: 0 violations on every English page, desktop and mobile.
+- **2.1, update** (13 Dec 2026) The vibrant 2.0 design is back as an option, through a header pill, at `/v2/` and `/v2/pt/` (noindex). The Portuguese edition is fully rebuilt on 2.1: 436 new strings drafted by Claude Sonnet 5.5 and reviewed by GPT-5.6 Terra, then a final pt-PT proofread of all 1,873 rendered strings. English proofread: 62 copy fixes and 4 corrected findings. Mobile audit at 320 to 768 px: no overflow on any page, touch targets of 24 px or more, 640 px image variants and a preloaded hero image. axe-core: 0 violations in both languages and in the 2.0 archive.
 - **2.0** (13 Dec 2026) Round-3 review by Claude Opus 4.8 and GPT-5.6 Terra implemented (focus management, honest structured data, calendar escaping, content-hash caching, stricter CSP). Full rebuild: new "loud and flat" design system, nine pages, complete European Portuguese edition, accessibility widget, real photography, live program board, cost builder, stage finder, event countdowns and calendar files, a 500-company directory, {{N}} findings (up from 23), content-integrity pillar, regenerated graphics with measured numbers only.
 - **1.1** Round 2 fixes from Claude Opus 4.8 and GPT-5.4: CSP, clean URLs, breadcrumbs, reduced motion.
 - **1.0** First audit and seven-page proposal.

@@ -1,0 +1,132 @@
+{
+ "fixes": [
+  {
+   "id": "319",
+   "pt": "Saltam faíscas num evento noturno nas naves da antiga padaria",
+   "why": "Formulação mais idiomática e terminologia consistente para o espaço."
+  },
+  {
+   "id": "322",
+   "pt": "criadas em Lisboa.",
+   "why": "Mais natural para empresas do que «feitas»."
+  },
+  {
+   "id": "324",
+   "pt": "atualmente no programa",
+   "why": "Formulação mais concisa e natural."
+  },
+  {
+   "id": "345",
+   "pt": "A nave de arcadas do Beato Innovation District",
+   "why": "Tradução mais precisa e natural de «arched hall»."
+  },
+  {
+   "id": "350",
+   "pt": "Programa de Inovação para Educadores",
+   "why": "«Program» deve ser traduzido; a designação atual ficou por traduzir."
+  },
+  {
+   "id": "352",
+   "pt": "A linha de produção da Manutenção Militar. Há mais de um século que estas naves são um lugar de trabalho e aprendizagem.",
+   "why": "«Naves» é mais adequado do que «salas» neste contexto e mantém a consistência."
+  },
+  {
+   "id": "363",
+   "pt": "A nave de arcadas do Beato Innovation District cheia de gente",
+   "why": "Consistência com a descrição equivalente e terminologia mais precisa."
+  },
+  {
+   "id": "368",
+   "pt": "Uma fábrica, de novo",
+   "why": "Mais direto e natural para o tom de título."
+  },
+  {
+   "id": "373",
+   "pt": "Os silos com a faixa cor-de-rosa do «unicórnio»",
+   "why": "A faixa é aplicada aos silos; não são os silos que estão pintados."
+  },
+  {
+   "id": "377",
+   "pt": "A ala sul da Manutenção Militar, junto ao rio, quatro quilómetros a leste da Praça do Comércio.",
+   "why": "«A leste de» é a formulação geográfica mais idiomática."
+  },
+  {
+   "id": "384",
+   "pt": "43 de",
+   "why": "A tradução atual altera o sentido de «out» e não funciona como fragmento."
+  },
+  {
+   "id": "393",
+   "pt": "Detetados durante a reconstrução",
+   "why": "Concorda com «findings» implícito e é mais natural no contexto de auditoria."
+  },
+  {
+   "id": "400",
+   "pt": "Tabela de problemas, desloca-se horizontalmente em ecrãs pequenos",
+   "why": "Mantém o sentido descritivo do original, em vez de dar uma instrução ao utilizador."
+  },
+  {
+   "id": "409",
+   "pt": "Cabeçalho de nível {n}",
+   "why": "«Cabeçalho» é a terminologia de acessibilidade mais adequada para heading."
+  },
+  {
+   "id": "414",
+   "pt": "Pausar leitura (Alt + R)",
+   "why": "Formatação consistente para o atalho de teclado."
+  },
+  {
+   "id": "418",
+   "pt": "Leitura em pausa em {i} de {n}. Prima Reproduzir para continuar.",
+   "why": "Formulação mais natural para um anúncio de leitor de ecrã."
+  },
+  {
+   "id": "419",
+   "pt": "Esta página é {t}. Tem {n} secções: {s}. Existem {l} ligações. Prima Alt + R para ler a página, Alt + H para navegar entre títulos, Alt + A para as opções de acessibilidade.",
+   "why": "Melhora a instrução de navegação e uniformiza a formatação dos atalhos."
+  },
+  {
+   "id": "424",
+   "pt": "Tamanho do texto: {n} %",
+   "why": "Formato mais habitual e conciso para uma percentagem na interface."
+  },
+  {
+   "id": "431",
+   "pt": "Volume: {n} %.",
+   "why": "Formato mais natural e conciso para uma percentagem na interface."
+  },
+  {
+   "id": "432",
+   "pt": "Página: {t}. Prima Alt + R para a ouvir em voz alta.",
+   "why": "Formatação consistente para o atalho de teclado."
+  },
+  {
+   "id": "433",
+   "pt": "Encerra em {d}, às 23:59 (hora de Lisboa)",
+   "why": "«Em» é necessário com datas; acrescenta-se «às» antes da hora."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 4617,
+  "completion_tokens": 3274,
+  "total_tokens": 7891,
+  "cost": 0.050829,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 4614,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.050829,
+   "upstream_inference_prompt_cost": 0.011541,
+   "upstream_inference_completions_cost": 0.039288
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2457,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ }
+}

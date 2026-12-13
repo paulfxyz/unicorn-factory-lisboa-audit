@@ -1,0 +1,127 @@
+{
+ "fixes": [
+  {
+   "id": 1301,
+   "fixed": "PUY automates confirmation of operations at the intersection of finance, treasury and risk teams.",
+   "why": "Typo and incorrect preposition."
+  },
+  {
+   "id": 1307,
+   "fixed": "AI route optimisation for logistics and field service, cutting costs and emissions",
+   "why": "British spelling."
+  },
+  {
+   "id": 1318,
+   "fixed": "We help expats cut bureaucracy",
+   "why": "Remove unnecessary preposition."
+  },
+  {
+   "id": 1324,
+   "fixed": "AI inbox triage built for investors. It scores every pitch and drafts every reply.",
+   "why": "Capitalisation and sentence fragment."
+  },
+  {
+   "id": 1335,
+   "fixed": "Integrity, authenticity and validity before and after a cyberattack",
+   "why": "Capitalisation and punctuation."
+  },
+  {
+   "id": 1337,
+   "fixed": "The agentic recruiting platform",
+   "why": "Sentence case."
+  },
+  {
+   "id": 1384,
+   "fixed": "Next-gen maritime surveillance platform, real-time intel for faster, smarter, cost-effective ops",
+   "why": "Typo, capitalisation and hyphenation."
+  },
+  {
+   "id": 1423,
+   "fixed": "Next-gen accounting for SMEs – automated by AI and supervised by certified accountants",
+   "why": "Sentence case and punctuation."
+  },
+  {
+   "id": 1434,
+   "fixed": "AI pricing made simple",
+   "why": "Sentence case."
+  },
+  {
+   "id": 1451,
+   "fixed": "The next generation of travel technologies",
+   "why": "Sentence case and missing preposition."
+  },
+  {
+   "id": 1458,
+   "fixed": "All-in-one ticketing, marketing and social platform for event organisers",
+   "why": "British spelling."
+  },
+  {
+   "id": 1460,
+   "fixed": "The AI-powered travel planner",
+   "why": "Sentence case and compound-adjective hyphenation."
+  },
+  {
+   "id": 1466,
+   "fixed": "Solving the supplement “noise” problem: too much conflicting information and too little clarity.",
+   "why": "Improve grammar and clarity."
+  },
+  {
+   "id": 1469,
+   "fixed": "Replacing human phone calls for traditional industries",
+   "why": "Spelling and unnecessary comma."
+  },
+  {
+   "id": 1473,
+   "fixed": "Show your kids the world – guilt-free screen time",
+   "why": "Sentence case and punctuation."
+  },
+  {
+   "id": 1475,
+   "fixed": "Committed to making mental health care accessible and compassionate.",
+   "why": "Missing conjunction."
+  },
+  {
+   "id": 1478,
+   "fixed": "Talk to a paediatrician on WhatsApp in minutes",
+   "why": "British spelling."
+  },
+  {
+   "id": 1481,
+   "fixed": "Ops on auto: the operations layer for high-pressure buildings: people, agents and robots as one.",
+   "why": "Punctuation and sentence case."
+  },
+  {
+   "id": 1539,
+   "fixed": "The world’s AI operating system for business",
+   "why": "Sentence case."
+  },
+  {
+   "id": 1542,
+   "fixed": "Cyber-resilience built into everyday operations",
+   "why": "Sentence case."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 6143,
+  "completion_tokens": 3100,
+  "total_tokens": 9243,
+  "cost": 0.052556,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 6140,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.052556,
+   "upstream_inference_prompt_cost": 0.015356,
+   "upstream_inference_completions_cost": 0.0372
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2549,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ }
+}

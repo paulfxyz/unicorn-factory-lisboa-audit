@@ -1,0 +1,337 @@
+[
+ {
+  "id": "3",
+  "pt": "por Paul Fleury — não é o site oficial da Unicorn Factory Lisboa.",
+  "why": "Corrige a construção frásica e mantém o aviso claro."
+ },
+ {
+  "id": "13",
+  "pt": "Inglês",
+  "why": "Nome do idioma em português."
+ },
+ {
+  "id": "15",
+  "pt": "Ver candidaturas abertas",
+  "why": "Formulação mais natural e específica para oportunidades de candidatura."
+ },
+ {
+  "id": "20",
+  "pt": "Painel Alt+A · Alt+R ler · Alt+N seguinte · Alt+B anterior · Alt+H cabeçalho · Alt+D descrever",
+  "why": "«Cabeçalho» é o termo adequado para headings em contexto de acessibilidade."
+ },
+ {
+  "id": "27",
+  "pt": "Perfis com um toque",
+  "why": "Falta a preposição; formulação idiomática."
+ },
+ {
+  "id": "32",
+  "pt": "Cognição e aprendizagem",
+  "why": "Formulação mais natural para esta categoria de acessibilidade."
+ },
+ {
+  "id": "56",
+  "pt": "Não está a ler.",
+  "why": "Estado mais natural e claro para a leitura em voz alta."
+ },
+ {
+  "id": "57",
+  "pt": "O seu navegador não consegue ler em voz alta. O seu próprio leitor de ecrã funcionará neste site: usa marcos, títulos e controlos identificados em todo o lado.",
+  "why": "Melhora a concordância temporal e substitui o literal «etiquetados» por terminologia mais natural."
+ },
+ {
+  "id": "58",
+  "pt": "Ler em voz alta o que está sob o cursor ou em foco",
+  "why": "Corrige a construção incompleta e torna a etiqueta clara."
+ },
+ {
+  "id": "63",
+  "pt": "Lê o título da página quando esta é carregada e anuncia cada definição alterada.",
+  "why": "Elimina a ambiguidade de «ao carregar» e traduz «announces»."
+ },
+ {
+  "id": "68",
+  "pt": "Tipo de letra de fácil leitura",
+  "why": "Formulação mais idiomática."
+ },
+ {
+  "id": "72",
+  "pt": "Maior espaçamento entre linhas",
+  "why": "«Taller lines» refere-se ao espaçamento/altura de linha, não à altura física das linhas."
+ },
+ {
+  "id": "79",
+  "pt": "Protanopia (cegueira ao vermelho)",
+  "why": "Descrição mais correta e clara da condição."
+ },
+ {
+  "id": "80",
+  "pt": "Deuteranopia (cegueira ao verde)",
+  "why": "Descrição mais correta e clara da condição."
+ },
+ {
+  "id": "81",
+  "pt": "Tritanopia (cegueira ao azul)",
+  "why": "Descrição mais correta e clara da condição."
+ },
+ {
+  "id": "84",
+  "pt": "Seguir as definições do dispositivo",
+  "why": "Esclarece que se seguem as preferências de tema do dispositivo."
+ },
+ {
+  "id": "89",
+  "pt": "Escala de cinzentos",
+  "why": "Termo habitual para «greyscale»."
+ },
+ {
+  "id": "107",
+  "pt": "Congela a faixa de logótipos, as transições e o deslocamento suave.",
+  "why": "«Marquee» é uma faixa contínua, não um carrossel."
+ },
+ {
+  "id": "118",
+  "pt": "Este site também funciona com o seu leitor de ecrã (VoiceOver, NVDA, JAWS, TalkBack): marcos, ligação para avançar diretamente para o conteúdo, títulos reais, controlos identificados e sem armadilhas de teclado.",
+  "why": "«Ligação para saltar» é literal e pouco claro; melhora também a terminologia dos controlos."
+ },
+ {
+  "id": "120",
+  "pt": "Guardado apenas neste dispositivo. Sem cookies, sem rastreio.",
+  "why": "«Rastreio» é a forma mais natural em pt-PT neste contexto."
+ },
+ {
+  "id": "121",
+  "pt": "Os silos da Unicorn Factory Lisboa no Beato, com uma enorme faixa cor-de-rosa de «unicórnio»",
+  "why": "Evita a construção pouco natural «pintados com um cartaz»."
+ },
+ {
+  "id": "124",
+  "pt": "até se tornar realidade.",
+  "why": "Completa naturalmente o fragmento com a frase anterior, sem tratamento por «tu»."
+ },
+ {
+  "id": "125",
+  "pt": "Incubação a partir de 90 € por mês, sem ficar com capital, um programa global de scaleup e seis hubs setoriais, tudo gerido a partir de uma antiga padaria militar do século XIX, no Beato.",
+  "why": "Repõe o sentido de «run from» e melhora a pontuação."
+ },
+ {
+  "id": "130",
+  "pt": "Candidate-se através da F6S",
+  "why": "Preposição mais natural para uma plataforma de candidaturas."
+ },
+ {
+  "id": "136",
+  "pt": "participação no capital adquirida",
+  "why": "«Capital retido» não traduz corretamente «equity taken»."
+ },
+ {
+  "id": "143",
+  "pt": "Onde se enquadra?",
+  "why": "Evita o tratamento por «seu» e mantém o tom direto."
+ },
+ {
+  "id": "144",
+  "pt": "Quatro portas, consoante a fase. Cada uma dá acesso direto à página com preços, datas e link de candidatura.",
+  "why": "Evita o tratamento por «sua» e torna a chamada à ação mais natural."
+ },
+ {
+  "id": "148",
+  "pt": "Incubação a partir de 90 € por mês: mentores, 150 investidores, 20 parceiros empresariais. Candidate-se online, sem empresa constituída.",
+  "why": "«Candidate-se» é mais adequado do que «Adira» e explicita corretamente que não é necessária uma empresa."
+ },
+ {
+  "id": "151",
+  "pt": "Já captei investimento e quero expandir internacionalmente",
+  "why": "«Ir global» é pouco natural em pt-PT."
+ },
+ {
+  "id": "156",
+  "pt": "Lance um piloto, patrocine um desafio, integre um júri ou junte-se a um hub setorial como parceiro.",
+  "why": "«Lançar um piloto» é a formulação idiomática."
+ },
+ {
+  "id": "162",
+  "pt": "Prazos atualizados em tempo real",
+  "why": "Transmite claramente que os prazos são atualizados em direto."
+ },
+ {
+  "id": "180",
+  "pt": "As empresas lançam pilotos com startups incubadas, os fundos integram júris e as universidades encaminham fundadores. Uma seleção dos parceiros listados no site oficial:",
+  "why": "«Encaminham fundadores» é mais natural neste contexto do que «enviam»."
+ },
+ {
+  "id": "181",
+  "pt": "Pausar animação dos logótipos",
+  "why": "Rótulo mais claro para leitores de ecrã."
+ },
+ {
+  "id": "182",
+  "pt": "Reproduzir animação dos logótipos",
+  "why": "Rótulo mais claro para leitores de ecrã."
+ },
+ {
+  "id": "203",
+  "pt": "260 startups atualmente no programa",
+  "why": "Ordem de palavras mais natural."
+ },
+ {
+  "id": "204",
+  "pt": "Pesquisar as 500 startups",
+  "why": "Evita ambiguidade sobre o que é pesquisado."
+ },
+ {
+  "id": "206",
+  "pt": "Nas suas palavras",
+  "why": "Expressão idiomática para «In their words»."
+ },
+ {
+  "id": "214",
+  "pt": "Demo Days, almoços da comunidade e workshops. A maioria é gratuita; as inscrições são feitas na Luma.",
+  "why": "Formulação mais natural e completa."
+ },
+ {
+  "id": "225",
+  "pt": "Quatro admissões para incubação por ano, candidaturas setoriais todo o ano e seis hubs com adesão a qualquer momento.",
+  "why": "Evita os calques pouco naturais «entradas de incubação» e «aceitam membros todos os dias»."
+ },
+ {
+  "id": "226",
+  "pt": "A plataforma de startups da Câmara Municipal de Lisboa, redesenhada como proposta aberta. Incubação a partir de 90 € por mês, um programa global para scaleups, seis hubs setoriais e 500 startups.",
+  "why": "«A partir de» corresponde melhor a «from» e «para scaleups» corrige a construção."
+ },
+ {
+  "id": "252",
+  "pt": "Mission Carbon 0",
+  "why": "O nome do programa deve manter-se inalterado."
+ },
+ {
+  "id": "273",
+  "pt": "Mensalidade",
+  "why": "«Adesão» não designa claramente o valor mensal."
+ },
+ {
+  "id": "276",
+  "pt": "120 € de inscrição վճamento único",
+  "why": "Indica corretamente que se trata de um pagamento único."
+ },
+ {
+  "id": "287",
+  "pt": "O que inclui",
+  "why": "Formulação mais natural e impessoal para esta secção."
+ },
+ {
+  "id": "292",
+  "pt": "Quatro períodos de admissão por ano",
+  "why": "«Entradas» é um calque pouco natural para «intakes»."
+ },
+ {
+  "id": "293",
+  "pt": "A edição de inverno fechou a 1 de dezembro. O próximo período de candidaturas está destacado.",
+  "why": "Evita a construção pouco fluida «a próxima a que se candidatar»."
+ },
+ {
+  "id": "319",
+  "pt": "Saltam faíscas num evento noturno nas naves da antiga padaria",
+  "why": "Formulação mais idiomática e terminologia consistente para o espaço."
+ },
+ {
+  "id": "322",
+  "pt": "criadas em Lisboa.",
+  "why": "Mais natural para empresas do que «feitas»."
+ },
+ {
+  "id": "324",
+  "pt": "atualmente no programa",
+  "why": "Formulação mais concisa e natural."
+ },
+ {
+  "id": "345",
+  "pt": "A nave de arcadas do Beato Innovation District",
+  "why": "Tradução mais precisa e natural de «arched hall»."
+ },
+ {
+  "id": "350",
+  "pt": "Programa de Inovação para Educadores",
+  "why": "«Program» deve ser traduzido; a designação atual ficou por traduzir."
+ },
+ {
+  "id": "352",
+  "pt": "A linha de produção da Manutenção Militar. Há mais de um século que estas naves são um lugar de trabalho e aprendizagem.",
+  "why": "«Naves» é mais adequado do que «salas» neste contexto e mantém a consistência."
+ },
+ {
+  "id": "363",
+  "pt": "A nave de arcadas do Beato Innovation District cheia de gente",
+  "why": "Consistência com a descrição equivalente e terminologia mais precisa."
+ },
+ {
+  "id": "368",
+  "pt": "Uma fábrica, de novo",
+  "why": "Mais direto e natural para o tom de título."
+ },
+ {
+  "id": "373",
+  "pt": "Os silos com a faixa cor-de-rosa do «unicórnio»",
+  "why": "A faixa é aplicada aos silos; não são os silos que estão pintados."
+ },
+ {
+  "id": "377",
+  "pt": "A ala sul da Manutenção Militar, junto ao rio, quatro quilómetros a leste da Praça do Comércio.",
+  "why": "«A leste de» é a formulação geográfica mais idiomática."
+ },
+ {
+  "id": "384",
+  "pt": "43 de",
+  "why": "A tradução atual altera o sentido de «out» e não funciona como fragmento."
+ },
+ {
+  "id": "393",
+  "pt": "Detetados durante a reconstrução",
+  "why": "Concorda com «findings» implícito e é mais natural no contexto de auditoria."
+ },
+ {
+  "id": "400",
+  "pt": "Tabela de problemas, desloca-se horizontalmente em ecrãs pequenos",
+  "why": "Mantém o sentido descritivo do original, em vez de dar uma instrução ao utilizador."
+ },
+ {
+  "id": "409",
+  "pt": "Cabeçalho de nível {n}",
+  "why": "«Cabeçalho» é a terminologia de acessibilidade mais adequada para heading."
+ },
+ {
+  "id": "414",
+  "pt": "Pausar leitura (Alt + R)",
+  "why": "Formatação consistente para o atalho de teclado."
+ },
+ {
+  "id": "418",
+  "pt": "Leitura em pausa em {i} de {n}. Prima Reproduzir para continuar.",
+  "why": "Formulação mais natural para um anúncio de leitor de ecrã."
+ },
+ {
+  "id": "419",
+  "pt": "Esta página é {t}. Tem {n} secções: {s}. Existem {l} ligações. Prima Alt + R para ler a página, Alt + H para navegar entre títulos, Alt + A para as opções de acessibilidade.",
+  "why": "Melhora a instrução de navegação e uniformiza a formatação dos atalhos."
+ },
+ {
+  "id": "424",
+  "pt": "Tamanho do texto: {n} %",
+  "why": "Formato mais habitual e conciso para uma percentagem na interface."
+ },
+ {
+  "id": "431",
+  "pt": "Volume: {n} %.",
+  "why": "Formato mais natural e conciso para uma percentagem na interface."
+ },
+ {
+  "id": "432",
+  "pt": "Página: {t}. Prima Alt + R para a ouvir em voz alta.",
+  "why": "Formatação consistente para o atalho de teclado."
+ },
+ {
+  "id": "433",
+  "pt": "Encerra em {d}, às 23:59 (hora de Lisboa)",
+  "why": "«Em» é necessário com datas; acrescenta-se «às» antes da hora."
+ }
+]

@@ -1,0 +1,107 @@
+{
+ "fixes": [
+  {
+   "id": 1058,
+   "fixed": "We build AI audioguides, personalised in real time, for museums, municipalities and tour operators.",
+   "why": "Corrects AI capitalisation and British spelling."
+  },
+  {
+   "id": 1108,
+   "fixed": "AI-first CRM and omnichannel agents to automate support, boost sales and scale growth with governance",
+   "why": "Adds missing punctuation for clarity."
+  },
+  {
+   "id": 1123,
+   "fixed": "We bring mental health to everyone through everyday items and a connection with a psychologist",
+   "why": "Corrects capitalisation and wording."
+  },
+  {
+   "id": 1133,
+   "fixed": "✨ Our AI agents turn public web and app data into decision-ready market intelligence, at scale.",
+   "why": "Adds missing space after emoji."
+  },
+  {
+   "id": 1141,
+   "fixed": "The sovereign AI meeting platform: secure EU-hosted video with multilingual transcripts and anti-deepfake protection",
+   "why": "Corrects grammar and plural agreement."
+  },
+  {
+   "id": 1146,
+   "fixed": "LegalTech helping tech professionals and founders get the UK Global Talent Visa",
+   "why": "Uses consistent terminology."
+  },
+  {
+   "id": 1150,
+   "fixed": "The AI workforce for self-storage",
+   "why": "Corrects compound modifier."
+  },
+  {
+   "id": 1178,
+   "fixed": "Meet the people you're hoping to cross paths with at events and in your communities",
+   "why": "Corrects awkward phrasing and capitalisation."
+  },
+  {
+   "id": 1183,
+   "fixed": "New-generation superfan monetisation platform for music, sports and Web3 communities",
+   "why": "Uses British spelling and consistent capitalisation."
+  },
+  {
+   "id": 1197,
+   "fixed": "We build AI tools for medical imaging to help radiologists work smarter, not harder.",
+   "why": "Corrects capitalisation and hyphenation."
+  },
+  {
+   "id": 1203,
+   "fixed": "Professional session musicians who record your music via livestream",
+   "why": "Improves awkward wording."
+  },
+  {
+   "id": 1223,
+   "fixed": "AI-native architectural visualisation studio",
+   "why": "Uses British spelling."
+  },
+  {
+   "id": 1256,
+   "fixed": "Legal answers in minutes, not days – AI-powered, lawyer-backed and built into your workflow.",
+   "why": "Uses an en dash and removes unnecessary comma."
+  },
+  {
+   "id": 1272,
+   "fixed": "Open Finance data intelligence to democratise access to credit",
+   "why": "Uses British spelling."
+  },
+  {
+   "id": 1273,
+   "fixed": "Pitaia is an AI-powered personal storefront for content creators to sell digital products and services",
+   "why": "Completes truncated word."
+  },
+  {
+   "id": 1297,
+   "fixed": "We give businesses and people alike fair advantages against cybercriminals' phishing and account takeovers",
+   "why": "Corrects grammar, capitalisation and possessive form."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 6215,
+  "completion_tokens": 1568,
+  "total_tokens": 7783,
+  "cost": 0.034352,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 6212,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.034352,
+   "upstream_inference_prompt_cost": 0.015536,
+   "upstream_inference_completions_cost": 0.018816
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1034,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,1087 @@
+[
+ {
+  "id": 1,
+  "fixed": "A plataforma de startups da Câmara Municipal de Lisboa: incubação a partir de 90 € por mês, sem participação no capital, um programa global de scaleup, seis hubs setoriais e 500 startups. Proposta de reformulação.",
+  "why": "Formulação mais natural e clara.",
+  "text": "A plataforma de startups da Câmara Municipal de Lisboa: incubação desde 90 € por mês sem ficar com capital, um programa global de scaleup, seis hubs setoriais e 500 startups. Proposta de reformulação.",
+  "page": "home"
+ },
+ {
+  "id": 6,
+  "fixed": "Por Paul Fleury — não é o site oficial da Unicorn Factory Lisboa.",
+  "why": "Maiúscula inicial.",
+  "text": "por Paul Fleury — não é o site oficial da Unicorn Factory Lisboa.",
+  "page": "home"
+ },
+ {
+  "id": 21,
+  "fixed": "EN — Ler em inglês",
+  "why": "Tradução para português.",
+  "text": "EN, read in English",
+  "page": "home"
+ },
+ {
+  "id": 43,
+  "fixed": "Painel: Alt+A · Ler: Alt+R · Seguinte: Alt+N · Anterior: Alt+B · Título: Alt+H · Descrever: Alt+D",
+  "why": "Instruções mais claras.",
+  "text": "Painel Alt+A · Alt+R ler · Alt+N seguinte · Alt+B anterior · Alt+H cabeçalho · Alt+D descrever",
+  "page": "home"
+ },
+ {
+  "id": 45,
+  "fixed": "Nenhuma opção ativa",
+  "why": "Rótulo mais claro.",
+  "text": "nenhuma ativa",
+  "page": "home"
+ },
+ {
+  "id": 145,
+  "fixed": "Este site também funciona com o seu leitor de ecrã (VoiceOver, NVDA, JAWS, TalkBack): marcos, ligação para aceder diretamente ao conteúdo, títulos reais, controlos identificados e sem armadilhas de teclado.",
+  "why": "Formulação mais natural.",
+  "text": "Este site também funciona com o seu leitor de ecrã (VoiceOver, NVDA, JAWS, TalkBack): marcos, ligação para avançar diretamente para o conteúdo, títulos reais, controlos identificados e sem armadilhas de teclado.",
+  "page": "home"
+ },
+ {
+  "id": 156,
+  "fixed": "domingo, 13 de dezembro",
+  "why": "Formato de data.",
+  "text": "dom, 13 dez",
+  "page": "home"
+ },
+ {
+  "id": 167,
+  "fixed": "Entre os 10 principais hubs de startups na Europa, Financial Times 2024",
+  "why": "Evita anglicismo desnecessário.",
+  "text": "Top 10 de hubs de startups na Europa, Financial Times 2024",
+  "page": "home"
+ },
+ {
+  "id": 172,
+  "fixed": "Quatro portas, consoante a fase. Cada uma dá acesso direto à página com preços, datas e ligação para candidatura.",
+  "why": "«Ligação» em vez de «link».",
+  "text": "Quatro portas, consoante a fase. Cada uma dá acesso direto à página com preços, datas e link de candidatura.",
+  "page": "home"
+ },
+ {
+  "id": 190,
+  "fixed": "Tenho 8 ou mais anos, ou sou docente",
+  "why": "Formulação mais clara.",
+  "text": "Tenho 8 a 18+ anos, ou ensino",
+  "page": "home"
+ },
+ {
+  "id": 196,
+  "fixed": "Mostrar opções para:",
+  "why": "Rótulo de filtro mais claro.",
+  "text": "Mostrar o que serve:",
+  "page": "home"
+ },
+ {
+  "id": 205,
+  "fixed": "Prazo: domingo, 13 de dezembro, às 23:59 (hora de Lisboa)",
+  "why": "Formato de data.",
+  "text": "Prazo: dom, 13 dez, às 23:59 (hora de Lisboa)",
+  "page": "home"
+ },
+ {
+  "id": 210,
+  "fixed": "terça-feira, 15 de dezembro",
+  "why": "Formato de data.",
+  "text": "ter, 15 dez",
+  "page": "home"
+ },
+ {
+  "id": 211,
+  "fixed": "Prazo: terça-feira, 15 de dezembro, às 23:59 (hora de Lisboa)",
+  "why": "Formato de data.",
+  "text": "Prazo: ter, 15 dez, às 23:59 (hora de Lisboa)",
+  "page": "home"
+ },
+ {
+  "id": 215,
+  "fixed": "domingo, 10 de janeiro",
+  "why": "Formato de data.",
+  "text": "dom, 10 jan",
+  "page": "home"
+ },
+ {
+  "id": 216,
+  "fixed": "Prazo: domingo, 10 de janeiro, às 23:59 (hora de Lisboa)",
+  "why": "Formato de data.",
+  "text": "Prazo: dom, 10 jan, às 23:59 (hora de Lisboa)",
+  "page": "home"
+ },
+ {
+  "id": 234,
+  "fixed": "21–22 de dezembro",
+  "why": "Formato de data.",
+  "text": "21–22 de dez.",
+  "page": "home"
+ },
+ {
+  "id": 281,
+  "fixed": "Gere todos os seus calendários e marque reuniões com IA por email e WhatsApp.",
+  "why": "Verbo e construção mais naturais.",
+  "text": "Gira todos os seus calendários e marca reuniões com IA no email e no WhatsApp.",
+  "page": "home"
+ },
+ {
+  "id": 283,
+  "fixed": "A Punctual é uma plataforma de funcionários autónomos de IA e uma API que automatiza operações transacionais.",
+  "why": "Melhora a clareza e a concordância.",
+  "text": "A Punctual é a plataforma de funcionários de IA autónomos e API que automatiza operações transacionais.",
+  "page": "home"
+ },
+ {
+  "id": 286,
+  "fixed": "A uTripo é uma app de descoberta e reservas de viagens com feed de vídeo.",
+  "why": "Falta o artigo definido.",
+  "text": "uTripo é uma app de descoberta e reservas de viagens com feed de vídeo.",
+  "page": "home"
+ },
+ {
+  "id": 289,
+  "fixed": "«A dada altura, 33% dos nossos contactos vieram da UFL.»",
+  "why": "Aspas tipográficas em português.",
+  "text": "“A dada altura, 33% dos nossos contactos vieram da UFL.”",
+  "page": "home"
+ },
+ {
+  "id": 293,
+  "fixed": "«Quando comecei a Lampsy, não tínhamos equipa, dinheiro nem tração. Pouco mais de um ano depois, ganhávamos concursos internacionais.»",
+  "why": "Aspas tipográficas em português.",
+  "text": "“Quando comecei a Lampsy, não tínhamos equipa, dinheiro nem tração. Pouco mais de um ano depois, ganhávamos concursos internacionais.”",
+  "page": "home"
+ },
+ {
+  "id": 297,
+  "fixed": "«O apoio e as oportunidades valeram muito mais do que investimos na incubação.»",
+  "why": "Aspas tipográficas em português.",
+  "text": "“O apoio e as oportunidades valeram muito mais do que investimos na incubação.”",
+  "page": "home"
+ },
+ {
+  "id": 301,
+  "fixed": "Ainda este mês",
+  "why": "Formulação mais natural.",
+  "text": "A seguir, este mês",
+  "page": "home"
+ },
+ {
+  "id": 305,
+  "fixed": "Demo Day · impacto social",
+  "why": "Capitalização consistente do nome do evento.",
+  "text": "Demo day · impacto social",
+  "page": "home"
+ },
+ {
+  "id": 317,
+  "fixed": "Demo Day online · economia circular",
+  "why": "Capitalização consistente do nome do evento.",
+  "text": "Demo day online · economia circular",
+  "page": "home"
+ },
+ {
+  "id": 340,
+  "fixed": "Fotografias © Unicorn Factory Lisboa e Beato Innovation District (fotografias de Carla Pires, Laís Pereira, André Vieira e Andreia Mayer); fotografias de arquivo da Manutenção Militar cedidas pelo Beato Innovation District. Os logótipos dos parceiros, programas e prémios © pertencem aos respetivos titulares. Estes elementos são reproduzidos apenas para ilustrar esta proposta não solicitada. O nome e o logótipo da Unicorn Factory Lisboa são marcas dos respetivos titulares, aqui apresentados apenas para efeitos de avaliação.",
+  "why": "Texto em inglês numa página em português.",
+  "text": "Photos © Unicorn Factory Lisboa and Beato Innovation District (photographers Carla Pires, Laís Pereira, André Vieira, Andreia Mayer); archive photos of the Manutenção Militar courtesy of the Beato Innovation District. Partner, program and award logos © their owners. All are reproduced only to illustrate this unsolicited proposal. O nome e o logótipo da Unicorn Factory Lisboa são marcas dos respetivos titulares, aqui apresentados apenas para efeitos de avaliação.",
+  "page": "home"
+ },
+ {
+  "id": 342,
+  "fixed": "Versão em inglês",
+  "why": "Rótulo em português.",
+  "text": "English version",
+  "page": "home"
+ },
+ {
+  "id": 422,
+  "fixed": "«Dos nossos atuais investidores aos melhores mentores, conhecemo-los através do programa. Foi um ponto de viragem.»",
+  "why": "Aspas tipográficas em português.",
+  "text": "“Dos nossos atuais investidores aos melhores mentores, conhecemo-los através do programa. Foi um ponto de viragem.”",
+  "page": "programs"
+ },
+ {
+  "id": 429,
+  "fixed": "Programa de incubação da Unicorn Factory Lisboa: 90 € + IVA por mês, 120 € de inscrição, 0% do capital, online a partir de qualquer lugar. Quatro ciclos por ano, critérios de seleção, simulador de custos.",
+  "why": "Espaçamento monetário consistente.",
+  "text": "Programa de incubação da Unicorn Factory Lisboa: 90 € + IVA por mês, 120 € de inscrição, 0% do capital, online a partir de qualquer lugar. Quatro ciclos por ano, critérios de seleção, simulador de custos.",
+  "page": "incubation"
+ },
+ {
+  "id": 430,
+  "fixed": "Incubação a 90 € por mês, sem ficar com capital — Unicorn Factory Lisboa",
+  "why": "Espaçamento monetário consistente.",
+  "text": "Incubação a 90 € por mês, sem ficar com capital — Unicorn Factory Lisboa",
+  "page": "incubation"
+ },
+ {
+  "id": 450,
+  "fixed": "Indique em que fase está. Dizemos-lhe sem rodeios se a incubação é a porta certa.",
+  "why": "Formulação mais natural.",
+  "text": "Escolha onde está. Dizemos-lhe sem rodeios se a incubação é a porta certa.",
+  "page": "incubation"
+ },
+ {
+  "id": 455,
+  "fixed": "Ronda fechada ou receita a entrar, e é altura de fazer crescer a equipa e as métricas.",
+  "why": "Construção mais natural em português.",
+  "text": "Ronda fechada ou receita a entrar, e é preciso crescer equipa e métricas.",
+  "page": "incubation"
+ },
+ {
+  "id": 461,
+  "fixed": "É cedo demais, mas não há mal",
+  "why": "Formulação mais natural.",
+  "text": "Cedo demais, e não há mal",
+  "page": "incubation"
+ },
+ {
+  "id": 462,
+  "fixed": "Teste primeiro a ideia. A Startup Academia, parte do Future Innovators, é gratuita, ao seu ritmo, com mentoria e procura de um cofundador.",
+  "why": "Falta o artigo definido.",
+  "text": "Teste primeiro a ideia. A Startup Academia, parte do Future Innovators, é gratuita, ao seu ritmo, com mentoria e procura de cofundador.",
+  "page": "incubation"
+ },
+ {
+  "id": 540,
+  "fixed": "Grande ou em rápido crescimento, com espaço para se internacionalizar.",
+  "why": "Regência verbal.",
+  "text": "Grande ou em rápido crescimento, com espaço para internacionalizar.",
+  "page": "incubation"
+ },
+ {
+  "id": 546,
+  "fixed": "Depois do prazo, a equipa analisa todas as candidaturas quanto à adequação e maturidade.",
+  "why": "Crase obrigatória.",
+  "text": "Depois do prazo, a equipa analisa todas as candidaturas quanto a adequação e maturidade.",
+  "page": "incubation"
+ },
+ {
+  "id": 557,
+  "fixed": "Explique por que razão é o momento certo e por que razão a sua equipa é a indicada.",
+  "why": "Frase incompleta.",
+  "text": "Diga por que razão é agora e por que razão a sua equipa.",
+  "page": "incubation"
+ },
+ {
+  "id": 562,
+  "fixed": "Ficam com participação no capital?",
+  "why": "Formulação mais clara.",
+  "text": "Ficam com capital?",
+  "page": "incubation"
+ },
+ {
+  "id": 567,
+  "fixed": "Não. Pode candidatar-se antes de a constituir.",
+  "why": "Falta o pronome referente à empresa.",
+  "text": "Não. Pode candidatar-se antes de constituir.",
+  "page": "incubation"
+ },
+ {
+  "id": 589,
+  "fixed": "Para startups, empresas e investigadores de IA, aprendizagem automática e ciência de dados, com escritórios em Alvalade, workshops e eventos com empresas e universidades.",
+  "why": "Anglicismo dispensável.",
+  "text": "Para startups, empresas e investigadores de IA, machine learning e ciência de dados, com escritórios em Alvalade, workshops e eventos com empresas e universidades.",
+  "page": "hubs"
+ },
+ {
+  "id": 595,
+  "fixed": "Tecnologia climática, energia limpa, mobilidade, resíduos e economia circular, também no Rossio, com Demo Days junto de empresas parceiras.",
+  "why": "Anglicismo traduzido e capitalização consistente.",
+  "text": "Climate tech, energia limpa, mobilidade, resíduos e economia circular, também no Rossio, com demo days junto de empresas parceiras.",
+  "page": "hubs"
+ },
+ {
+  "id": 605,
+  "fixed": "Eventos exclusivos para membros, workshops, apresentações e um canal da comunidade.",
+  "why": "Anglicismo dispensável.",
+  "text": "Eventos exclusivos para membros, workshops, showcases e um canal da comunidade.",
+  "page": "hubs"
+ },
+ {
+  "id": 615,
+  "fixed": "Eventos para membros, workshops técnicos, Expert Circle, Demo Days, office hours com parceiros, benefícios e o boletim informativo do hub.",
+  "why": "Capitalização consistente e anglicismo dispensável.",
+  "text": "Eventos para membros, workshops técnicos, Expert Circle, demo days, office hours com parceiros, benefícios e a newsletter do hub.",
+  "page": "hubs"
+ },
+ {
+  "id": 618,
+  "fixed": "Tudo o que inclui o Immersion, mais cinco dias de coworking por mês e acesso ao espaço de eventos, caso a caso.",
+  "why": "Anglicismo dispensável.",
+  "text": "Tudo o que inclui o Immersion, mais cinco passes diários de coworking por mês e acesso ao espaço de eventos, caso a caso.",
+  "page": "hubs"
+ },
+ {
+  "id": 727,
+  "fixed": "Visitar o site",
+  "why": "Rótulo de ligação mais claro.",
+  "text": "(Site)",
+  "page": "startups"
+ },
+ {
+  "id": 735,
+  "fixed": "Um agente quantitativo de IA que permite aos investidores criar, testar e automatizar as suas estratégias.",
+  "why": "Construção frásica incorreta.",
+  "text": "O agente quant de IA onde os investidores criam, testam e automatizam as suas estratégias.",
+  "page": "startups"
+ },
+ {
+  "id": 756,
+  "fixed": "Uma câmara com IA concebida para criadores de conteúdos e para a fotografia moderna",
+  "why": "Uso preferencial em pt-PT.",
+  "text": "Uma câmara com IA concebida para criadores de conteúdo e para a fotografia moderna",
+  "page": "startups"
+ },
+ {
+  "id": 758,
+  "fixed": "Marca portuguesa de saúde e longevidade para a saúde intestinal, energia e desempenho.",
+  "why": "Anglicismo dispensável.",
+  "text": "Marca portuguesa de saúde e longevidade para a saúde intestinal, energia e performance.",
+  "page": "startups"
+ },
+ {
+  "id": 772,
+  "fixed": "O AnalyzeWare automatiza a análise de negócio e fornece informações estratégicas com IA em minutos.",
+  "why": "Anglicismo dispensável.",
+  "text": "O AnalyzeWare automatiza a análise de negócio e fornece insights estratégicos com IA em minutos.",
+  "page": "startups"
+ },
+ {
+  "id": 780,
+  "fixed": "A primeira equipa de desportos eletrónicos certificada como neutra em carbono, bicampeã europeia de FIFA",
+  "why": "Termo em português.",
+  "text": "A primeira equipa de esports certificada como neutra em carbono, bicampeã europeia de FIFA",
+  "page": "startups"
+ },
+ {
+  "id": 781,
+  "fixed": "CleanTech, Desportos eletrónicos, Videojogos · Portugal",
+  "why": "Termo em português.",
+  "text": "CleanTech, E-sports, Videojogos · Portugal",
+  "page": "startups"
+ },
+ {
+  "id": 782,
+  "fixed": "Plataforma de go-to-market com IA que encontra oportunidades de venda B2B com sinais próprios",
+  "why": "Formulação mais natural.",
+  "text": "Plataforma de go-to-market com IA que encontra oportunidades de venda B2B com sinais proprietários",
+  "page": "startups"
+ },
+ {
+  "id": 831,
+  "fixed": "Envios e logística de comércio eletrónico para mais de 8000 comerciantes na América Latina",
+  "why": "Termo em português.",
+  "text": "Envios e logística de e-commerce para mais de 8000 comerciantes na América Latina",
+  "page": "startups"
+ },
+ {
+  "id": 835,
+  "fixed": "Inteligência de retalho que combina auditores no terreno e aprendizagem automática para evitar roturas de stock",
+  "why": "Termo em português.",
+  "text": "Inteligência de retalho que combina auditores no terreno e machine learning para evitar roturas de stock",
+  "page": "startups"
+ },
+ {
+  "id": 837,
+  "fixed": "Assistentes de IA para apoio ao cliente e envolvimento em marcas B2C e comércio eletrónico",
+  "why": "Termo em português.",
+  "text": "Assistentes de IA para apoio ao cliente e envolvimento em marcas B2C e e-commerce",
+  "page": "startups"
+ },
+ {
+  "id": 868,
+  "fixed": "Combina fabrico avançado e aprendizagem automática para revolucionar a indústria biotecnológica.",
+  "why": "Termo em português.",
+  "text": "Combina fabrico avançado e machine learning para revolucionar a indústria biotecnológica.",
+  "page": "startups"
+ },
+ {
+  "id": 874,
+  "fixed": "Uma app e um único início de sessão para mensagens, compras, viagens e banca, com privacidade incluída",
+  "why": "Termo em português.",
+  "text": "Uma app e um único login para mensagens, compras, viagens e banca, com privacidade incluída",
+  "page": "startups"
+ },
+ {
+  "id": 884,
+  "fixed": "Segmentação de públicos e personalização com IA que ajudam as marcas de comércio eletrónico a crescer",
+  "why": "Termo em português.",
+  "text": "Segmentação de públicos e personalização com IA que ajudam as marcas de e-commerce a crescer",
+  "page": "startups"
+ },
+ {
+  "id": 891,
+  "fixed": "Compilador e PaaS nativos de LLM para geração de aplicações de produção",
+  "why": "Termo em português.",
+  "text": "Compilador e PaaS nativos de LLM para geração de apps de produção",
+  "page": "startups"
+ },
+ {
+  "id": 916,
+  "fixed": "Software para criar visitas virtuais imersivas e narrativas envolventes",
+  "why": "Termo em português.",
+  "text": "Software para criar tours virtuais imersivos e narrativas envolventes",
+  "page": "startups"
+ },
+ {
+  "id": 925,
+  "fixed": "Plataforma de dados para inteligência artificial e aprendizagem automática.",
+  "why": "Termo em português.",
+  "text": "Plataforma de dados para inteligência artificial e machine learning.",
+  "page": "startups"
+ },
+ {
+  "id": 939,
+  "fixed": "Serviço de lavandaria doméstica a pedido, marcado através de app ou site.",
+  "why": "Termo em português.",
+  "text": "Serviço de lavandaria doméstica on-demand, marcado através de app ou website.",
+  "page": "startups"
+ },
+ {
+  "id": 953,
+  "fixed": "Plataforma de código aberto para executar IA generativa de forma privada, localmente ou nas próprias instalações.",
+  "why": "Termos em português.",
+  "text": "Plataforma open-source para executar IA generativa de forma privada, local ou on-premise.",
+  "page": "startups"
+ },
+ {
+  "id": 970,
+  "fixed": "Sites concebidos prioritariamente para IA, criados para conquistar clientes através do ChatGPT, Gemini e da pesquisa moderna.",
+  "why": "Formulação mais natural.",
+  "text": "Websites com IA primeiro, criados para conquistar clientes através do ChatGPT, Gemini e da pesquisa moderna.",
+  "page": "startups"
+ },
+ {
+  "id": 987,
+  "fixed": "Neurotecnologia vestível que mede e melhora a forma e o desempenho cerebral.",
+  "why": "Termo em português.",
+  "text": "Neurotecnologia wearable que mede e melhora a forma e o desempenho cerebral.",
+  "page": "startups"
+ },
+ {
+  "id": 999,
+  "fixed": "Capital de maneio com base em titularização para empresas em crescimento.",
+  "why": "Brazilianismo.",
+  "text": "Capital de giro com base em titularização para empresas em crescimento.",
+  "page": "startups"
+ },
+ {
+  "id": 1008,
+  "fixed": "Soluções de fluxos de trabalho acessíveis e tudo-em-um.",
+  "why": "Termo em português.",
+  "text": "Soluções de workflow acessíveis e tudo-em-um.",
+  "page": "startups"
+ },
+ {
+  "id": 1014,
+  "fixed": "Promoção de conteúdos com IA que automatiza clipes curtos e artigos.",
+  "why": "Ortografia em português.",
+  "text": "Promoção de conteúdos com IA que automatiza clips curtos e artigos.",
+  "page": "startups"
+ },
+ {
+  "id": 1017,
+  "fixed": "Plataforma de jogos instantâneos que leva jogos a milhares de milhões de jogadores, sem necessidade de transferência.",
+  "why": "Termo em português.",
+  "text": "Plataforma de jogos instantâneos que leva jogos a milhares de milhões de jogadores, sem download.",
+  "page": "startups"
+ },
+ {
+  "id": 1031,
+  "fixed": "Criamos a camada de orquestração que impulsiona agências de viagens.",
+  "why": "Formulação mais natural.",
+  "text": "Criamos a camada de orquestração que alimenta agências de viagens.",
+  "page": "startups"
+ },
+ {
+  "id": 1041,
+  "fixed": "Entregas e devoluções de encomendas na comunidade, usando espaço local subaproveitado.",
+  "why": "Preposição mais natural.",
+  "text": "Entregas e devoluções de encomendas em comunidade, usando espaço local subaproveitado.",
+  "page": "startups"
+ },
+ {
+  "id": 1045,
+  "fixed": "Ferramenta de prospeção com IA que escreve e envia e-mails B2B personalizados.",
+  "why": "Evita anglicismo desnecessário.",
+  "text": "Ferramenta de outbound com IA que escreve e envia emails de prospeção B2B personalizados.",
+  "page": "startups"
+ },
+ {
+  "id": 1061,
+  "fixed": "Plataforma integrada para criar e vender cursos online na web e em dispositivos móveis.",
+  "why": "Evita anglicismo desnecessário.",
+  "text": "Plataforma integrada para criar e vender cursos online na web e em mobile.",
+  "page": "startups"
+ },
+ {
+  "id": 1072,
+  "fixed": "A forma mais rápida e simples de adicionar identidade às suas aplicações, com os utilizadores a controlar os seus dados.",
+  "why": "Evita anglicismo desnecessário.",
+  "text": "A forma mais rápida e simples de adicionar identidade às suas apps, com os utilizadores a controlar os seus dados.",
+  "page": "startups"
+ },
+ {
+  "id": 1074,
+  "fixed": "Cuidados de saúde domiciliários a pedido, com profissionais certificados, em tempo real.",
+  "why": "Evita anglicismo desnecessário.",
+  "text": "Cuidados de saúde domiciliários on-demand, com profissionais certificados, em tempo real.",
+  "page": "startups"
+ },
+ {
+  "id": 1096,
+  "fixed": "IA e fotónica para construir uma biblioteca de biomarcadores e acelerar tratamentos personalizados.",
+  "why": "Construção frásica corrigida.",
+  "text": "IA e fotónica a construir uma biblioteca de biomarcadores para acelerar tratamentos personalizados",
+  "page": "startups"
+ },
+ {
+  "id": 1105,
+  "fixed": "Aprendizagem automática para problemas difíceis em matemática, física e química.",
+  "why": "Evita anglicismo desnecessário.",
+  "text": "Machine learning para problemas difíceis em matemática, física e química",
+  "page": "startups"
+ },
+ {
+  "id": 1135,
+  "fixed": "✨Os nossos agentes de IA transformam dados públicos da web e de aplicações em informação de mercado pronta a usar na tomada de decisões, à escala.",
+  "why": "Formulação mais natural e clara.",
+  "text": "✨Os nossos agentes de IA transformam dados públicos da web e de apps em informação de mercado pronta a decidir, à escala.",
+  "page": "startups"
+ },
+ {
+  "id": 1141,
+  "fixed": "Solução digital para escolas, com gestão académica, faturação e envolvimento das famílias.",
+  "why": "Evita anglicismo desnecessário.",
+  "text": "Suíte digital para escolas, com gestão académica, faturação e envolvimento das famílias",
+  "page": "startups"
+ },
+ {
+  "id": 1143,
+  "fixed": "A plataforma de reuniões com IA soberana: videochamadas seguras alojadas na UE, com transcrição multilingue e proteção contra deepfakes.",
+  "why": "Preposição mais correta.",
+  "text": "A plataforma de reuniões com IA soberana: videochamadas seguras alojadas na UE, com transcrição multilingue e proteção anti-deepfake",
+  "page": "startups"
+ },
+ {
+  "id": 1152,
+  "fixed": "A força de trabalho de IA para autoarmazenamento.",
+  "why": "Evita anglicismo desnecessário.",
+  "text": "A força de trabalho de IA para self storage",
+  "page": "startups"
+ },
+ {
+  "id": 1154,
+  "fixed": "A principal rede portuguesa de partilha de carregadores portáteis, com mais de 220 estações e sem necessidade de aplicação.",
+  "why": "Evita anglicismos desnecessários.",
+  "text": "A principal rede portuguesa de partilha de powerbanks, com mais de 220 estações e sem necessidade de app",
+  "page": "startups"
+ },
+ {
+  "id": 1163,
+  "fixed": "Recolha e entrega de bagagem a pedido para viajantes.",
+  "why": "Evita anglicismo desnecessário.",
+  "text": "Recolha e entrega de bagagem on-demand para viajantes",
+  "page": "startups"
+ },
+ {
+  "id": 1166,
+  "fixed": "Entregas rápidas de supermercado e comércio eletrónico, com soluções de marca branca e logística.",
+  "why": "Evita anglicismos desnecessários.",
+  "text": "Entregas rápidas de supermercado e e-commerce, com soluções white-label e logística",
+  "page": "startups"
+ },
+ {
+  "id": 1193,
+  "fixed": "Aquisição de utilizadores móveis e tecnologia publicitária para os maiores editores de aplicações do mundo.",
+  "why": "Evita anglicismos desnecessários.",
+  "text": "Aquisição de utilizadores mobile e ad tech para os maiores editores de apps do mundo",
+  "page": "startups"
+ },
+ {
+  "id": 1196,
+  "fixed": "Estúdio de animação de serviço completo que cria conteúdos para todos os meios.",
+  "why": "Evita anglicismo desnecessário.",
+  "text": "Estúdio de animação full-service que cria conteúdos para todos os meios",
+  "page": "startups"
+ },
+ {
+  "id": 1197,
+  "fixed": "Aplicação de autodescoberta que combina astrologia, psicologia e atenção plena.",
+  "why": "Evita anglicismos desnecessários.",
+  "text": "App de autodescoberta que combina astrologia, psicologia e mindfulness",
+  "page": "startups"
+ },
+ {
+  "id": 1205,
+  "fixed": "Músicos de sessão profissionais que gravam a sua música em direto, por transmissão online.",
+  "why": "Formulação mais natural.",
+  "text": "Músicos de sessão profissionais que gravam a sua música em direto por streaming",
+  "page": "startups"
+ },
+ {
+  "id": 1210,
+  "fixed": "Financiamento de veículos elétricos com opção de compra que transforma motoristas de TVDE em proprietários de veículos.",
+  "why": "Evita anglicismo desnecessário.",
+  "text": "Financiamento de veículos elétricos drive-to-own que transforma motoristas de TVDE em proprietários de veículos.",
+  "page": "startups"
+ },
+ {
+  "id": 1215,
+  "fixed": "Camada de IA para integridade e previsão do posicionamento GPS de alta precisão.",
+  "why": "Formulação mais clara.",
+  "text": "Camada de integridade e previsão em IA para posicionamento GPS de alta precisão",
+  "page": "startups"
+ },
+ {
+  "id": 1226,
+  "fixed": "A camada de desempenho para a economia dos criadores.",
+  "why": "Evita anglicismo desnecessário.",
+  "text": "A camada de performance para a economia dos criadores",
+  "page": "startups"
+ },
+ {
+  "id": 1247,
+  "fixed": "Reinventar a infraestrutura de bases de dados para a nuvem.",
+  "why": "Evita anglicismo desnecessário.",
+  "text": "Reinventar a infraestrutura de bases de dados para a cloud",
+  "page": "startups"
+ },
+ {
+  "id": 1251,
+  "fixed": "Ajuda os jogos para dispositivos móveis a obter mais receitas publicitárias, acrescentando procura ao seu sistema de licitação.",
+  "why": "Evita calque e anglicismo.",
+  "text": "Ajuda os jogos mobile a ganhar mais receita publicitária, acrescentando procura à sua pilha de licitação.",
+  "page": "startups"
+ },
+ {
+  "id": 1259,
+  "fixed": "Plataforma de IA que mapeia as competências da sua equipa e colmata as lacunas de que a sua estratégia precisa.",
+  "why": "Verbo mais natural em português.",
+  "text": "Plataforma de IA que mapeia as competências da sua equipa e fecha as lacunas de que a sua estratégia precisa",
+  "page": "startups"
+ },
+ {
+  "id": 1273,
+  "fixed": "Plataforma de bem-estar mental com IA que ajuda a encontrar a terapia ou experiência terapêutica adequada.",
+  "why": "Evita calque literal.",
+  "text": "Plataforma de bem-estar mental com IA que ajuda a encontrar a terapia ou experiência de cura adequada",
+  "page": "startups"
+ },
+ {
+  "id": 1277,
+  "fixed": "Análise de imagem com IA para inspeção visual e monitorização rápidas e precisas.",
+  "why": "Melhora a coordenação da frase.",
+  "text": "Análise de imagem com IA para inspeção visual rápida e precisa, e monitorização",
+  "page": "startups"
+ },
+ {
+  "id": 1280,
+  "fixed": "Refeições prontas 100% à base de plantas, congeladas de imediato e entregues à sua porta.",
+  "why": "Formulação mais natural.",
+  "text": "Refeições prontas 100% à base de plantas, congeladas no momento e entregues à sua porta",
+  "page": "startups"
+ },
+ {
+  "id": 1285,
+  "fixed": "A plataforma completa de IA baseada em agentes para vendas online multicanal.",
+  "why": "Evita anglicismo desnecessário.",
+  "text": "A plataforma agêntica de IA completa para vendas online multicanal",
+  "page": "startups"
+ },
+ {
+  "id": 1287,
+  "fixed": "Plataforma na nuvem para organizar conhecimento regulatório e acelerar o trabalho de conformidade.",
+  "why": "Evita anglicismo desnecessário.",
+  "text": "Plataforma na cloud para organizar conhecimento regulatório e acelerar o trabalho de conformidade",
+  "page": "startups"
+ },
+ {
+  "id": 1297,
+  "fixed": "Solução integrada de gamificação com IA para captar, reter e envolver clientes.",
+  "why": "Evita anglicismo desnecessário.",
+  "text": "Suite de gamificação com IA para captar, reter e envolver clientes",
+  "page": "startups"
+ },
+ {
+  "id": 1301,
+  "fixed": "Comida natural para gatos, de qualidade para consumo humano, entregue à sua porta",
+  "why": "Expressão mais natural.",
+  "text": "Comida natural para gatos, de qualidade humana, entregue à sua porta",
+  "page": "startups"
+ },
+ {
+  "id": 1309,
+  "fixed": "Otimização de rotas com IA para logística e serviços no terreno, reduzindo custos e emissões",
+  "why": "Tradução mais natural.",
+  "text": "Otimização de rotas com IA para logística e serviços de campo, reduzindo custos e emissões",
+  "page": "startups"
+ },
+ {
+  "id": 1312,
+  "fixed": "A Ragtag é o sítio onde as pessoas vêm fazer surf e o software que as escolas de surf usam.",
+  "why": "Vírgula indevida.",
+  "text": "A Ragtag é o sítio onde as pessoas vêm fazer surf, e o software que as escolas de surf usam.",
+  "page": "startups"
+ },
+ {
+  "id": 1315,
+  "fixed": "Superapp financeira para empreendedores da Europa mediterrânica",
+  "why": "Grafia adaptada.",
+  "text": "Super-app financeira para empreendedores da Europa mediterrânica",
+  "page": "startups"
+ },
+ {
+  "id": 1316,
+  "fixed": "Inteligência de marketing que diz aos fundadores o que mudou, por que importa e o que fazer a seguir.",
+  "why": "Uso correto de «por que».",
+  "text": "Inteligência de marketing que diz aos fundadores o que mudou, porque importa e o que fazer a seguir.",
+  "page": "startups"
+ },
+ {
+  "id": 1326,
+  "fixed": "Triagem da caixa de entrada com IA, criada para investidores. Avalia cada pitch e redige cada resposta.",
+  "why": "Contração necessária.",
+  "text": "Triagem de caixa de entrada com IA, criada para investidores. Avalia cada pitch e redige cada resposta.",
+  "page": "startups"
+ },
+ {
+  "id": 1333,
+  "fixed": "Consultora de TI que desenvolve software personalizado para web, dispositivos móveis, comércio eletrónico e negócios",
+  "why": "Anglicismo substituído.",
+  "text": "Consultora de TI que desenvolve software personalizado para web, mobile, comércio eletrónico e negócios",
+  "page": "startups"
+ },
+ {
+  "id": 1346,
+  "fixed": "Plataforma para hotéis e restaurantes comprarem e venderem equipamento em segunda mão",
+  "why": "Anglicismo substituído.",
+  "text": "Marketplace para hotéis e restaurantes comprarem e venderem equipamento em segunda mão",
+  "page": "startups"
+ },
+ {
+  "id": 1347,
+  "fixed": "Computação confidencial na nuvem que mantém os dados encriptados enquanto são processados",
+  "why": "Anglicismo substituído.",
+  "text": "Computação na cloud confidencial que mantém os dados encriptados enquanto são processados",
+  "page": "startups"
+ },
+ {
+  "id": 1363,
+  "fixed": "Avaliações de competências e informações com IA para recrutar, desenvolver e promover talento",
+  "why": "Anglicismo substituído.",
+  "text": "Avaliações de competências e insights com IA para recrutar, desenvolver e promover talento",
+  "page": "startups"
+ },
+ {
+  "id": 1366,
+  "fixed": "Plataforma B2B de compras e serviços que traz eficiência a compradores e vendedores",
+  "why": "Anglicismo substituído.",
+  "text": "Marketplace de compras B2B e serviços que trazem eficiência a compradores e vendedores",
+  "page": "startups"
+ },
+ {
+  "id": 1380,
+  "fixed": "Um ID digital para contactos instantâneos e ecológicos e gestão de eventos",
+  "why": "Anglicismo substituído.",
+  "text": "Um ID digital para networking instantâneo e ecológico e gestão de eventos",
+  "page": "startups"
+ },
+ {
+  "id": 1403,
+  "fixed": "Análise de dados e IA para reduzir o risco de lesões e os riscos relacionados com o desempenho e as transferências no desporto",
+  "why": "Construção corrigida.",
+  "text": "Análise de dados e IA para reduzir o risco de lesões, de desempenho e de transferências no desporto",
+  "page": "startups"
+ },
+ {
+  "id": 1418,
+  "fixed": "Agentes de voz com IA que atendem as chamadas de doentes de clínicas privadas",
+  "why": "Terminologia de pt-PT.",
+  "text": "Agentes de voz com IA que atendem as chamadas de pacientes de clínicas privadas",
+  "page": "startups"
+ },
+ {
+  "id": 1431,
+  "fixed": "App social que põe duas pessoas em contacto para se conhecerem ao pequeno-almoço",
+  "why": "Formulação mais natural.",
+  "text": "App social que apresenta duas pessoas para se conhecerem ao pequeno-almoço",
+  "page": "startups"
+ },
+ {
+  "id": 1436,
+  "fixed": "Definição de preços com IA, simplificada",
+  "why": "Anglicismo substituído.",
+  "text": "Pricing com IA, simplificado",
+  "page": "startups"
+ },
+ {
+  "id": 1440,
+  "fixed": "TKNIQ transforma qualquer telemóvel num treinador de IA de elite para jovens atletas — criado por um treinador com 20 anos de experiência.",
+  "why": "Frase incompleta.",
+  "text": "TKNIQ transforma qualquer telemóvel num treinador de IA de elite para jovens atletas — criado por um treinador com 20 anos de experiência que também é",
+  "page": "startups"
+ },
+ {
+  "id": 1444,
+  "fixed": "A primeira plataforma europeia de NFT com custódia e multichain",
+  "why": "Anglicismo substituído.",
+  "text": "O primeiro marketplace de NFT custodial e multichain da Europa",
+  "page": "startups"
+ },
+ {
+  "id": 1448,
+  "fixed": "Motor de metapesquisa para visitas guiadas e atividades de viagem",
+  "why": "Anglicismo substituído.",
+  "text": "Motor de metapesquisa para tours e atividades de viagem",
+  "page": "startups"
+ },
+ {
+  "id": 1454,
+  "fixed": "Plataforma para descobrir e reservar visitas guiadas, atividades e bilhetes em Portugal",
+  "why": "Anglicismo substituído.",
+  "text": "Plataforma para descobrir e reservar tours, atividades e bilhetes em Portugal",
+  "page": "startups"
+ },
+ {
+  "id": 1456,
+  "fixed": "Plataforma B2B de agricultura com rastreabilidade por contratos inteligentes e financiamento comercial",
+  "why": "Anglicismos substituídos.",
+  "text": "Marketplace B2B de agricultura com rastreabilidade por smart contracts e financiamento de comércio",
+  "page": "startups"
+ },
+ {
+  "id": 1471,
+  "fixed": "Substitui chamadas telefónicas feitas por pessoas, para indústrias tradicionais",
+  "why": "Formulação mais natural.",
+  "text": "Substitui as chamadas telefónicas humanas, para indústrias tradicionais",
+  "page": "startups"
+ },
+ {
+  "id": 1472,
+  "fixed": "Liga estudantes universitários em Portugal a trabalhos temporários, a tempo parcial e estágios",
+  "why": "Anglicismo substituído.",
+  "text": "Liga estudantes universitários em Portugal a trabalhos temporários, part-time e estágios",
+  "page": "startups"
+ },
+ {
+  "id": 1482,
+  "fixed": "Operações em piloto automático. A camada operacional para edifícios de alta pressão: pessoas, agentes e robôs como um só.",
+  "why": "Anglicismo substituído.",
+  "text": "Ops em piloto automático. A camada operacional para edifícios de alta pressão: pessoas, agentes e robôs como um só.",
+  "page": "startups"
+ },
+ {
+  "id": 1495,
+  "fixed": "Um companheiro para os anos de transição para a maternidade, que combina uma app diária com um kit de práticas sensoriais.",
+  "why": "Formulação mais natural.",
+  "text": "Um companheiro para os anos de tornar-se mãe, que combina uma app diária com um kit de práticas sensoriais.",
+  "page": "startups"
+ },
+ {
+  "id": 1518,
+  "fixed": "Cenários de simulação com IA que avaliam e desenvolvem competências interpessoais no trabalho",
+  "why": "Anglicismo substituído.",
+  "text": "Cenários de roleplay com IA que avaliam e desenvolvem competências interpessoais no trabalho",
+  "page": "startups"
+ },
+ {
+  "id": 1521,
+  "fixed": "Análise com IA das interações com clientes que gera informações ao nível individual",
+  "why": "Anglicismo substituído.",
+  "text": "Análise com IA das interações com clientes que gera insights ao nível individual",
+  "page": "startups"
+ },
+ {
+  "id": 1533,
+  "fixed": "Cursos práticos que ligam as paixões dos alunos do ensino básico e secundário a carreiras digitais do futuro",
+  "why": "Formulação mais natural.",
+  "text": "Cursos experienciais que ligam as paixões dos alunos do ensino básico e secundário a carreiras digitais do futuro",
+  "page": "startups"
+ },
+ {
+  "id": 1537,
+  "fixed": "A Yooddle transforma momentos reais em conteúdo de marca, envolvimento, informações e crescimento do negócio.",
+  "why": "Anglicismo substituído.",
+  "text": "A Yooddle transforma momentos reais em conteúdo de marca, envolvimento, insights e crescimento do negócio.",
+  "page": "startups"
+ },
+ {
+  "id": 1551,
+  "fixed": "Sem resultados. Experimente um termo mais abrangente ou limpe um filtro.",
+  "why": "Texto de interface mais natural.",
+  "text": "Sem resultados. Experimente uma palavra mais ampla ou limpe um filtro.",
+  "page": "startups"
+ },
+ {
+  "id": 1552,
+  "fixed": "Mostrar mais 60 resultados",
+  "why": "Rótulo mais claro para leitores de ecrã.",
+  "text": "Mostrar mais 60",
+  "page": "startups"
+ },
+ {
+  "id": 1574,
+  "fixed": "Demo Days, almoços da comunidade e workshops na Unicorn Factory Lisboa este mês, com contagens decrescentes em tempo real e ficheiros de calendário.",
+  "why": "Capitalização consistente do nome do formato.",
+  "text": "Demo days, almoços da comunidade e workshops na Unicorn Factory Lisboa este mês, com contagens decrescentes em tempo real e ficheiros de calendário.",
+  "page": "events"
+ },
+ {
+  "id": 1576,
+  "fixed": "Demo Days, almoços da comunidade e workshops nos hubs. As inscrições são feitas na Luma; acrescentamos uma contagem decrescente e um ficheiro de calendário.",
+  "why": "Capitalização consistente do nome do formato.",
+  "text": "Demo days, almoços da comunidade e workshops nos hubs. As inscrições são feitas na Luma; acrescentamos uma contagem decrescente e um ficheiro de calendário.",
+  "page": "events"
+ },
+ {
+  "id": 1681,
+  "fixed": "Apoio à instalação de equipas que chegam, a hubs parceiros e a summits para as que partem.",
+  "why": "Melhora o paralelismo da enumeração.",
+  "text": "Apoio à instalação de equipas que chegam, hubs parceiros e summits para as que partem.",
+  "page": "about"
+ },
+ {
+  "id": 1726,
+  "fixed": "Captura de ecrã da página inicial oficial a 1440 × 810 píxeis: formas abstratas coloridas, um logótipo ao centro e um banner de cookies",
+  "why": "Símbolo tipográfico correto para dimensões.",
+  "text": "Captura de ecrã da página inicial oficial a 1440 por 810 píxeis: formas abstratas coloridas, um logótipo ao centro e um banner de cookies",
+  "page": "audit"
+ },
+ {
+  "id": 1751,
+  "fixed": "Tabela de problemas, com deslocação horizontal em ecrãs pequenos",
+  "why": "Formulação mais clara para etiqueta descritiva.",
+  "text": "Tabela de problemas, desloca-se horizontalmente em ecrãs pequenos",
+  "page": "audit"
+ },
+ {
+  "id": 1770,
+  "fixed": "Carregamento lento no computador: 479 ms até ao primeiro byte, 4,4 s até ficar interativo, 6,6 s até ao carregamento.",
+  "why": "Evita anglicismo desnecessário.",
+  "text": "Carregamento lento em desktop: 479 ms até ao primeiro byte, 4,4 s até ficar interativo, 6,6 s até ao carregamento.",
+  "page": "audit"
+ },
+ {
+  "id": 1773,
+  "fixed": "O diretório completo de 500 empresas é gerado no servidor e filtrado no navegador; o peso das páginas é publicado no GitHub.",
+  "why": "Evita anglicismo desnecessário.",
+  "text": "O diretório completo de 500 empresas é renderizado no servidor e filtrado no navegador; o peso das páginas é publicado no GitHub.",
+  "page": "audit"
+ },
+ {
+  "id": 1780,
+  "fixed": "Os scripts de compatibilidade para IE8 e IE9 (html5shiv, respond.js) continuam a ser carregados, com uma metaetiqueta X-UA-Compatible mal escrita.",
+  "why": "Evita anglicismo desnecessário.",
+  "text": "Os shims para IE8 e IE9 (html5shiv, respond.js) continuam a ser carregados, com uma metaetiqueta X-UA-Compatible mal escrita.",
+  "page": "audit"
+ },
+ {
+  "id": 1781,
+  "fixed": "Sem scripts de compatibilidade antigos; HTML moderno com melhoria progressiva.",
+  "why": "Evita anglicismo desnecessário.",
+  "text": "Sem shims antigos; HTML moderno com melhoria progressiva.",
+  "page": "audit"
+ },
+ {
+  "id": 1784,
+  "fixed": "Pilha tecnológica pesada: WordPress, WPBakery e LiteSpeed, com 15 scripts, 6 folhas de estilo e jQuery.",
+  "why": "Evita anglicismo desnecessário.",
+  "text": "Stack pesada: WordPress, WPBakery e LiteSpeed, com 15 scripts, 6 folhas de estilo e jQuery.",
+  "page": "audit"
+ },
+ {
+  "id": 1795,
+  "fixed": "Todos os campos têm uma etiqueta visível associada ao respetivo campo.",
+  "why": "Evita anglicismo desnecessário.",
+  "text": "Todos os campos têm uma etiqueta visível associada ao respetivo input.",
+  "page": "audit"
+ },
+ {
+  "id": 1800,
+  "fixed": "Aparece texto em português em páginas com lang='en', sem atributo lang.",
+  "why": "Formulação gramatical mais natural.",
+  "text": "Aparece texto em português dentro de páginas lang='en', sem atributo lang.",
+  "page": "audit"
+ },
+ {
+  "id": 1801,
+  "fixed": "Cada idioma tem as suas páginas com o atributo lang correto, e o seletor de idioma tem o seu próprio lang.",
+  "why": "Maior clareza técnica.",
+  "text": "Cada idioma tem as suas páginas com o lang correto, e o seletor de idioma tem o seu próprio lang.",
+  "page": "audit"
+ },
+ {
+  "id": 1806,
+  "fixed": "Risco de falsificação de e-mail: o DMARC está em p=none sem endereço de relatórios, e o SPF falha de forma suave (~all).",
+  "why": "Termo consistente com o restante conteúdo.",
+  "text": "Risco de falsificação de email: o DMARC está em p=none sem endereço de relatórios, e o SPF falha de forma suave (~all).",
+  "page": "audit"
+ },
+ {
+  "id": 1818,
+  "fixed": "Nenhum dos 15 scripts usa Subresource Integrity, e 18 ligações com target=_blank não têm rel=noopener.",
+  "why": "Formulação técnica mais correta.",
+  "text": "Nenhum dos 15 scripts usa Subresource Integrity, e 18 ligações target=_blank não têm rel=noopener.",
+  "page": "audit"
+ },
+ {
+  "id": 1821,
+  "fixed": "Dados estruturados Organization, WebSite, Event, FAQPage, Service, Place, ItemList e BreadcrumbList onde se aplicam.",
+  "why": "Falta especificar que são dados estruturados.",
+  "text": "Dados Organization, WebSite, Event, FAQPage, Service, Place, ItemList e BreadcrumbList onde se aplicam.",
+  "page": "audit"
+ },
+ {
+  "id": 1825,
+  "fixed": "Páginas estáticas simples para todos os clientes. Nota: a proteção antibot da própria SiteGround também tem de ser desativada para o domínio desta proposta.",
+  "why": "Formulação mais natural e grafia consistente.",
+  "text": "Páginas estáticas simples para todos os clientes. Nota: a proteção anti-bot da própria SiteGround também tem de ser desligada para o domínio desta proposta.",
+  "page": "audit"
+ },
+ {
+  "id": 1832,
+  "fixed": "O texto alternativo da imagem social é «Homepage» e a imagem só está disponível em WebP.",
+  "why": "Terminologia mais clara em português.",
+  "text": "O alt da imagem social é \"Homepage\" e a imagem só está disponível em WebP.",
+  "page": "audit"
+ },
+ {
+  "id": 1848,
+  "fixed": "O evento tem o nome que corresponde ao que realmente é, com a discrepância assinalada.",
+  "why": "Formulação mais natural.",
+  "text": "O evento tem o nome do que realmente é, com a discrepância assinalada.",
+  "page": "audit"
+ },
+ {
+  "id": 1856,
+  "fixed": "Caminhos limpos, como /incubation/ e /pt/incubacao/. Sem ligações com ?page_id nem erros 404 no menu.",
+  "why": "Construção mais clara.",
+  "text": "Caminhos limpos, como /incubation/ e /pt/incubacao/. Sem ligações ?page_id nem erros 404 no menu.",
+  "page": "audit"
+ },
+ {
+  "id": 1860,
+  "fixed": "Uma Content Security Policy rigorosa, sem scripts nem fontes de terceiros, além dos cabeçalhos HSTS, X-Frame-Options, Referrer-Policy e Permissions-Policy, e um ficheiro security.txt.",
+  "why": "Nomes corretos dos cabeçalhos de segurança.",
+  "text": "Uma Content Security Policy rigorosa, sem scripts nem fontes de terceiros, além dos cabeçalhos HSTS, frame, referrer e permissions, e um ficheiro security.txt.",
+  "page": "audit"
+ },
+ {
+  "id": 1864,
+  "fixed": "Fontes alojadas no próprio site, sem framework, sem rastreio. Os tamanhos medidos estão no GitHub.",
+  "why": "“Tamanhos” é mais natural do que “pesos” neste contexto.",
+  "text": "Fontes alojadas no próprio site, sem framework, sem rastreio. Os pesos medidos estão no GitHub.",
+  "page": "audit"
+ },
+ {
+  "id": 1870,
+  "fixed": "Fotografia de arquivo dos silos de cereais",
+  "why": "Formulação mais natural em português europeu.",
+  "text": "Foto de arquivo dos silos de cereais",
+  "page": "404"
+ }
+]

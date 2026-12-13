@@ -1,0 +1,534 @@
+[
+ {
+  "id": 19,
+  "fixed": "Switch to the vibrant 2.0 design",
+  "why": "Clearer accessibility label.",
+  "text": "2.0, switch to the vibrant design",
+  "page": "home"
+ },
+ {
+  "id": 167,
+  "fixed": "Top 10 startup hubs in Europe, Financial Times 2024",
+  "why": "Consistent terminology.",
+  "text": "Top 10 start-up hubs in Europe, Financial Times 2024",
+  "page": "home"
+ },
+ {
+  "id": 276,
+  "fixed": "AI is here. Find where to place your people.",
+  "why": "Missing infinitive makes the sentence awkward.",
+  "text": "AI is here. Find where you place your people.",
+  "page": "home"
+ },
+ {
+  "id": 302,
+  "fixed": "Demo days, community lunches and workshops. Most are free; registration is on Luma.",
+  "why": "More natural phrasing.",
+  "text": "Demo days, community lunches and workshops. Most are free; registration runs on Luma.",
+  "page": "home"
+ },
+ {
+  "id": 324,
+  "fixed": "Four incubation intakes a year, sector calls all year round and six hubs that accept members any day.",
+  "why": "Clearer wording.",
+  "text": "Four incubation intakes a year, sector calls all year round and six hubs that take members any day.",
+  "page": "home"
+ },
+ {
+  "id": 338,
+  "fixed": "An independent, unsolicited redesign proposal by Paul Fleury. Not affiliated with or endorsed by Unicorn Factory Lisboa or the City of Lisbon. Program facts, prices and dates are taken from unicornfactorylisboa.com on 13 December 2026; always confirm on the official site before applying.",
+  "why": "Uses the required terminology.",
+  "text": "An independent, unsolicited redesign proposal by Paul Fleury. Not affiliated with or endorsed by Unicorn Factory Lisboa or the City of Lisbon. Programme facts, prices and dates are taken from unicornfactorylisboa.com on 13 December 2026; always confirm on the official site before applying.",
+  "page": "home"
+ },
+ {
+  "id": 371,
+  "fixed": "Sector programs built with industry partners around real challenges, each with its own timeline and selection process.",
+  "why": "Missing noun.",
+  "text": "Sector programs built with industry partners around real challenges, each with its own timeline and selection.",
+  "page": "programs"
+ },
+ {
+  "id": 450,
+  "fixed": "You've raised a round or you're generating revenue and need to grow your team and your metrics.",
+  "why": "Improves grammatical clarity.",
+  "text": "You've raised a round or you're generating revenue and need to grow team and metrics.",
+  "page": "incubation"
+ },
+ {
+  "id": 541,
+  "fixed": "After the deadline, the team reviews every application for fit and readiness.",
+  "why": "Missing comma after introductory phrase.",
+  "text": "After the deadline the team reviews every application for fit and readiness.",
+  "page": "incubation"
+ },
+ {
+  "id": 545,
+  "fixed": "€120 one-off, then €90 + VAT a month for at least 12 months.",
+  "why": "Clearer wording.",
+  "text": "€120 once, then €90 + VAT a month for at least 12 months.",
+  "page": "incubation"
+ },
+ {
+  "id": 579,
+  "fixed": "The main district: an open-innovation campus in the old army bakery, shared daily by founders, freelancers, startups, scaleups, big companies and the neighbourhood.",
+  "why": "Hyphenate compound modifier.",
+  "text": "The main district: an open-innovation campus in the old army bakery, shared daily by founders, freelancers, startups, scaleups, big companies and the neighbourhood.",
+  "page": "hubs"
+ },
+ {
+  "id": 608,
+  "fixed": "Both have a minimum term of 12 months, with a €120 enrolment fee. Incubation and Scaling Up participants get Immersion free while their program runs.",
+  "why": "Correct grammar and improve clarity.",
+  "text": "Both are 12 months minimum with a €120 enrolment fee. Incubation and Scaling Up participants get Immersion free while their program runs.",
+  "page": "hubs"
+ },
+ {
+  "id": 750,
+  "fixed": "We help protect against external natural disasters, such as fire and floods, with early detection.",
+  "why": "Correct grammar and capitalisation.",
+  "text": "We help to protect against External Natural Disasters like Fire and flood with early-detection",
+  "page": "startups"
+ },
+ {
+  "id": 762,
+  "fixed": "ALStudio.ai, your AI creative OS for scalable, consistent content production.",
+  "why": "Remove stray space and correct capitalisation.",
+  "text": "ALStudio.ai , Your AI creative OS for scalable, consistent content production.",
+  "page": "startups"
+ },
+ {
+  "id": 768,
+  "fixed": "AI operations platform that monitors, fixes and optimises EV charging networks 24/7",
+  "why": "Use British English spelling.",
+  "text": "AI operations platform that monitors, fixes and optimizes EV charging networks 24/7",
+  "page": "startups"
+ },
+ {
+  "id": 783,
+  "fixed": "Augmented reality (AR)-based indoor navigation and workflow management for your location.",
+  "why": "Capitalisation and hyphenation.",
+  "text": "Augmented Reality (AR) based Indoor Navigation and Workflow Management for your Location.",
+  "page": "startups"
+ },
+ {
+  "id": 787,
+  "fixed": "Building +1.000 affordable houses in 5 years, with an AI-native app + agents",
+  "why": "Article, capitalisation and hyphenation.",
+  "text": "Building +1.000 Affordable Houses in 5 years, with a AI Native App + Agents",
+  "page": "startups"
+ },
+ {
+  "id": 801,
+  "fixed": "Urban fulfilment for quick commerce and e-commerce, with fast, eco-friendly delivery",
+  "why": "British spelling.",
+  "text": "Urban fulfillment for quick commerce and e-commerce, with fast, eco-friendly delivery",
+  "page": "startups"
+ },
+ {
+  "id": 809,
+  "fixed": "Engineering a curative CAR-T immunotherapy for a major unmet need in childhood and adult leukaemia.",
+  "why": "British spelling.",
+  "text": "Engineering a curative CAR-T immunotherapy for a major unmet need in childhood and adult Leukemia.",
+  "page": "startups"
+ },
+ {
+  "id": 829,
+  "fixed": "E-commerce shipping and fulfilment for 8,000+ merchants in Latin America",
+  "why": "British spelling.",
+  "text": "E-commerce shipping and fulfillment for 8,000+ merchants in Latin America",
+  "page": "startups"
+ },
+ {
+  "id": 856,
+  "fixed": "Software to optimise growth and track production of medical cannabis",
+  "why": "British spelling.",
+  "text": "Software to optimise growth and track production of medical cannabis",
+  "page": "startups"
+ },
+ {
+  "id": 866,
+  "fixed": "Combining advanced manufacturing and machine learning to revolutionise the biotech industry.",
+  "why": "British spelling.",
+  "text": "Combining advanced manufacturing and machine learning to revolutionize the biotech industry.",
+  "page": "startups"
+ },
+ {
+  "id": 874,
+  "fixed": "Digital mental health care through a proprietary video system and personalised resources",
+  "why": "British spelling.",
+  "text": "Digital mental health care through a proprietary video system and personalised resources",
+  "page": "startups"
+ },
+ {
+  "id": 915,
+  "fixed": "Private AI that turns corporate documents into instant, secure knowledge — GDPR-compliant.",
+  "why": "Hyphenation.",
+  "text": "Private AI that turns corporate documents into instant, secure knowledge — GDPR compliant.",
+  "page": "startups"
+ },
+ {
+  "id": 928,
+  "fixed": "Patented AI that creates animated, customisable 3D digital humans at a fraction of the cost",
+  "why": "British spelling.",
+  "text": "Patented AI that creates animated, customizable 3D digital humans at a fraction of the cost",
+  "page": "startups"
+ },
+ {
+  "id": 941,
+  "fixed": "We help companies to improve their decision processes through AI.",
+  "why": "Typo.",
+  "text": "We help companies to improve their decision processes trhough AI.",
+  "page": "startups"
+ },
+ {
+  "id": 945,
+  "fixed": "We help fashion brands to personalise their online shopping experience.",
+  "why": "Typo and British spelling.",
+  "text": "We help fashion brans to personalize their online shopping experience.",
+  "page": "startups"
+ },
+ {
+  "id": 962,
+  "fixed": "Decentralised ID that verifies skills and credentials for migrant and global talent",
+  "why": "British spelling.",
+  "text": "Decentralized ID that verifies skills and credentials for migrant and global talent",
+  "page": "startups"
+ },
+ {
+  "id": 979,
+  "fixed": "Track, analyse and improve your ROI across fantasy sports leagues and platforms",
+  "why": "British spelling.",
+  "text": "Track, analyze and improve your ROI across fantasy sports leagues and platforms",
+  "page": "startups"
+ },
+ {
+  "id": 1021,
+  "fixed": "Cosmetics manufacturing lab. We formulate and produce for 550+ brands across Mexico, USA and Canada.",
+  "why": "Incorrect wording and missing spaces.",
+  "text": "Cosmetics manufacturing lab. We formulate and produce for 550+ brands across the Mexico,USA,Canada.",
+  "page": "startups"
+ },
+ {
+  "id": 1058,
+  "fixed": "We build AI audioguides, personalised in real time, for museums, municipalities and tour operators.",
+  "why": "Corrects AI capitalisation and British spelling.",
+  "text": "We build Ai Audioguides, personalized in real time, for museums, municipalities and tour operators.",
+  "page": "startups"
+ },
+ {
+  "id": 1108,
+  "fixed": "AI-first CRM and omnichannel agents to automate support, boost sales and scale growth with governance",
+  "why": "Adds missing punctuation for clarity.",
+  "text": "AI-first CRM and omnichannel agents to automate support boost sales and scale growth with governance",
+  "page": "startups"
+ },
+ {
+  "id": 1123,
+  "fixed": "We bring mental health to everyone through everyday items and a connection with a psychologist",
+  "why": "Corrects capitalisation and wording.",
+  "text": "We bring Mental Health to everyone through every day items and a connection with a Psychologist",
+  "page": "startups"
+ },
+ {
+  "id": 1133,
+  "fixed": "✨ Our AI agents turn public web and app data into decision-ready market intelligence, at scale.",
+  "why": "Adds missing space after emoji.",
+  "text": "✨Our AI agents turn public web and app data into decision-ready market intelligence, at scale.",
+  "page": "startups"
+ },
+ {
+  "id": 1141,
+  "fixed": "The sovereign AI meeting platform: secure EU-hosted video with multilingual transcripts and anti-deepfake protection",
+  "why": "Corrects grammar and plural agreement.",
+  "text": "The sovereign AI meeting platform: secure EU-hosted video with multilingual transcript anti-deepfake",
+  "page": "startups"
+ },
+ {
+  "id": 1146,
+  "fixed": "LegalTech helping tech professionals and founders get the UK Global Talent Visa",
+  "why": "Uses consistent terminology.",
+  "text": "Legal tech helping tech professionals and founders get the UK Global Talent Visa",
+  "page": "startups"
+ },
+ {
+  "id": 1150,
+  "fixed": "The AI workforce for self-storage",
+  "why": "Corrects compound modifier.",
+  "text": "The AI workforce for self storage",
+  "page": "startups"
+ },
+ {
+  "id": 1178,
+  "fixed": "Meet the people you're hoping to cross paths with at events and in your communities",
+  "why": "Corrects awkward phrasing and capitalisation.",
+  "text": "Meet the people you're hoping to cross at Events and in your communities",
+  "page": "startups"
+ },
+ {
+  "id": 1183,
+  "fixed": "New-generation superfan monetisation platform for music, sports and Web3 communities",
+  "why": "Uses British spelling and consistent capitalisation.",
+  "text": "New-generation superfan monetization platform for Music, Sports & Web3 communities",
+  "page": "startups"
+ },
+ {
+  "id": 1197,
+  "fixed": "We build AI tools for medical imaging to help radiologists work smarter, not harder.",
+  "why": "Corrects capitalisation and hyphenation.",
+  "text": "We build AI-tools for Medical Imaging to help Radiologists work smarter, not harder.",
+  "page": "startups"
+ },
+ {
+  "id": 1203,
+  "fixed": "Professional session musicians who record your music via livestream",
+  "why": "Improves awkward wording.",
+  "text": "Professional session musicians who record your music over livestream",
+  "page": "startups"
+ },
+ {
+  "id": 1223,
+  "fixed": "AI-native architectural visualisation studio",
+  "why": "Uses British spelling.",
+  "text": "AI-native architectural visualization studio",
+  "page": "startups"
+ },
+ {
+  "id": 1256,
+  "fixed": "Legal answers in minutes, not days – AI-powered, lawyer-backed and built into your workflow.",
+  "why": "Uses an en dash and removes unnecessary comma.",
+  "text": "Legal answers in minutes, not days—AI-powered, lawyer-backed, and built into your workflow.",
+  "page": "startups"
+ },
+ {
+  "id": 1272,
+  "fixed": "Open Finance data intelligence to democratise access to credit",
+  "why": "Uses British spelling.",
+  "text": "Open Finance data intelligence to democratize access to credit",
+  "page": "startups"
+ },
+ {
+  "id": 1273,
+  "fixed": "Pitaia is an AI-powered personal storefront for content creators to sell digital products and services",
+  "why": "Completes truncated word.",
+  "text": "Pitaia is an AI-powered personal storefront for content creators to sell digital products and servic",
+  "page": "startups"
+ },
+ {
+  "id": 1297,
+  "fixed": "We give businesses and people alike fair advantages against cybercriminals' phishing and account takeovers",
+  "why": "Corrects grammar, capitalisation and possessive form.",
+  "text": "We give Businesses and People alike fair advantages against cybercriminals Phishing account takeover",
+  "page": "startups"
+ },
+ {
+  "id": 1301,
+  "fixed": "PUY automates confirmation of operations at the intersection of finance, treasury and risk teams.",
+  "why": "Typo and incorrect preposition.",
+  "text": "PUY automates confirmatiopn of operations in the intersection of finance, treasury and risk teams.",
+  "page": "startups"
+ },
+ {
+  "id": 1307,
+  "fixed": "AI route optimisation for logistics and field service, cutting costs and emissions",
+  "why": "British spelling.",
+  "text": "AI route optimization for logistics and field service, cutting costs and emissions",
+  "page": "startups"
+ },
+ {
+  "id": 1318,
+  "fixed": "We help expats cut bureaucracy",
+  "why": "Remove unnecessary preposition.",
+  "text": "We help expats to cut bureaucracy",
+  "page": "startups"
+ },
+ {
+  "id": 1324,
+  "fixed": "AI inbox triage built for investors. It scores every pitch and drafts every reply.",
+  "why": "Capitalisation and sentence fragment.",
+  "text": "AI inbox triage built for Investors. Scores every pitch, drafts every reply.",
+  "page": "startups"
+ },
+ {
+  "id": 1335,
+  "fixed": "Integrity, authenticity and validity before and after a cyberattack",
+  "why": "Capitalisation and punctuation.",
+  "text": "Integrity, Authenticity, and Validity, Before & after a CyberAttack",
+  "page": "startups"
+ },
+ {
+  "id": 1337,
+  "fixed": "The agentic recruiting platform",
+  "why": "Sentence case.",
+  "text": "The Agentic Recruiting Platform",
+  "page": "startups"
+ },
+ {
+  "id": 1384,
+  "fixed": "Next-gen maritime surveillance platform, real-time intel for faster, smarter, cost-effective ops",
+  "why": "Typo, capitalisation and hyphenation.",
+  "text": "Next Gen. Maritime Surveyllance Platform, real time Intel for faster, smarter and cost effective ops",
+  "page": "startups"
+ },
+ {
+  "id": 1423,
+  "fixed": "Next-gen accounting for SMEs – automated by AI and supervised by certified accountants",
+  "why": "Sentence case and punctuation.",
+  "text": "Next-gen accounting for SMEs - Automated by AI and supervised by certified accountants",
+  "page": "startups"
+ },
+ {
+  "id": 1434,
+  "fixed": "AI pricing made simple",
+  "why": "Sentence case.",
+  "text": "AI Pricing Made Simple",
+  "page": "startups"
+ },
+ {
+  "id": 1451,
+  "fixed": "The next generation of travel technologies",
+  "why": "Sentence case and missing preposition.",
+  "text": "The Next Generation Travel Technologies",
+  "page": "startups"
+ },
+ {
+  "id": 1458,
+  "fixed": "All-in-one ticketing, marketing and social platform for event organisers",
+  "why": "British spelling.",
+  "text": "All-in-one ticketing, marketing and social platform for event organizers",
+  "page": "startups"
+ },
+ {
+  "id": 1460,
+  "fixed": "The AI-powered travel planner",
+  "why": "Sentence case and compound-adjective hyphenation.",
+  "text": "The AI Powered Travel Planner",
+  "page": "startups"
+ },
+ {
+  "id": 1466,
+  "fixed": "Solving the supplement “noise” problem: too much conflicting information and too little clarity.",
+  "why": "Improve grammar and clarity.",
+  "text": "Solving the supplement “noise” problem, too much conflicting information and little clarity.",
+  "page": "startups"
+ },
+ {
+  "id": 1469,
+  "fixed": "Replacing human phone calls for traditional industries",
+  "why": "Spelling and unnecessary comma.",
+  "text": "Replacing human phonecalls, for traditional industries",
+  "page": "startups"
+ },
+ {
+  "id": 1473,
+  "fixed": "Show your kids the world – guilt-free screen time",
+  "why": "Sentence case and punctuation.",
+  "text": "Show Your Kids the World - Guilt-free Screen Time",
+  "page": "startups"
+ },
+ {
+  "id": 1475,
+  "fixed": "Committed to making mental health care accessible and compassionate.",
+  "why": "Missing conjunction.",
+  "text": "Committed to making mental health care accessible, compassionate.",
+  "page": "startups"
+ },
+ {
+  "id": 1478,
+  "fixed": "Talk to a paediatrician on WhatsApp in minutes",
+  "why": "British spelling.",
+  "text": "Talk to a pediatrician on WhatsApp in minutes",
+  "page": "startups"
+ },
+ {
+  "id": 1481,
+  "fixed": "Ops on auto: the operations layer for high-pressure buildings: people, agents and robots as one.",
+  "why": "Punctuation and sentence case.",
+  "text": "Ops on auto - The operations layer for high-pressure buildings: people, agents and robots as one.",
+  "page": "startups"
+ },
+ {
+  "id": 1539,
+  "fixed": "The world’s AI operating system for business",
+  "why": "Sentence case.",
+  "text": "THE WORLD’S AI OPERATING SYSTEM FOR BUSINESS",
+  "page": "startups"
+ },
+ {
+  "id": 1542,
+  "fixed": "Cyber-resilience built into everyday operations",
+  "why": "Sentence case.",
+  "text": "Cyber-Resilience Built Into Everyday Operations",
+  "page": "startups"
+ },
+ {
+  "id": 1571,
+  "fixed": "Source: the official directory API, accessed on 13 December 2026. We merged duplicate labels (USA and United States, Retail Tech and RetailTech, Mobility Tech and MobilityTech, Media Tech and MediaTech). 78 entries list no country on the official site.",
+  "why": "More idiomatic source wording.",
+  "text": "Source: the official directory API, read on 13 December 2026. We merged duplicate labels (USA and United States, Retail Tech and RetailTech, Mobility Tech and MobilityTech, Media Tech and MediaTech). 78 entries list no country on the official site.",
+  "page": "startups"
+ },
+ {
+  "id": 1586,
+  "fixed": "Christmas Atelier: My First Startup",
+  "why": "Remove unclear leading punctuation from label.",
+  "text": ": Christmas Atelier: My First Startup",
+  "page": "events"
+ },
+ {
+  "id": 1691,
+  "fixed": "Visits and learning expeditions",
+  "why": "Remove unclear leading punctuation from label.",
+  "text": ": Visits and learning expeditions",
+  "page": "about"
+ },
+ {
+  "id": 1694,
+  "fixed": "Host an event",
+  "why": "Remove unclear leading punctuation from label.",
+  "text": ": Host an event",
+  "page": "about"
+ },
+ {
+  "id": 1696,
+  "fixed": "Workspace",
+  "why": "Remove unclear leading punctuation from label.",
+  "text": ": Workspace",
+  "page": "about"
+ },
+ {
+  "id": 1699,
+  "fixed": "Join the network",
+  "why": "Remove unclear leading punctuation from label.",
+  "text": ": Join the network",
+  "page": "about"
+ },
+ {
+  "id": 1820,
+  "fixed": "Organization, WebSite, Event, FAQPage, Service, Place, ItemList and BreadcrumbList data, where applicable.",
+  "why": "Clearer phrasing.",
+  "text": "Organization, WebSite, Event, FAQPage, Service, Place, ItemList and BreadcrumbList data where they apply.",
+  "page": "audit"
+ },
+ {
+  "id": 1825,
+  "fixed": "lang='en' is paired with og:locale pt_PT; there are no hreflang tags and /pt/ redirects to English.",
+  "why": "Fixes comma splice.",
+  "text": "lang='en' is paired with og:locale pt_PT, there are no hreflang tags and /pt/ redirects to English.",
+  "page": "audit"
+ },
+ {
+  "id": 1826,
+  "fixed": "Matching lang and og:locale values, plus hreflang pairs, including x-default.",
+  "why": "Improves parallel structure.",
+  "text": "Matching lang, og:locale and hreflang pairs, including x-default.",
+  "page": "audit"
+ },
+ {
+  "id": 1832,
+  "fixed": "A 1200×630 PNG card per language with descriptive alt text.",
+  "why": "Uses the standard accessibility term.",
+  "text": "A 1200×630 PNG card per language with a descriptive alt.",
+  "page": "audit"
+ }
+]
