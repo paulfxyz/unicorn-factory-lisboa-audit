@@ -1,0 +1,10 @@
+# Offline-friendly demo of the portfolio and finance checks with invented companies.
+name = "Example Incubator"
+
+[portfolio]
+csv = "companies.csv"
+
+[funding]
+rounds_csv = "rounds.csv"
+claimed_total_eur = 10000000
+public_support_eur = 700000

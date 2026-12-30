@@ -1,0 +1,5 @@
+reports/
+companies.csv
+rounds.csv
+archive-*.tar.gz
+__pycache__/

@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src=".github/img/banner.png" alt="It's only a myth: Unicorn Factory Lisboa public audit and redesign proposal v2.1" width="100%">
+<img src=".github/img/banner.png" alt="It's only a myth: Unicorn Factory Lisboa public audit, redesign proposal and audit kit 3.0" width="100%">
 
 **An independent, passive audit of [unicornfactorylisboa.com](https://unicornfactorylisboa.com/) across five pillars plus content integrity, cross-checked by four frontier models, and a complete bilingual redesign that fixes what we found.**
 
-[Live proposal](https://factory.paulfleury.com/) · [Proposta em português](https://factory.paulfleury.com/pt/) · [The audit, as a page](https://factory.paulfleury.com/audit/) · [Findings data](tools/findings.json)
+[Live proposal](https://factory.paulfleury.com/) · [Proposta em português](https://factory.paulfleury.com/pt/) · [The audit, as a page](https://factory.paulfleury.com/audit/) · [Findings data](tools/findings.json) · [Run the audit yourself](#recurring-audit-python-and-cron)
 
-[![version 2.1](https://img.shields.io/badge/version-2.1-000000?style=flat-square)](#changelog)
+[![version 3.0](https://img.shields.io/badge/version-3.0-000000?style=flat-square)](#changelog)
 [![axe 0 violations](https://img.shields.io/badge/axe--core-0%20violations-3eeeaa?style=flat-square&labelColor=000000)](#accessibility-widget)
 [![a11y options 30](https://img.shields.io/badge/accessibility%20options-30-2e71ff?style=flat-square&labelColor=000000)](#accessibility-widget)
 [![live site 43.3/100](https://img.shields.io/badge/live%20site-43.3%2F100-f92d64?style=flat-square&labelColor=000000)](#the-verdict)
@@ -22,6 +22,7 @@
 
 ## Contents
 
+- [Recurring audit: Python and cron](#recurring-audit-python-and-cron)
 - [The verdict](#the-verdict)
 - [The five critical findings](#the-five-critical-findings)
 - [The proposal, v2.1](#the-proposal-v21)
@@ -36,6 +37,31 @@
 - [Build and deploy](#build-and-deploy)
 - [Image credits](#image-credits)
 - [Changelog](#changelog)
+
+## Recurring audit: Python and cron
+
+New in 3.0. An audit is a snapshot. [`audit-kit/`](audit-kit/) lets the webmaster, security, legal and finance teams repeat it on a schedule and see what changed. One Python file, no dependencies, passive checks only. Full guide: **[audit-kit/README.md](audit-kit/README.md)**.
+
+```bash
+git clone https://github.com/paulfxyz/unicorn-factory-lisboa-audit.git
+cd unicorn-factory-lisboa-audit/audit-kit
+python3 audit.py --config audit.toml        # Python 3.11+, report in reports/latest.html
+```
+
+Weekly with cron (Mondays 07:00, mail only when something fails):
+
+```cron
+0 7 * * 1  cd /opt/audit-kit && out=$(/usr/bin/python3 audit.py 2>&1) || echo "$out"
+```
+
+| Team | What gets checked on every run | Input |
+|---|---|---|
+| Security | SPF, DKIM, DMARC, MTA-STS, HTTPS redirect, HSTS, CSP, cookies, third-party scripts, security.txt | Domain and URLs |
+| Webmaster | Certificate expiry, DNSSEC, CAA, robots and sitemap, page basics, broken portfolio links | URLs, company CSV |
+| Legal | Controller's legal name and number, GDPR Article 13 topics, date of the privacy notice | Privacy notice URL |
+| Finance | Unsourced and undatable rounds, money raised before a company joined, published totals against the ledger | Private funding CSV |
+
+It never scans ports, logs in, submits forms or probes for vulnerabilities. A blocked check is reported as unknown, not as a failure. Keep reports and ledgers in a private place. A [GitHub Actions template](audit-kit/github-actions.example.yml) is included for private repositories.
 
 ## The verdict
 
@@ -221,6 +247,7 @@ Considered and not changed: the directory keeps all 500 companies in one page so
 ## Repository layout
 
 ```
+audit-kit/   recurring passive audit (audit.py, audit.toml, cron and CI examples, tests, guide)
 site/        built website, deployed as-is (EN at /, PT-PT at /pt/)
 src/         styles3.css, app3.js, boot3.js (v2.1, both languages); styles.css, app.js, boot.js (v2.0, archived at /v2/)
 tools/       build3.py (v2.1 generator), build.py (v2.0 generator), content_en.py, content_pt.json, findings.json,
@@ -262,6 +289,7 @@ Unicorn Factory Lisboa logo © Câmara Municipal de Lisboa, used to illustrate t
 
 ## Changelog
 
+- **3.0** (30 Dec 2026) The audit becomes repeatable: `audit-kit/`, a dependency-free Python audit for security, webmaster, legal and finance teams, with change tracking between runs, cron and GitHub Actions examples and offline tests. The website proposal itself stays at 2.1.
 - **2.1** (13 Dec 2026) English edition redesigned as a global startup hub after benchmarking Station F, Hub71, Plug and Play, Factory Berlin, MaRS and Founders Factory: photo heroes with scrims, key-figures bars, audience doors, deadline cards with program logos and live countdowns, a 42-logo partner marquee, recognition row, hub cards with hub logos, featured startups with logos, event cards with posters, founder photos, history then-and-now, structured footer, visible navigation. Accessibility widget expanded to 30 options with a full audio page reader, read-on-hover and focus, page description, voice choice, keyboard shortcuts, 10 profiles, colour-blind filters, magnifier, reading mask, simple reading mode and more. The proposal notice is now a small dismissible strip that never covers content. axe-core: 0 violations on every English page, desktop and mobile.
 - **2.1, update** (13 Dec 2026) The vibrant 2.0 design is back as an option, through a header pill, at `/v2/` and `/v2/pt/` (noindex). The Portuguese edition is fully rebuilt on 2.1: 436 new strings drafted by Claude Sonnet 5.5 and reviewed by GPT-5.6 Terra, then a final pt-PT proofread of all 1,873 rendered strings. English proofread: 62 copy fixes and 4 corrected findings. Mobile audit at 320 to 768 px: no overflow on any page, touch targets of 24 px or more, 640 px image variants and a preloaded hero image. axe-core: 0 violations in both languages and in the 2.0 archive.
 - **2.0** (13 Dec 2026) Round-3 review by Claude Opus 4.8 and GPT-5.6 Terra implemented (focus management, honest structured data, calendar escaping, content-hash caching, stricter CSP). Full rebuild: new "loud and flat" design system, nine pages, complete European Portuguese edition, accessibility widget, real photography, live program board, cost builder, stage finder, event countdowns and calendar files, a 500-company directory, {{N}} findings (up from 23), content-integrity pillar, regenerated graphics with measured numbers only.

@@ -1,0 +1,6 @@
+# crontab -e    (adjust the path; reports stay on this machine)
+MAILTO=webmaster@example.org
+# Every Monday 07:00. cron mails the output only when a check fails or cannot run.
+0 7 * * 1  cd /opt/audit-kit && out=$(/usr/bin/python3 audit.py --config audit.toml --out reports 2>&1) || echo "$out"
+# Monthly archive on the 1st at 06:00
+0 6 1 * *  cd /opt/audit-kit && tar -czf "archive-$(date +\%Y-\%m).tar.gz" reports

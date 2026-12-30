@@ -1,0 +1,30 @@
+# Edit this file, then run:  python3 audit.py --config audit.toml
+# Run only against sites you own or are authorised to check.
+name = "Unicorn Factory Lisboa"
+
+[site]
+domain = "unicornfactorylisboa.com"
+urls = [
+  "https://unicornfactorylisboa.com/",
+  "https://portal.unicornfactorylisboa.com/",
+  "https://aihub.unicornfactorylisboa.com/",
+]
+# dkim_selectors = ["google"]
+
+[privacy]
+url = "https://unicornfactorylisboa.com/privacy-policy/"
+# The controller as registered. Confirm with your legal team.
+legal_entity = "Associação para a Inovação e Empreendedorismo de Lisboa"
+registration_number = "510039170"
+
+# Portfolio health. Export your directory to CSV: name,website,country,status
+# [portfolio]
+# csv = "companies.csv"
+# workers = 8
+# confirm_after_runs = 2    # a site is reported only after failing this many runs in a row
+
+# Finance ledger: company,round,amount_eur,round_date,joined_date,source_url
+# [funding]
+# rounds_csv = "rounds.csv"
+# claimed_total_eur = 0     # the total you publish, if any (0 = skip)
+# public_support_eur = 0    # public money for the same period (0 = skip)
