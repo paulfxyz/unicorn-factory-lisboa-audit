@@ -1,69 +1,148 @@
 <div align="center">
 
-<img src=".github/img/banner.png" alt="It's only a myth: Unicorn Factory Lisboa public audit, redesign proposal and audit kit 3.0" width="100%">
+<img src=".github/img/banner.png" alt="It's only a myth. Audit kit 3.0 for Unicorn Factory Lisboa: check it yourself, every week" width="100%">
 
-**An independent, passive audit of [unicornfactorylisboa.com](https://unicornfactorylisboa.com/) across five pillars plus content integrity, cross-checked by four frontier models, and a complete bilingual redesign that fixes what we found.**
+# Audit kit 3.0: check it yourself, every week
 
-[Live proposal](https://factory.paulfleury.com/) · [Proposta em português](https://factory.paulfleury.com/pt/) · [The audit, as a page](https://factory.paulfleury.com/audit/) · [Findings data](tools/findings.json) · [Run the audit yourself](#recurring-audit-python-and-cron)
+**One Python file that lets an organisation's security, webmaster, legal and finance teams re-run a public-record audit on a schedule, and see what is new, fixed or still open.**
+
+[Quick start](#quick-start) · [Full guide](audit-kit/README.md) · [Sample report](audit-kit/examples/sample-report.md) · [The original audit](#the-verdict) · [Live redesign](https://factory.paulfleury.com/)
 
 [![version 3.0](https://img.shields.io/badge/version-3.0-000000?style=flat-square)](#changelog)
-[![axe 0 violations](https://img.shields.io/badge/axe--core-0%20violations-3eeeaa?style=flat-square&labelColor=000000)](#accessibility-widget)
-[![a11y options 30](https://img.shields.io/badge/accessibility%20options-30-2e71ff?style=flat-square&labelColor=000000)](#accessibility-widget)
-[![live site 43.3/100](https://img.shields.io/badge/live%20site-43.3%2F100-f92d64?style=flat-square&labelColor=000000)](#the-verdict)
-[![findings 47](https://img.shields.io/badge/findings-47-2e71ff?style=flat-square&labelColor=000000)](#all-47-findings)
-[![languages EN + PT-PT](https://img.shields.io/badge/languages-EN%20%2B%20PT--PT-3eeeaa?style=flat-square&labelColor=000000)](#portuguese-edition)
-[![cookies 0](https://img.shields.io/badge/cookies%20%26%20trackers-0-000000?style=flat-square)](#privacy-and-security)
+[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-2e71ff?style=flat-square&labelColor=000000)](#quick-start)
+[![dependencies 0](https://img.shields.io/badge/dependencies-0-3eeeaa?style=flat-square&labelColor=000000)](#quick-start)
+[![passive checks only](https://img.shields.io/badge/checks-passive%20only-3eeeaa?style=flat-square&labelColor=000000)](#limits)
+[![cron and CI](https://img.shields.io/badge/schedule-cron%20%2B%20Actions-2e71ff?style=flat-square&labelColor=000000)](#run-it-on-a-schedule)
 [![license MIT](https://img.shields.io/badge/license-MIT-4a4a4a?style=flat-square)](LICENSE)
 
 </div>
 
 > [!IMPORTANT]
-> This is an unsolicited, independent proposal by Paul Fleury. It is not affiliated with, endorsed by or paid for by Unicorn Factory Lisboa or the Câmara Municipal de Lisboa. All brand names belong to their owners. Every security observation is passive: public headers, public DNS and normal browsing. Nothing was scanned, brute-forced or exploited.
+> This is unsolicited, independent work by Paul Fleury. It is not affiliated with, endorsed by or paid for by Unicorn Factory Lisboa or the Câmara Municipal de Lisboa. All brand names belong to their owners. Every check is passive: public DNS, ordinary page requests and files you supply. Nothing is scanned, brute-forced or exploited.
 
 ## Contents
 
-- [Recurring audit: Python and cron](#recurring-audit-python-and-cron)
-- [The verdict](#the-verdict)
-- [The five critical findings](#the-five-critical-findings)
-- [The proposal, v2.1](#the-proposal-v21)
-- [Accessibility widget](#accessibility-widget)
-- [Privacy and security](#privacy-and-security)
-- [Performance](#performance)
-- [Portuguese edition](#portuguese-edition)
-- [Mobile](#mobile)
-- [How the audit was run](#how-the-audit-was-run)
-- [All 47 findings](#all-47-findings)
-- [Repository layout](#repository-layout)
-- [Build and deploy](#build-and-deploy)
-- [Image credits](#image-credits)
-- [Changelog](#changelog)
+**Audit kit 3.0**
+- [Why repeat an audit](#why-repeat-an-audit)
+- [Quick start](#quick-start)
+- [Four teams, one run](#four-teams-one-run)
+- [How it works](#how-it-works)
+- [Run it on a schedule](#run-it-on-a-schedule)
+- [Reading the report](#reading-the-report)
+- [Limits](#limits)
 
-## Recurring audit: Python and cron
+**The work behind it**
+- [The verdict](#the-verdict) and [five critical findings](#the-five-critical-findings)
+- [The proposal, v2.1](#the-proposal-v21): [accessibility](#accessibility-widget), [security](#privacy-and-security), [performance](#performance), [Portuguese](#portuguese-edition), [mobile](#mobile)
+- [How the audit was run](#how-the-audit-was-run) and [all 47 findings](#all-47-findings)
+- [Repository layout](#repository-layout), [build](#build-and-deploy), [credits](#image-credits), [changelog](#changelog)
 
-New in 3.0. An audit is a snapshot. [`audit-kit/`](audit-kit/) lets the webmaster, security, legal and finance teams repeat it on a schedule and see what changed. One Python file, no dependencies, passive checks only. Full guide: **[audit-kit/README.md](audit-kit/README.md)**.
+## Why repeat an audit
+
+An audit describes one day. DNS records change, certificates expire, a new page ships without headers, a privacy notice ages, company websites go dark and funding figures move. Version 3.0 turns the review into a routine: run it, fix what it lists, run it again and compare.
+
+## Quick start
+
+Python 3.11 or newer. Nothing to install.
 
 ```bash
 git clone https://github.com/paulfxyz/unicorn-factory-lisboa-audit.git
 cd unicorn-factory-lisboa-audit/audit-kit
-python3 audit.py --config audit.toml        # Python 3.11+, report in reports/latest.html
+python3 audit.py --config audit.toml           # your domain, pages and privacy notice
+python3 audit.py --config examples/demo.toml   # portfolio and finance demo, invented companies
+python3 -m unittest discover -s tests          # offline tests
 ```
 
-Weekly with cron (Mondays 07:00, mail only when something fails):
+Reports land in `reports/` as HTML, Markdown and JSON. Run it only on sites you own or are authorised to check.
+
+The demo prints:
+
+```text
+Example Incubator: score 50/100, coverage 100%, 1 fail, 5 warn, 0 unknown, 5 pass. Report: reports/latest.html
+```
+
+## Four teams, one run
+
+| Team | Checked on every run | You provide |
+|---|---|---|
+| **Security** | SPF, DKIM, DMARC, MTA-STS, TLS-RPT, HTTPS redirect, HSTS, CSP, framing, cookies, third-party scripts, security.txt | Domain and page URLs |
+| **Webmaster** | Certificate expiry, DNSSEC, CAA, robots and sitemap, page basics, portfolio links that keep failing | Page URLs, company CSV |
+| **Legal** | Controller's legal name and registration number, GDPR Article 13 topics, implied-consent wording, age of the notice | Privacy notice URL |
+| **Finance** | Unsourced and undatable rounds, money raised before a company joined, your stated total against the ledger, ratio to public support | Private funding CSV |
+
+### The finance ledger
+
+```csv
+company,round,amount_eur,round_date,joined_date,source_url
+Example Robotics,Seed,500000,2025-03-10,2025-01-15,https://example.com/press
+Example Health,Series A,4000000,2022-09-01,2023-02-01,https://example.org/press
+```
+
+Money is split into raised after joining, raised before joining and undatable. That makes reporting checkable. It does not show that a programme caused the raise.
+
+## How it works
+
+```mermaid
+flowchart LR
+  C[audit.toml] --> A[audit.py]
+  P[companies.csv and rounds.csv<br/>kept private] --> A
+  D[Public DNS] --> A
+  W[Public pages] --> A
+  A --> R[HTML, Markdown, JSON]
+  R --> S[Security]
+  R --> M[Webmaster]
+  R --> L[Legal]
+  R --> F[Finance]
+  R -. compared on the next run .-> A
+```
+
+## Run it on a schedule
+
+**cron**, every Monday at 07:00, with mail only when something fails ([full example](audit-kit/crontab.example)):
 
 ```cron
+MAILTO=webmaster@example.org
 0 7 * * 1  cd /opt/audit-kit && out=$(/usr/bin/python3 audit.py 2>&1) || echo "$out"
 ```
 
-| Team | What gets checked on every run | Input |
-|---|---|---|
-| Security | SPF, DKIM, DMARC, MTA-STS, HTTPS redirect, HSTS, CSP, cookies, third-party scripts, security.txt | Domain and URLs |
-| Webmaster | Certificate expiry, DNSSEC, CAA, robots and sitemap, page basics, broken portfolio links | URLs, company CSV |
-| Legal | Controller's legal name and number, GDPR Article 13 topics, date of the privacy notice | Privacy notice URL |
-| Finance | Unsourced and undatable rounds, money raised before a company joined, published totals against the ledger | Private funding CSV |
+**GitHub Actions**: copy the [workflow template](audit-kit/github-actions.example.yml) into a private repository. Reports and ledgers do not belong in a public one.
 
-It never scans ports, logs in, submits forms or probes for vulnerabilities. A blocked check is reported as unknown, not as a failure. Keep reports and ledgers in a private place. A [GitHub Actions template](audit-kit/github-actions.example.yml) is included for private repositories.
+| Exit code | Meaning |
+|---|---|
+| 0 | No failed check at or above the threshold |
+| 1 | A check failed (threshold set with `--fail-on high\|medium\|low\|never`) |
+| 2 | Configuration or input error |
+| 3 | Less than half of the checks could be verified |
+
+## Reading the report
+
+- **pass, warn, fail** are observations. **unknown** means the tool could not tell, for example behind a bot wall.
+- The score covers verified checks only, so read it next to the coverage figure.
+- From the second run, each report counts new, fixed and still open items.
+- A dead link is reported only after repeated failures, and never proves that a company has closed.
+
+| Team | Each week | Each quarter |
+|---|---|---|
+| Security | Triage new failures | Review DMARC reports, tighten policies |
+| Webmaster | Fix broken links and headers | Review DNS and bot-protection rules |
+| Legal | Check flagged changes to the notice | Read the whole notice against GDPR Article 13 |
+| Finance | Add new rounds with sources | Reconcile stated totals with the ledger |
+
+## Limits
+
+- It is not a penetration test, a legal opinion or a financial audit.
+- No port scans, logins, form submissions, fuzzing or exploitation.
+- Privacy checks look for wording in English and Portuguese. A person still has to read the notice.
+- Only the listed URLs are read, without running JavaScript.
+- Bot protection can block page checks, including from cloud CI runners. Run it from your own network or allow the user agent `public-audit-kit`.
+- Behind a TLS-inspecting proxy, certificate results describe the proxy.
+
+---
 
 ## The verdict
+
+> [!NOTE]
+> Everything from here to the changelog is the audit and redesign behind the kit. Observations about the live site are as measured on 13 December 2026 and may have changed since.
 
 On 13 December 2026 we audited the live site in real desktop (1694×766) and mobile (375×812) Chromium sessions, read its public headers and DNS, and rebuilt its content from the official APIs. Four models scored the same evidence independently. Their mean is **43.3 out of 100**.
 
@@ -95,6 +174,9 @@ No publicly reported data breach of unicornfactorylisboa.com was found in open s
 
 A nine-page static site at [factory.paulfleury.com](https://factory.paulfleury.com/), built from the official program, startup and event data. Version 2.1 rebuilds the English edition as a global startup hub, benchmarked against [Station F](https://stationf.co/), [Hub71](https://www.hub71.com/), [Plug and Play](https://www.plugandplaytechcenter.com/), [Factory Berlin](https://factoryberlin.com/), [MaRS](https://www.marsdd.com/) and [Founders Factory](https://foundersfactory.com/):
 
+<details>
+<summary><b>Design decisions and all pages</b></summary>
+
 | Pattern from the benchmark | How 2.1 applies it |
 |---|---|
 | Full-bleed photo hero with one clear promise (Station F, Factory Berlin) | The Beato silos with the pink "unicorn" banner, a dark scrim, the brand line and a live "next deadline" card |
@@ -123,11 +205,16 @@ Both languages now run on the 2.1 design. The earlier "loud and flat" 2.0 design
 
 Every page ships with a canonical URL, `hreflang` pairs, Open Graph cards per language, a sitemap with alternates, `robots.txt` and an `llms.txt` summary for AI answer engines. Structured data on the proposal domain describes the proposal honestly (a `WebPage` published by Paul Fleury and about Unicorn Factory Lisboa, plus `BreadcrumbList`, `FAQPage` and `Report`). The production markup the real site should carry (`Organization`, `Event` for every call and event, `Service` for incubation) is generated by the same code with `UFL_OFFICIAL=1`.
 
+</details>
+
 ## Accessibility widget
 
 A blue round button fixed to the bottom left (shortcut **Alt + A**) opens a panel with **30 options**: 10 one-tap profiles, 26 switches, a text-size stepper, a colour-blind filter, a theme picker and a full audio page reader. Settings are stored on the device only and applied before first paint by a 0.6 KB boot script, so there is no flash. A badge on the button shows how many adjustments are active, a search box filters the options, and every change is announced to screen readers through a live region.
 
-<details open>
+<details>
+<summary><b>All 30 options, shortcuts and test results</b></summary>
+
+<details>
 <summary><b>Everything in the panel</b></summary>
 
 | Group | Options |
@@ -155,9 +242,11 @@ The reader uses the browser's built-in speech (Web Speech API), so nothing is se
 
 **Measured:** axe-core 4 (WCAG 2.0, 2.1 and 2.2 A/AA plus best practices) reports **0 violations on all nine English pages at 1440 px and 390 px**, and also 0 colour-contrast violations with dark theme, high contrast, dark plus high contrast, and reading mode with link and heading highlights switched on.
 
+</details>
+
 ## Privacy and security
 
-| Control | Live site | Proposal |
+| Control | Live site, 13 Dec 2026 | Proposal |
 |---|---|---|
 | Content-Security-Policy | None | `default-src 'self'`, no inline executable JavaScript or inline styles, images limited to self, the official directory's logo CDN and Luma event posters |
 | Strict-Transport-Security | None | One year, include subdomains |
@@ -185,6 +274,9 @@ No framework, no build step at runtime, no third-party script. Photos are served
 
 Every page, menu, label, alt text, ARIA string, JavaScript message, the findings table and all 500 startup descriptions exist in European Portuguese under `/pt/`, with Portuguese slugs. The translation was routed through OpenRouter in two independent passes:
 
+<details>
+<summary><b>Translation and proofreading passes</b></summary>
+
 1. **Draft:** Claude Sonnet 5.5 for the site copy and findings, Claude Haiku 5.5 for the startup one-liners and country names, all with a pt-PT style guide (no Brazilianisms, Portuguese money and date formats, two-line headlines kept short).
 2. **Review:** GPT-5.6 Terra checked every string against its English source and returned 163 targeted corrections, which were applied, followed by a human editing pass for headlines, gerunds and spacing.
 
@@ -201,9 +293,14 @@ For 2.1, the Portuguese edition was rebuilt on the new design, with no frozen sn
 
 After the passes, a script scanned every Portuguese page, including `alt`, `aria-label`, `title` and `placeholder` attributes, for leftover English. What remains is intentional: program, hub and startup names, sector labels used as-is in Portugal, and quotations of the official site. Portuguese number formats are used throughout ("90 €", "+1000", "43,3"), and the header button reads "Candidatar". The scripts are [`tools/proof_en.py`](tools/proof_en.py), [`tools/translate3_pt.py`](tools/translate3_pt.py) and [`tools/proof_pt.py`](tools/proof_pt.py); every model reply is in [`i18n/v21/`](i18n/v21/).
 
+</details>
+
 ## Mobile
 
 Every page in both languages, plus the 2.0 archive, was audited in headless Chromium at 320, 360, 390, 414 and 768 px wide:
+
+<details>
+<summary><b>Mobile test results</b></summary>
 
 | Check | Result |
 |---|---|
@@ -213,6 +310,8 @@ Every page in both languages, plus the 2.0 archive, was audited in headless Chro
 | Images | WebP at 640, 960, 1280 and 1920 px with `srcset` and `sizes`, so a phone downloads the 640 px file; the hero image is preloaded for a faster first paint |
 | Layout | Filter chips scroll sideways instead of wrapping into tall blocks, headlines scale down to 34 px, buttons wrap instead of overflowing, single-column cards |
 | Accessibility | axe-core: 0 violations on every English, Portuguese and 2.0 page at 1440 and 390 px (40 runs) |
+
+</details>
 
 ## How the audit was run
 
@@ -243,6 +342,9 @@ Considered and not changed: the directory keeps all 500 companies in one page so
 ## All 47 findings
 
 5 critical · 18 high · 15 medium · 9 low. Sorted by severity. IDs: D design, P compatibility, A accessibility, S security, G SEO/GEO, C content.
+
+<details>
+<summary><b>Open the full table</b></summary>
 
 | ID | Severity | Pillar | Finding | Fix |
 |---|---|---|---|---|
@@ -294,10 +396,12 @@ Considered and not changed: the directory keeps all 500 companies in one page so
 | S4 | Low | Security | No CAA record limits which authorities may issue certificates. | Recommended: a CAA record for the chosen certificate authority. |
 | S9 | Low | Security | None of 15 scripts use Subresource Integrity, and 18 target=_blank links lack rel=noopener. | No third-party scripts; external links open in the same tab. |
 
+</details>
+
 ## Repository layout
 
 ```
-audit-kit/   recurring passive audit (audit.py, audit.toml, cron and CI examples, tests, guide)
+audit-kit/   3.0: recurring passive audit (audit.py, audit.toml, cron and CI examples, tests, guide)
 site/        built website, deployed as-is (EN at /, PT-PT at /pt/)
 src/         styles3.css, app3.js, boot3.js (v2.1, both languages); styles.css, app.js, boot.js (v2.0, archived at /v2/)
 tools/       build3.py (v2.1 generator), build.py (v2.0 generator), content_en.py, content_pt.json, findings.json,
@@ -314,6 +418,8 @@ evidence/    screenshots of the live site
 
 ## Build and deploy
 
+These commands build the 2.1 website. The audit kit needs no build.
+
 ```bash
 python3 tools/build3.py site       # v2.1 in English and Portuguese, the v2.0 archive at /v2/, sitemap and assets
 python3 tools/make_og.py           # Open Graph cards (EN + PT)
@@ -323,7 +429,7 @@ python3 tools/make_readme_graphics.py
 The build needs Python 3.10+ and Pillow for the graphics; the site itself has no dependencies. `site/` is uploaded over FTP to factory.paulfleury.com by a workflow in a separate repository.
 
 > [!NOTE]
-> The host for factory.paulfleury.com runs a bot-protection challenge that can block crawlers and link-preview bots. That is a hosting setting, not part of the proposal, and is being switched off.
+> The host for factory.paulfleury.com runs a bot-protection challenge that can block crawlers and link-preview bots. That is a hosting setting, not part of the proposal.
 
 ## Image credits
 

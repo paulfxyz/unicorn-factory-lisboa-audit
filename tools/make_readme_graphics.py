@@ -20,8 +20,8 @@ for im, col in ((top, BLUE), (bot, INK)):
     for t, y in (("IT'S ONLY", 70), ("A MYTH", 70 + 152)):
         ctext(d, 0, y, t, f, col, W, "c")
 top.paste(bot.crop((0, 300, W, H)), (0, 300)); d = ImageDraw.Draw(top)
-ctext(d, 0, 470, "Unicorn Factory Lisboa · public audit, redesign and audit kit 3.0", F(38, 700, 100), INK, W, "c")
-ctext(d, 0, 528, "47 findings · 4-model consensus 43.3/100 · 9 pages × EN + PT-PT · factory.paulfleury.com", F(26, 500, 100), INK, W, "c")
+ctext(d, 0, 470, "Audit kit 3.0 · check it yourself, every week", F(38, 700, 100), INK, W, "c")
+ctext(d, 0, 528, "Security · Webmaster · Legal · Finance · one Python file · Unicorn Factory Lisboa audit", F(26, 500, 100), INK, W, "c")
 top.save(OUT + "banner.png", optimize=True)
 # 2 scorecard: pillars x models, stepped tiles
 models = [("Gemini 4 Neon", [52, 48, 39, 34, 38], 42), ("Claude Opus 4.8", [54, 50, 41, 40, 40], 45), ("GPT-5.4", [50, 45, 36, 41, 34], 41), ("Grok 4.7", [49, 46, 37, 51, 42], 45)]
