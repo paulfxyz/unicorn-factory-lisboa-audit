@@ -20,6 +20,9 @@
 > [!IMPORTANT]
 > This is unsolicited, independent work by Paul Fleury. It is not affiliated with, endorsed by or paid for by Unicorn Factory Lisboa or the Câmara Municipal de Lisboa. All brand names belong to their owners. Every check is passive: public DNS, ordinary page requests and files you supply. Nothing is scanned, brute-forced or exploited.
 
+> [!WARNING]
+> **No political affiliation or purpose.** I do this independently, and nobody asked me to or solicited it. I am not acting for or with any political party, campaign, candidate or interest group, and I have no part in how others use this material. I am not responsible if a local political party, or anyone else, uses these findings, data or tools to attack the organisation or for any other purpose of their own. (Paul Fleury)
+
 ## Contents
 
 **Audit kit 3.0**
